@@ -9,12 +9,6 @@
 #include "wpi/hal/HAL.h"
 #include "wpi/nt/NetworkTableInstance.hpp"
 
-#ifndef __FIRST_SYSTEMCORE__
-namespace wpi::impl {
-void ResetMotorSafety();
-}
-#endif
-
 namespace {
 
 bool IsCatchListCommand(int argc, char** argv) {
@@ -35,9 +29,5 @@ int main(int argc, char** argv) {
     wpi::nt::NetworkTableInstance::GetDefault().StartLocal();
     HAL_Initialize();
   }
-  int ret = Catch::Session().run(argc, argv);
-#ifndef __FIRST_SYSTEMCORE__
-  wpi::impl::ResetMotorSafety();
-#endif
-  return ret;
+  return Catch::Session().run(argc, argv);
 }

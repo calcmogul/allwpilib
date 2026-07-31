@@ -5,7 +5,6 @@
 #pragma once
 
 #include <functional>
-#include <string>
 
 #include "wpi/drive/RobotDriveBase.hpp"
 #include "wpi/math/geometry/Rotation2d.hpp"
@@ -44,9 +43,6 @@ class MotorController;
  * Inputs smaller then 0.02 will be set to 0, and larger values will be scaled
  * so that the full range is still used. This deadband value can be changed
  * with SetDeadband().
- *
- * MotorSafety is enabled by default. The DriveCartesian or DrivePolar
- * methods should be called periodically to avoid Motor Safety timeouts.
  */
 class MecanumDrive : public RobotDriveBase,
                      public wpi::telemetry::TelemetryLoggable {
@@ -159,10 +155,6 @@ class MecanumDrive : public RobotDriveBase,
   void LogTo(wpi::telemetry::TelemetryTable& table) const override;
 
   std::string_view GetTelemetryType() const override;
-
- protected:
-  void StopMotor() override;
-  std::string GetDescription() const override;
 
  private:
   std::function<void(double)> m_frontLeftMotor;

@@ -8,8 +8,6 @@ classes:
       GetVoltage:
       SetInverted:
       GetInverted:
-      StopMotor:
-      GetDescription:
       GetChannel:
       EnableDeadbandElimination:
       AddFollower:

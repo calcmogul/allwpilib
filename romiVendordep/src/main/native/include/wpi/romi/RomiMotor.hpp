@@ -8,7 +8,6 @@
 
 #include "wpi/hal/SimDevice.hpp"
 #include "wpi/hardware/motor/MotorController.hpp"
-#include "wpi/hardware/motor/MotorSafety.hpp"
 
 namespace wpi::romi {
 
@@ -24,7 +23,7 @@ namespace wpi::romi {
  *
  * This class is provided by the Romi VendorDep
  */
-class RomiMotor : public wpi::MotorController, public wpi::MotorSafety {
+class RomiMotor : public wpi::MotorController {
  public:
   /**
    * Constructs a RomiMotor.
@@ -39,10 +38,6 @@ class RomiMotor : public wpi::MotorController, public wpi::MotorSafety {
 
   void SetInverted(bool isInverted) override;
   bool GetInverted() const override;
-
- protected:
-  void StopMotor() override;
-  std::string GetDescription() const override;
 
  private:
   hal::SimDevice m_simDevice;
