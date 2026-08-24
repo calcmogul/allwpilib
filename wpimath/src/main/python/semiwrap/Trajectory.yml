@@ -1,7 +1,6 @@
 extra_includes:
 - geometryToString.h
 - wpi/math/trajectory/DifferentialSample.hpp
-- wpi/math/trajectory/DrivetrainSplineSample.hpp
 - wpi/math/trajectory/ExponentialProfileSample.hpp
 - wpi/math/trajectory/TrapezoidProfileSample.hpp
 
@@ -31,10 +30,6 @@ templates:
     qualname: wpi::math::Trajectory
     params:
     - wpi::math::DifferentialSample
-  DrivetrainSplineTrajectoryBase:
-    qualname: wpi::math::Trajectory
-    params:
-    - wpi::math::DrivetrainSplineSample
   HolonomicTrajectoryBase:
     qualname: wpi::math::Trajectory
     params:

@@ -14,6 +14,7 @@ import java.util.Random;
 import org.junit.jupiter.api.Test;
 import org.wpilib.math.geometry.Pose2d;
 import org.wpilib.math.geometry.Rotation2d;
+import org.wpilib.math.kinematics.DifferentialDriveKinematics;
 import org.wpilib.math.linalg.MatBuilder;
 import org.wpilib.math.linalg.Matrix;
 import org.wpilib.math.linalg.VecBuilder;
@@ -24,8 +25,8 @@ import org.wpilib.math.numbers.N5;
 import org.wpilib.math.system.DCMotor;
 import org.wpilib.math.system.NumericalIntegration;
 import org.wpilib.math.system.NumericalJacobian;
-import org.wpilib.math.trajectory.DrivetrainSplineTrajectoryGenerator;
-import org.wpilib.math.trajectory.TrajectoryConfig;
+import org.wpilib.math.trajectory.DifferentialSample;
+import org.wpilib.math.trajectory.UnicycleTrajectoryGenerator;
 import org.wpilib.math.util.MathUtil;
 import org.wpilib.math.util.Nat;
 import org.wpilib.math.util.Num;
@@ -207,8 +208,7 @@ class ParticleFilterTest {
         List.of(
             new Pose2d(2.75, 22.521, Rotation2d.ZERO),
             new Pose2d(24.73, 19.68, Rotation2d.fromRadians(5.846)));
-    var trajectory =
-        DrivetrainSplineTrajectoryGenerator.generate(waypoints, new TrajectoryConfig(8.8, 0.1));
+    var trajectory = UnicycleTrajectoryGenerator.generate(waypoints, 8.8, 1.0, 0.1, 1.0);
 
     Matrix<N5, N1> r = new Matrix<>(Nat.N5(), Nat.N1());
     Matrix<N2, N1> u = new Matrix<>(Nat.N2(), Nat.N1());
@@ -238,19 +238,19 @@ class ParticleFilterTest {
     final int kGlobalMeasurementPeriod = 20;
     final var R = StateSpaceUtil.covarianceMatrix(Nat.N2(), VecBuilder.fill(0.01, 0.01));
 
+    var kinematics = new DifferentialDriveKinematics(2.0 * rb);
+
     double duration = trajectory.duration();
     for (int i = 0; i < (duration / dt); ++i) {
-      var ref = trajectory.sampleAt(dt * i);
-      double vl = ref.forwardVelocity() * (1 - (ref.curvature * rb));
-      double vr = ref.forwardVelocity() * (1 + (ref.curvature * rb));
+      var ref = new DifferentialSample(trajectory.sampleAt(dt * i), kinematics);
 
       Matrix<N5, N1> nextR =
           VecBuilder.fill(
               ref.pose.getTranslation().getX(),
               ref.pose.getTranslation().getY(),
               ref.pose.getRotation().getRadians(),
-              vl,
-              vr);
+              ref.leftVelocity,
+              ref.rightVelocity);
 
       var localY = getDrivetrainLocalMeasurementModel(nextR, new Matrix<>(Nat.N2(), Nat.N1()));
       observer.correct(u, localY.plus(seededNoise(random, VecBuilder.fill(0.0001, 0.5, 0.5))));

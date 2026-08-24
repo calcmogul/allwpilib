@@ -42,7 +42,6 @@ templates:
     params:
     - wpi::units::dimensionless::scalar
 
-  # needed for DifferentialDriveVoltageConstraint
   SimpleMotorFeedforwardMeters:
     qualname: wpi::math::SimpleMotorFeedforward
     params:
