@@ -41,6 +41,9 @@ import org.wpilib.util.struct.StructSerializable;
  * determine when the profile has completed by comparing against `duration()`.
  */
 public final class ExponentialProfile extends Trajectory<ExponentialProfileSample> {
+  // The derivation of this profile's closed-form solution and input direction heuristic is in
+  // wpimath/docs/ExponentialProfile/ExponentialProfile.md.
+
   private final Constraints m_constraints;
 
   /** Profile constraints. */
