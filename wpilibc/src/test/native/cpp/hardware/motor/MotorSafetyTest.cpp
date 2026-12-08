@@ -11,6 +11,7 @@
 #include <functional>
 #include <future>
 #include <memory>
+#include <mutex>
 #include <string>
 #include <thread>
 #include <utility>
@@ -19,9 +20,12 @@
 
 #include "wpi/drive/DifferentialDrive.hpp"
 #include "wpi/drive/MecanumDrive.hpp"
+#include "wpi/hal/DriverStationTypes.h"
 #include "wpi/hal/cpp/MrcLibDs.hpp"
 #include "wpi/simulation/DriverStationSim.hpp"
+#include "wpi/util/Synchronization.h"
 #include "wpi/util/mutex.hpp"
+#include "wpi/util/string.h"
 
 namespace wpi::impl {
 void ResetMotorSafety();

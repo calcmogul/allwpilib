@@ -4,6 +4,8 @@
 
 #pragma once
 
+#include <stdint.h>
+
 #include "wpi/util/Synchronization.h"
 
 #ifdef __cplusplus

@@ -4,6 +4,10 @@
 
 #include "wpi/hal/simulation/SimDeviceData.h"
 
+#include <cstdint>
+
+#include "wpi/hal/Types.h"
+
 extern "C" {
 
 void HALSIM_SetSimDeviceEnabled(const char* prefix, HAL_Bool enabled) {}

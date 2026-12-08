@@ -4,6 +4,8 @@
 
 #include "wpi/hardware/rotation/AnalogEncoder.hpp"
 
+#include <algorithm>
+#include <memory>
 #include <utility>
 
 #include "wpi/hardware/discrete/AnalogInput.hpp"

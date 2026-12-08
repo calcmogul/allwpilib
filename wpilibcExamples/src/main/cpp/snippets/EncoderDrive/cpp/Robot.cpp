@@ -4,6 +4,7 @@
 
 #include "wpi/drive/DifferentialDrive.hpp"
 #include "wpi/drivers/motor/Spark.hpp"
+#include "wpi/framework/RobotBase.hpp"
 #include "wpi/framework/TimedRobot.hpp"
 #include "wpi/hardware/rotation/Encoder.hpp"
 

@@ -7,19 +7,29 @@
 #include <stdint.h>
 
 #include <algorithm>
+#include <cassert>
 #include <format>
 #include <memory>
 #include <string>
 #include <string_view>
+#include <tuple>
 #include <utility>
 #include <vector>
 
+#include <imgui.h>
+
 #include "wpi/glass/Context.hpp"
+#include "wpi/glass/DataSource.hpp"
+#include "wpi/glass/Model.hpp"
 #include "wpi/glass/Storage.hpp"
+#include "wpi/glass/View.hpp"
+#include "wpi/glass/Window.hpp"
 #include "wpi/glass/other/DeviceTree.hpp"
+#include "wpi/hal/SimDevice.h"
 #include "wpi/hal/SimDevice.hpp"
+#include "wpi/hal/Types.h"
+#include "wpi/hal/Value.h"
 #include "wpi/hal/simulation/SimDeviceData.h"
-#include "wpi/halsim/gui/HALDataSource.hpp"
 #include "wpi/halsim/gui/HALSimGui.hpp"
 #include "wpi/util/DenseMap.hpp"
 #include "wpi/util/StringExtras.hpp"

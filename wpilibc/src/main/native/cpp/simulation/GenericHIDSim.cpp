@@ -4,7 +4,10 @@
 
 #include "wpi/simulation/GenericHIDSim.hpp"
 
+#include <cstdint>
+
 #include "wpi/driverstation/GenericHID.hpp"
+#include "wpi/driverstation/POVDirection.hpp"
 #include "wpi/driverstation/internal/DriverStationBackend.hpp"
 #include "wpi/simulation/DriverStationSim.hpp"
 

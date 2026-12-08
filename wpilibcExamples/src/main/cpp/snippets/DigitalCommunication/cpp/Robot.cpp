@@ -4,8 +4,11 @@
 
 #include "Robot.hpp"
 
+#include "wpi/driverstation/Alliance.hpp"
 #include "wpi/driverstation/MatchState.hpp"
 #include "wpi/driverstation/RobotState.hpp"
+#include "wpi/framework/RobotBase.hpp"  // IWYU pragma: keep
+#include "wpi/units/time.hpp"
 
 void Robot::RobotPeriodic() {
   // pull alliance port high if on red alliance, pull low if on blue alliance

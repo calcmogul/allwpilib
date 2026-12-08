@@ -10,6 +10,7 @@
 #include "HALUtil.hpp"
 #include "org_wpilib_hardware_hal_ThreadsJNI.h"
 #include "wpi/hal/Threads.h"
+#include "wpi/hal/Types.h"
 
 using namespace wpi::hal;
 

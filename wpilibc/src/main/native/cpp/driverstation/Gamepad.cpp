@@ -6,10 +6,14 @@
 
 #include <algorithm>
 #include <cmath>
+#include <cstdint>
 #include <string>
 
 #include "wpi/driverstation/DriverStation.hpp"
+#include "wpi/driverstation/TouchpadFinger.hpp"
+#include "wpi/driverstation/internal/DriverStationBackend.hpp"
 #include "wpi/event/BooleanEvent.hpp"
+#include "wpi/event/EventLoop.hpp"
 #include "wpi/math/util/MathUtil.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"
 #include "wpi/util/UsageReporting.hpp"

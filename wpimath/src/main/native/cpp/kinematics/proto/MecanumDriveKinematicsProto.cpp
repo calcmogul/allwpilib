@@ -4,6 +4,10 @@
 
 #include "wpi/math/kinematics/proto/MecanumDriveKinematicsProto.hpp"
 
+#include <optional>
+
+#include "wpi/math/geometry/Translation2d.hpp"
+#include "wpi/math/kinematics/MecanumDriveKinematics.hpp"
 #include "wpi/math/protobuf/kinematics.npb.h"
 #include "wpi/util/protobuf/ProtobufCallbacks.hpp"
 

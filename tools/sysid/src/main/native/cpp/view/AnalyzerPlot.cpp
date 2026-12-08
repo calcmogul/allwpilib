@@ -5,20 +5,31 @@
 #include "wpi/sysid/view/AnalyzerPlot.hpp"
 
 #include <algorithm>
+#include <array>
+#include <atomic>
 #include <cmath>
+#include <cstddef>
 #include <format>
 #include <functional>
 #include <mutex>
+#include <string_view>
 #include <utility>
 #include <vector>
 
+#include <imgui.h>
+#include <implot.h>
+
 #include "wpi/sysid/Util.hpp"
 #include "wpi/sysid/analysis/AnalysisManager.hpp"
+#include "wpi/sysid/analysis/AnalysisType.hpp"
 #include "wpi/sysid/analysis/ArmSim.hpp"
 #include "wpi/sysid/analysis/ElevatorSim.hpp"
 #include "wpi/sysid/analysis/FilteringUtils.hpp"
 #include "wpi/sysid/analysis/SimpleMotorSim.hpp"
-#include "wpi/units/math.hpp"
+#include "wpi/sysid/analysis/Storage.hpp"
+#include "wpi/units/base.hpp"
+#include "wpi/units/time.hpp"
+#include "wpi/util/Logger.hpp"
 
 using namespace sysid;
 

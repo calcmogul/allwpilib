@@ -7,6 +7,7 @@
 #include "commands/TeleopArcadeDrive.hpp"
 #include "wpi/commands2/CommandScheduler.hpp"
 #include "wpi/commands2/Commands.hpp"
+#include "wpi/framework/RobotBase.hpp"
 #include "wpi/tunables/Tunables.hpp"
 
 Robot::Robot() {

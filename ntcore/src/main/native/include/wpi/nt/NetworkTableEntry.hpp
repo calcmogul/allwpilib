@@ -13,7 +13,9 @@
 
 #include "wpi/nt/NetworkTableType.hpp"
 #include "wpi/nt/NetworkTableValue.hpp"
+#include "wpi/nt/ntcore_c.h"
 #include "wpi/nt/ntcore_cpp.hpp"
+#include "wpi/nt/ntcore_cpp_types.hpp"
 
 namespace wpi::nt {
 

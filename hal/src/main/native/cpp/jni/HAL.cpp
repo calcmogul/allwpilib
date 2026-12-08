@@ -11,6 +11,7 @@
 #endif
 
 #include <cassert>
+#include <cstdint>
 
 #include "HALUtil.hpp"
 #include "org_wpilib_hardware_hal_HAL.h"

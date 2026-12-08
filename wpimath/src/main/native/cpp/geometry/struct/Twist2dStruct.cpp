@@ -4,6 +4,13 @@
 
 #include "wpi/math/geometry/struct/Twist2dStruct.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
+
+#include "wpi/math/geometry/Twist2d.hpp"
+#include "wpi/util/struct/Struct.hpp"
+
 namespace {
 constexpr size_t DX_OFF = 0;
 constexpr size_t DY_OFF = DX_OFF + 8;

@@ -8,12 +8,15 @@
 
 #include <algorithm>
 
+#include <catch2/catch_message.hpp>
 #include <catch2/catch_test_macros.hpp>
+#include <catch2/matchers/catch_matchers.hpp>
 #include <catch2/matchers/catch_matchers_floating_point.hpp>
 
 #include "wpi/hal/HAL.h"
 #include "wpi/hal/simulation/MockHooks.h"
 #include "wpi/simulation/SimHooks.hpp"
+#include "wpi/units/time.hpp"
 
 using namespace wpi;
 

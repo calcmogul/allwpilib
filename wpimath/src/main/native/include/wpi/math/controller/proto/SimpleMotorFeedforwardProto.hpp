@@ -4,9 +4,13 @@
 
 #pragma once
 
-#include "pb.h"
+#include <optional>
+#include <ratio>
+
 #include "wpi/math/controller/SimpleMotorFeedforward.hpp"
 #include "wpi/math/protobuf/controller.npb.h"
+#include "wpi/units/angle.hpp"
+#include "wpi/units/base.hpp"
 #include "wpi/units/length.hpp"
 #include "wpi/util/protobuf/Protobuf.hpp"
 

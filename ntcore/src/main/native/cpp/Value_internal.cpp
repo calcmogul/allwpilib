@@ -4,6 +4,11 @@
 
 #include "Value_internal.hpp"
 
+#include <cstdint>
+
+#include "wpi/nt/NetworkTableValue.hpp"
+#include "wpi/nt/ntcore_c.h"
+
 using namespace wpi::nt;
 
 Value wpi::nt::ConvertNumericValue(const Value& value, NT_Type type) {

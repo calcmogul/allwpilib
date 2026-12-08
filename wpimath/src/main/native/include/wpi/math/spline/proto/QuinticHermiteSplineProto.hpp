@@ -4,6 +4,8 @@
 
 #pragma once
 
+#include <optional>
+
 #include "wpi/math/protobuf/spline.npb.h"
 #include "wpi/math/spline/QuinticHermiteSpline.hpp"
 #include "wpi/util/SymbolExports.hpp"

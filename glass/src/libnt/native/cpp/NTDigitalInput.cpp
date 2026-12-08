@@ -5,6 +5,9 @@
 #include "wpi/glass/networktables/NTDigitalInput.hpp"
 
 #include <format>
+#include <string_view>
+
+#include "wpi/nt/NetworkTableInstance.hpp"
 
 using namespace wpi::glass;
 

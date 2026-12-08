@@ -7,6 +7,7 @@
 #include <catch2/catch_test_macros.hpp>
 
 #include "../MockLogger.hpp"
+#include "wpi/nt/NetworkTableValue.hpp"
 #include "wpi/nt/ntcore_cpp.hpp"
 #include "wpi/util/json.hpp"
 

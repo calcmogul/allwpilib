@@ -4,8 +4,13 @@
 
 #include "wpi/telemetry/TelemetryRegistry.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <functional>
 #include <memory>
+#include <mutex>
 #include <print>
+#include <span>
 #include <string>
 #include <string_view>
 #include <utility>

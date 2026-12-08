@@ -3,13 +3,17 @@
 // the WPILib BSD license file in the root directory of this project.
 
 #include <chrono>
+#include <cstddef>
+#include <mutex>
 #include <thread>
+#include <utility>
 #include <vector>
 
 #include <catch2/catch_test_macros.hpp>
 #include <catch2/generators/catch_generators.hpp>
 
 #include "TestPrinters.hpp"
+#include "wpi/nt/ntcore_c.h"
 #include "wpi/nt/ntcore_cpp.hpp"
 #include "wpi/util/Synchronization.hpp"
 #include "wpi/util/mutex.hpp"

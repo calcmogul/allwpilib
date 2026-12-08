@@ -8,9 +8,7 @@
 #include <vector>
 
 #include <ImNodeFlow.h>
-#ifndef RUNNING_FILTERDESIGNER_TESTS
 #include <imgui.h>
-#endif
 
 #include "wpi/filterdesigner/graph/Topology.hpp"
 

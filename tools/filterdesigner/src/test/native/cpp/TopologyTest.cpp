@@ -4,8 +4,6 @@
 
 #include "wpi/filterdesigner/graph/Topology.hpp"
 
-#include <algorithm>
-#include <memory>
 #include <string>
 #include <string_view>
 

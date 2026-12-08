@@ -4,9 +4,17 @@
 
 #include "Sftp.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
+#include <stdexcept>
 #include <string>
+#include <string_view>
 #include <utility>
 #include <vector>
+
+#include <libssh/libssh.h>
+#include <libssh/sftp.h>
 
 using namespace sftp;
 

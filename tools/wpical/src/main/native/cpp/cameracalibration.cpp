@@ -4,7 +4,13 @@
 
 #include "cameracalibration.hpp"
 
+#include <atomic>
+#include <chrono>
+#include <cstddef>
+#include <functional>
 #include <memory>
+#include <mutex>
+#include <optional>
 #include <queue>
 #include <string>
 #include <thread>
@@ -14,10 +20,16 @@
 #include <Eigen/Core>
 #include <mrcal_wrapper.h>
 #include <opencv2/core/eigen.hpp>
+#include <opencv2/core/mat.hpp>
+#include <opencv2/core/types.hpp>
+#include <opencv2/imgproc.hpp>
 #include <opencv2/objdetect/aruco_board.hpp>
-#include <opencv2/opencv.hpp>
+#include <opencv2/objdetect/aruco_dictionary.hpp>
+#include <opencv2/objdetect/charuco_detector.hpp>
 #include <opencv2/videoio.hpp>
 
+#include "basic-geometry.h"
+#include "wpi/util/json.hpp"
 #include "wpi/util/mutex.hpp"
 
 static bool filter(std::vector<cv::Point2f> charucoCorners,

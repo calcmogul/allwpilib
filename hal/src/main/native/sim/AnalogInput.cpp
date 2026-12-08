@@ -4,11 +4,15 @@
 
 #include "wpi/hal/AnalogInput.h"
 
+#include <cstdint>
+
 #include "AnalogInternal.hpp"
 #include "HALInitializer.hpp"
 #include "PortsInternal.hpp"
 #include "mockdata/AnalogInDataInternal.hpp"
 #include "wpi/hal/ErrorHandling.hpp"
+#include "wpi/hal/Errors.h"
+#include "wpi/hal/Types.h"
 
 using namespace wpi::hal;
 

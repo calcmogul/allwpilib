@@ -6,6 +6,9 @@
 
 #include <vector>
 
+#include "wpi/cs/VideoProperty.hpp"
+#include "wpi/cs/cscore_c.h"
+#include "wpi/cs/cscore_cpp.hpp"
 #include "wpi/util/json.hpp"
 
 using namespace wpi::cs;

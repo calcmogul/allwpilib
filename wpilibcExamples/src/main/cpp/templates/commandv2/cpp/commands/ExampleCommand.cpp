@@ -4,6 +4,8 @@
 
 #include "commands/ExampleCommand.hpp"
 
+#include "subsystems/ExampleSubsystem.hpp"
+
 ExampleCommand::ExampleCommand(ExampleSubsystem* subsystem)
     : subsystem{subsystem} {
   // Register that this command requires the subsystem.

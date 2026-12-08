@@ -4,7 +4,11 @@
 
 #include "wpi/romi/RomiGyro.hpp"
 
+#include <string_view>
+
 #include "wpi/telemetry/TelemetryTable.hpp"
+#include "wpi/units/angle.hpp"
+#include "wpi/units/angular_velocity.hpp"
 
 using namespace wpi::romi;
 

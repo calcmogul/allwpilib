@@ -4,7 +4,6 @@
 
 #include "wpi/simulation/PWMMotorControllerSim.hpp"
 
-#include "wpi/hal/SimDevice.h"
 #include "wpi/simulation/SimDeviceSim.hpp"
 
 using namespace wpi;

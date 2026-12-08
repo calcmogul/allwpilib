@@ -7,10 +7,13 @@
 #include <stdint.h>
 
 #include <string>
+#include <string_view>
 #include <utility>
 #include <vector>
 
+#include "wpi/cs/VideoMode.hpp"
 #include "wpi/cs/VideoProperty.hpp"
+#include "wpi/cs/cscore_c.h"
 #include "wpi/cs/cscore_cpp.hpp"
 #include "wpi/util/PixelFormat.hpp"
 

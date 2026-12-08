@@ -6,11 +6,12 @@
 
 #include <atomic>
 #include <chrono>
+#include <cstdint>
 
 #include <catch2/catch_test_macros.hpp>
-#include <catch2/matchers/catch_matchers_floating_point.hpp>
 
 #include "wpi/simulation/SimHooks.hpp"
+#include "wpi/units/time.hpp"
 
 using namespace wpi;
 

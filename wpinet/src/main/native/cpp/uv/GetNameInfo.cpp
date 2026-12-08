@@ -6,8 +6,10 @@
 
 #include <functional>
 #include <memory>
+#include <string_view>
 #include <utility>
 
+#include "wpi/net/uv/Error.hpp"
 #include "wpi/net/uv/Loop.hpp"
 #include "wpi/net/uv/util.hpp"
 

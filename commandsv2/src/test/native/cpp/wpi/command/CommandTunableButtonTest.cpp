@@ -3,6 +3,9 @@
 // the WPILib BSD license file in the root directory of this project.
 
 #include <memory>
+#include <optional>
+
+#include <catch2/catch_test_macros.hpp>
 
 #include "CommandTestBase.hpp"
 #include "wpi/backend/NetworkTablesTunableBackend.hpp"

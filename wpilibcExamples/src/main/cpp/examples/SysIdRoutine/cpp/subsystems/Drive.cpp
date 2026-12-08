@@ -4,7 +4,12 @@
 
 #include "subsystems/Drive.hpp"
 
+#include <functional>
+
+#include "Constants.hpp"
+#include "wpi/commands2/CommandPtr.hpp"
 #include "wpi/commands2/Commands.hpp"
+#include "wpi/commands2/sysid/SysIdRoutine.hpp"
 
 Drive::Drive() {
   leftMotor.AddFollower(wpi::PWMSparkMax{constants::drive::LEFT_MOTOR2_PORT});

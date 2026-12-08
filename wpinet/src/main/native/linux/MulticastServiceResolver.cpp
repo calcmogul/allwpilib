@@ -6,13 +6,17 @@
 
 #include <arpa/inet.h>
 
+#include <cstddef>
+#include <cstdint>
+#include <functional>
 #include <memory>
+#include <mutex>
 #include <string>
+#include <string_view>
 #include <utility>
 
 #include "AvahiClient.hpp"
 #include "wpi/util/StringExtras.hpp"
-#include "wpi/util/mutex.hpp"
 
 using namespace wpi::net;
 

@@ -5,10 +5,10 @@
 #include "App.hpp"
 
 #include <memory>
+#include <span>
 #include <string_view>
 
 #include <imgui.h>
-#include <imgui_internal.h>
 #include <libssh/libssh.h>
 
 #include "Downloader.hpp"

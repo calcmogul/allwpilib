@@ -5,8 +5,11 @@
 #include "wpi/backend/DataLogTelemetryBackend.hpp"
 
 #include <atomic>
+#include <cstdint>
 #include <format>
 #include <memory>
+#include <mutex>
+#include <span>
 #include <string>
 #include <string_view>
 #include <type_traits>

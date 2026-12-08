@@ -5,11 +5,16 @@
 #pragma once
 
 #include <atomic>
+#include <cstddef>
+#include <cstdint>
 #include <memory>
+#include <mutex>
 #include <string>
 #include <string_view>
 #include <utility>
 #include <vector>
+
+#include <opencv2/core/mat.hpp>
 
 #include "Image.hpp"
 #include "wpi/util/PixelFormat.hpp"

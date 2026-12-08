@@ -7,6 +7,10 @@
 #include <memory>
 
 #include "wpi/commands2/button/CommandGenericHID.hpp"
+#include "wpi/commands2/button/Trigger.hpp"
+#include "wpi/driverstation/DriverStation.hpp"
+#include "wpi/driverstation/Gamepad.hpp"
+#include "wpi/event/EventLoop.hpp"
 
 using namespace wpi::cmd;
 

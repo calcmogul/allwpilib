@@ -4,8 +4,17 @@
 
 #include "wpi/simulation/FlywheelSim.hpp"
 
+#include <array>
+
+#include "wpi/math/system/DCMotor.hpp"
+#include "wpi/math/system/LinearSystem.hpp"
+#include "wpi/simulation/LinearSystemSim.hpp"
 #include "wpi/system/RobotController.hpp"
-#include "wpi/util/MathExtras.hpp"
+#include "wpi/units/angular_acceleration.hpp"
+#include "wpi/units/angular_velocity.hpp"
+#include "wpi/units/current.hpp"
+#include "wpi/units/torque.hpp"
+#include "wpi/units/voltage.hpp"
 
 using namespace wpi;
 using namespace wpi::sim;

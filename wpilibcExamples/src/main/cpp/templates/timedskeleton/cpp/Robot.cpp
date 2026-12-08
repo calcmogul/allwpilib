@@ -4,6 +4,8 @@
 
 #include "Robot.hpp"
 
+#include "wpi/framework/RobotBase.hpp"
+
 Robot::Robot() {}
 void Robot::RobotPeriodic() {}
 

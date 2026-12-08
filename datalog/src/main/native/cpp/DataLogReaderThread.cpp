@@ -4,9 +4,14 @@
 
 #include "wpi/datalog/DataLogReaderThread.hpp"
 
+#include <cstdint>
+#include <mutex>
+#include <span>
 #include <string>
 #include <utility>
 
+#include "wpi/datalog/DataLogReader.hpp"
+#include "wpi/util/DenseMap.hpp"
 #include "wpi/util/StringExtras.hpp"
 #include "wpi/util/print.hpp"
 

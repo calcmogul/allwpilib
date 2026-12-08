@@ -4,9 +4,11 @@
 
 #include "wpi/commands2/RepeatCommand.hpp"
 
+#include <memory>
 #include <string>
 #include <utility>
 
+#include "wpi/commands2/Command.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"
 
 using namespace wpi::cmd;

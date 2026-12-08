@@ -11,8 +11,6 @@
 #include <utility>
 #include <vector>
 
-#include <imgui.h>
-
 #include "wpi/filterdesigner/graph/FilterDesignerNode.hpp"
 #include "wpi/filterdesigner/graph/Graph.hpp"
 #include "wpi/filterdesigner/nodes/StatusText.hpp"

@@ -4,8 +4,11 @@
 
 #include "wpi/system/Tracer.hpp"
 
+#include <chrono>
 #include <format>
+#include <string_view>
 
+#include "wpi/hal/monotonic_clock.hpp"
 #include "wpi/system/Errors.hpp"
 #include "wpi/util/SmallString.hpp"
 #include "wpi/util/raw_ostream.hpp"

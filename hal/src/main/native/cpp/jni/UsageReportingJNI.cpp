@@ -5,11 +5,13 @@
 #include <jni.h>
 
 #include <cassert>
+#include <cstdint>
 
 #include "org_wpilib_hardware_hal_UsageReportingJNI.h"
 #include "wpi/hal/UsageReporting.h"
 #include "wpi/util/jni_util.hpp"
 #include "wpi/util/string.h"
+#include "wpi/util/string.hpp"
 
 using namespace wpi::util::java;
 

@@ -4,8 +4,11 @@
 
 #include "Drivetrain.hpp"
 #include "wpi/driverstation/DualShock4Controller.hpp"
+#include "wpi/framework/RobotBase.hpp"
 #include "wpi/framework/TimedRobot.hpp"
 #include "wpi/math/filter/SlewRateLimiter.hpp"
+#include "wpi/units/dimensionless.hpp"
+#include "wpi/units/time.hpp"
 
 class Robot : public wpi::TimedRobot {
  public:

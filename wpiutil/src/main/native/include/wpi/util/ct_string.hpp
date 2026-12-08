@@ -7,6 +7,7 @@
 #include <stdint.h>
 
 #include <array>
+#include <cstddef>
 #include <limits>
 #include <stdexcept>
 #include <string>

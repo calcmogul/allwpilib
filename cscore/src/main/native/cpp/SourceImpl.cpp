@@ -5,18 +5,31 @@
 #include "SourceImpl.hpp"
 
 #include <algorithm>
+#include <chrono>
+#include <cstdint>
 #include <cstring>
 #include <memory>
+#include <mutex>
+#include <stdexcept>
 #include <string>
+#include <string_view>
 #include <utility>
 #include <vector>
 
+#include "Frame.hpp"
+#include "Image.hpp"
 #include "Log.hpp"
 #include "Notifier.hpp"
+#include "PropertyImpl.hpp"
 #include "Telemetry.hpp"
+#include "wpi/cs/VideoMode.hpp"
+#include "wpi/cs/cscore_c.h"
+#include "wpi/util/Logger.hpp"
 #include "wpi/util/PixelFormat.hpp"
+#include "wpi/util/RawFrame.h"
 #include "wpi/util/StringExtras.hpp"
 #include "wpi/util/json.hpp"
+#include "wpi/util/raw_ostream.hpp"
 #include "wpi/util/timestamp.hpp"
 
 using namespace wpi::cs;

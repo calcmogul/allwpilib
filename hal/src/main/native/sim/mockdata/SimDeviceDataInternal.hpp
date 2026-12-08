@@ -6,14 +6,18 @@
 
 #include <stdint.h>
 
+#include <cstddef>
 #include <memory>
+#include <mutex>
 #include <string>
 #include <utility>
 #include <vector>
 
+#include "wpi/hal/Types.h"
 #include "wpi/hal/Value.h"
 #include "wpi/hal/simulation/NotifyListener.hpp"
 #include "wpi/hal/simulation/SimDeviceData.h"
+#include "wpi/util/Compiler.hpp"
 #include "wpi/util/StringExtras.hpp"
 #include "wpi/util/StringMap.hpp"
 #include "wpi/util/UidVector.hpp"

@@ -4,8 +4,12 @@
 
 #include "wpi/commands2/ParallelRaceGroup.hpp"
 
+#include <memory>
 #include <utility>
 #include <vector>
+
+#include "wpi/commands2/Command.hpp"
+#include "wpi/system/Errors.hpp"
 
 using namespace wpi::cmd;
 

@@ -3,6 +3,8 @@
 // the WPILib BSD license file in the root directory of this project.
 
 #include <algorithm>
+#include <cstdint>
+#include <span>
 #include <string>
 #include <string_view>
 #include <utility>
@@ -13,6 +15,7 @@
 #include "TestPrinters.hpp"
 #include "Value_internal.hpp"
 #include "wpi/nt/NetworkTableValue.hpp"
+#include "wpi/nt/ntcore_c.h"
 #include "wpi/util/string.hpp"
 
 using namespace std::string_view_literals;

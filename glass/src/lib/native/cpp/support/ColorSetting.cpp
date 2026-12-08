@@ -4,6 +4,8 @@
 
 #include "wpi/glass/support/ColorSetting.hpp"
 
+#include <vector>
+
 using namespace wpi::glass;
 
 ColorSetting::ColorSetting(std::vector<float>& color) : m_color{color} {

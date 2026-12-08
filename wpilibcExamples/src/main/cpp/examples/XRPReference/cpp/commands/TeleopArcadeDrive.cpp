@@ -4,6 +4,7 @@
 
 #include "commands/TeleopArcadeDrive.hpp"
 
+#include <functional>
 #include <utility>
 
 #include "subsystems/Drivetrain.hpp"

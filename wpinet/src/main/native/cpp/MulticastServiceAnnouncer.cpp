@@ -4,11 +4,16 @@
 
 #include "wpi/net/MulticastServiceAnnouncer.hpp"
 
+#include <cstddef>
+#include <cstdint>
 #include <memory>
+#include <mutex>
+#include <string_view>
 #include <utility>
 #include <vector>
 
 #include "MulticastHandleManager.hpp"
+#include "wpi/net/MulticastServiceAnnouncer.h"
 
 extern "C" {
 

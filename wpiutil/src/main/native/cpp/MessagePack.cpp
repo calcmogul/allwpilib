@@ -4,7 +4,10 @@
 
 #include "wpi/util/MessagePack.hpp"
 
+#include <cstdint>
 #include <string>
+
+#include "wpi/util/mpack.h"
 
 using namespace mpack;
 

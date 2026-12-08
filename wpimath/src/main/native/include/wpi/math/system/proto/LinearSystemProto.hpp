@@ -4,8 +4,10 @@
 
 #pragma once
 
+#include <optional>
 #include <utility>
 
+#include "wpi/math/linalg/EigenCore.hpp"
 #include "wpi/math/linalg/proto/MatrixProto.hpp"
 #include "wpi/math/protobuf/system.npb.h"
 #include "wpi/math/system/LinearSystem.hpp"

@@ -5,10 +5,10 @@
 #include "wpi/simulation/AddressableLEDSim.hpp"
 
 #include <memory>
-#include <stdexcept>
 
 #include "wpi/hal/simulation/AddressableLEDData.h"
 #include "wpi/hardware/led/AddressableLED.hpp"
+#include "wpi/simulation/CallbackStore.hpp"
 
 using namespace wpi;
 using namespace wpi::sim;

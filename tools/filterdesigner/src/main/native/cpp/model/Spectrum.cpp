@@ -9,6 +9,8 @@
 #include <complex>
 #include <cstddef>
 #include <numbers>
+#include <optional>
+#include <span>
 #include <vector>
 
 #include "pocketfft_hdronly.h"

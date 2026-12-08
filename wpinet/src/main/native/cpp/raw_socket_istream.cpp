@@ -4,6 +4,8 @@
 
 #include "wpi/net/raw_socket_istream.hpp"
 
+#include <cstddef>
+
 #include "wpi/net/NetworkStream.hpp"
 
 using namespace wpi::net;

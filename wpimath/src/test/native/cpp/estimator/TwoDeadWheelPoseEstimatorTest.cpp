@@ -4,7 +4,6 @@
 
 #include "wpi/math/estimator/TwoDeadWheelPoseEstimator.hpp"
 
-#include <cstddef>
 #include <functional>
 #include <limits>
 #include <numbers>
@@ -21,7 +20,7 @@
 #include "wpi/math/geometry/Rotation2d.hpp"
 #include "wpi/math/geometry/Translation2d.hpp"
 #include "wpi/math/kinematics/ChassisVelocities.hpp"
-#include "wpi/math/kinematics/SwerveModulePosition.hpp"
+#include "wpi/math/linalg/EigenCore.hpp"
 #include "wpi/math/trajectory/DrivetrainSplineSample.hpp"
 #include "wpi/math/trajectory/DrivetrainSplineTrajectory.hpp"
 #include "wpi/math/trajectory/DrivetrainSplineTrajectoryGenerator.hpp"

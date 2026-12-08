@@ -6,6 +6,7 @@
 
 #include <memory>
 
+#include "wpi/halsim/ws_core/WSHalProviders.hpp"
 #include "wpi/halsim/ws_core/WSProviderContainer.hpp"
 #include "wpi/halsim/ws_core/WSProvider_Analog.hpp"
 #include "wpi/halsim/ws_core/WSProvider_DIO.hpp"
@@ -13,7 +14,9 @@
 #include "wpi/halsim/ws_core/WSProvider_Encoder.hpp"
 #include "wpi/halsim/ws_core/WSProvider_HAL.hpp"
 #include "wpi/halsim/ws_core/WSProvider_SimDevice.hpp"
+#include "wpi/halsim/xrp/HALSimXRP.hpp"
 #include "wpi/net/EventLoopRunner.hpp"
+#include "wpi/net/uv/Loop.hpp"
 
 using namespace wpilibxrp;
 using namespace wpilibws;

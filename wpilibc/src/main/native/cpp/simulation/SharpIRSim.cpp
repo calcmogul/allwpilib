@@ -4,7 +4,7 @@
 
 #include "wpi/simulation/SharpIRSim.hpp"
 
-#include "wpi/hal/SimDevice.h"
+#include "wpi/hardware/range/SharpIR.hpp"
 #include "wpi/simulation/SimDeviceSim.hpp"
 #include "wpi/units/length.hpp"
 

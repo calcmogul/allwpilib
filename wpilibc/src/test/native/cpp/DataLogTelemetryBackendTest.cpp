@@ -7,6 +7,7 @@
 #include <stdint.h>
 
 #include <array>
+#include <cstddef>
 #include <memory>
 #include <span>
 #include <string>
@@ -23,7 +24,6 @@
 #include "wpi/math/geometry/proto/Translation2dProto.hpp"
 #include "wpi/math/geometry/struct/Translation2dStruct.hpp"
 #include "wpi/telemetry/Telemetry.hpp"
-#include "wpi/telemetry/TelemetryEntry.hpp"
 #include "wpi/telemetry/TelemetryRegistry.hpp"
 #include "wpi/units/length.hpp"
 #include "wpi/util/Logger.hpp"

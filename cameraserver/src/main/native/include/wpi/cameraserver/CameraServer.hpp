@@ -12,6 +12,8 @@
 #include "wpi/cs/CvSource.hpp"
 #include "wpi/cs/MjpegServer.hpp"
 #include "wpi/cs/UsbCamera.hpp"
+#include "wpi/cs/VideoSink.hpp"
+#include "wpi/cs/VideoSource.hpp"
 #include "wpi/util/PixelFormat.hpp"
 
 namespace wpi {

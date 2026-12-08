@@ -4,9 +4,13 @@
 
 #include "wpi/hardware/expansionhub/ExpansionHub.hpp"
 
+#include <array>
 #include <chrono>
+#include <cstdint>
 #include <format>
 #include <memory>
+#include <mutex>
+#include <optional>
 #include <string>
 #include <thread>
 
@@ -18,7 +22,9 @@
 #include "wpi/system/Errors.hpp"
 #include "wpi/system/SystemServer.hpp"
 #include "wpi/system/Timer.hpp"
+#include "wpi/units/time.hpp"
 #include "wpi/util/UsageReporting.hpp"
+#include "wpi/util/mutex.hpp"
 
 using namespace wpi;
 

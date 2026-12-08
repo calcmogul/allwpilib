@@ -9,6 +9,7 @@
 #include "server/MessagePackWriter.hpp"
 #include "server/ServerTopic.hpp"
 #include "wpi/util/MessagePack.hpp"
+#include "wpi/util/mpack.h"
 
 using namespace wpi::nt::server;
 using namespace mpack;

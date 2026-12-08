@@ -6,20 +6,26 @@
 
 #include <sys/types.h>
 
+#include <atomic>
+#include <cstddef>
+#include <cstdint>
 #include <format>
 #include <memory>
 #include <mutex>
 #include <string>
 #include <string_view>
+#include <thread>
 #include <utility>
 #include <vector>
 
 #include <catch2/catch_test_macros.hpp>
-#include <catch2/matchers/catch_matchers_floating_point.hpp>
 
 #include "wpi/driverstation/RobotState.hpp"
+#include "wpi/nt/ntcore_cpp.hpp"
+#include "wpi/opmode/OpMode.hpp"
 #include "wpi/simulation/DriverStationSim.hpp"
 #include "wpi/simulation/SimHooks.hpp"
+#include "wpi/units/time.hpp"
 #include "wpi/util/Color.hpp"
 #include "wpi/util/string.hpp"
 

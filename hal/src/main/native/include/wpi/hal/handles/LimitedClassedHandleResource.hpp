@@ -8,6 +8,7 @@
 
 #include <array>
 #include <memory>
+#include <mutex>
 
 #include "wpi/hal/Types.h"
 #include "wpi/hal/handles/HandlesInternal.hpp"

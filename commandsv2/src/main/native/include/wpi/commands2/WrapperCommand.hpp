@@ -11,10 +11,13 @@
 
 #include <concepts>
 #include <memory>
+#include <type_traits>
 #include <utility>
 
 #include "wpi/commands2/Command.hpp"
 #include "wpi/commands2/CommandHelper.hpp"
+#include "wpi/commands2/Subsystem.hpp"
+#include "wpi/util/SmallSet.hpp"
 
 namespace wpi::cmd {
 /**

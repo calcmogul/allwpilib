@@ -2,9 +2,15 @@
 // Open Source Software; you can modify and/or share it under the terms of
 // the WPILib BSD license file in the root directory of this project.
 
+#include <span>
+
+#include <catch2/catch_test_macros.hpp>
+
 #include "CommandTestBase.hpp"
-#include "wpi/commands2/Command.hpp"
+#include "wpi/commands2/Requirements.hpp"
 #include "wpi/commands2/RunCommand.hpp"
+#include "wpi/commands2/Subsystem.hpp"
+#include "wpi/util/SmallSet.hpp"
 #include "wpi/util/array.hpp"
 
 using namespace wpi::cmd;

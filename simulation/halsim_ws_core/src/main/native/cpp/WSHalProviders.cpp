@@ -4,8 +4,11 @@
 
 #include "wpi/halsim/ws_core/WSHalProviders.hpp"
 
+#include <cstdint>
 #include <format>
 #include <memory>
+
+#include "wpi/halsim/ws_core/HALSimBaseWebSocketConnection.hpp"
 
 namespace wpilibws {
 

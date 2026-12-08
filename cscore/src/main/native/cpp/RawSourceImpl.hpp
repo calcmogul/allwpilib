@@ -9,6 +9,9 @@
 
 #include "ConfigurableSourceImpl.hpp"
 #include "SourceImpl.hpp"
+#include "wpi/cs/VideoMode.hpp"
+#include "wpi/util/Logger.hpp"
+#include "wpi/util/RawFrame.h"
 
 namespace wpi::cs {
 

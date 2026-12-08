@@ -6,7 +6,10 @@
 
 #include <jni.h>
 
+#include <cstdint>
+
 #include "SimulatorJNI.hpp"
+#include "wpi/hal/DriverStationTypes.h"
 #include "wpi/hal/Types.h"
 #include "wpi/hal/simulation/DriverStationData.h"
 #include "wpi/util/jni_util.hpp"

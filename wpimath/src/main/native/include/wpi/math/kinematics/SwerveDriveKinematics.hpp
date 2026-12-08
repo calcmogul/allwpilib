@@ -21,7 +21,6 @@
 #include "wpi/math/kinematics/SwerveModulePosition.hpp"
 #include "wpi/math/kinematics/SwerveModuleVelocity.hpp"
 #include "wpi/math/linalg/EigenCore.hpp"
-#include "wpi/math/util/MathShared.hpp"
 #include "wpi/units/acceleration.hpp"
 #include "wpi/units/angle.hpp"
 #include "wpi/units/angular_acceleration.hpp"

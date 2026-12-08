@@ -4,9 +4,14 @@
 
 #include <jni.h>
 
+#include <cstddef>
+#include <cstdint>
+
 #include "HALUtil.hpp"
 #include "org_wpilib_hardware_hal_AddressableLEDJNI.h"
 #include "wpi/hal/AddressableLED.h"
+#include "wpi/hal/AddressableLEDTypes.h"
+#include "wpi/hal/Types.h"
 #include "wpi/util/jni_util.hpp"
 
 using namespace wpi::hal;

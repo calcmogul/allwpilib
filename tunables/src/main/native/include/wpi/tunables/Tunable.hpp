@@ -19,7 +19,6 @@
 #include "wpi/tunables/detail/TunableDetail.hpp"
 #include "wpi/tunables/detail/TunableMember.hpp"
 #include "wpi/tunables/detail/TunableTypeTraits.hpp"
-#include "wpi/tunables/detail/TunableTypeValue.hpp"
 #include "wpi/util/protobuf/Protobuf.hpp"
 #include "wpi/util/struct/Struct.hpp"
 

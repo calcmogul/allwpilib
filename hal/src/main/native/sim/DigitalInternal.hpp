@@ -9,6 +9,7 @@
 #include <string>
 
 #include "PortsInternal.hpp"
+#include "wpi/hal/Types.h"
 #include "wpi/hal/handles/DigitalHandleResource.hpp"
 
 namespace wpi::hal {

@@ -4,7 +4,10 @@
 
 #include "wpi/commands2/CommandPtr.hpp"
 
+#include <memory>
 #include <utility>
+
+#include <catch2/catch_test_macros.hpp>
 
 #include "CommandTestBase.hpp"
 #include "wpi/commands2/CommandScheduler.hpp"

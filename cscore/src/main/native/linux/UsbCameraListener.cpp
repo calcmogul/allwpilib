@@ -10,6 +10,7 @@
 #include "wpi/net/EventLoopRunner.hpp"
 #include "wpi/net/uv/FsEvent.hpp"
 #include "wpi/net/uv/Timer.hpp"
+#include "wpi/util/Logger.hpp"
 #include "wpi/util/StringExtras.hpp"
 
 using namespace wpi::cs;

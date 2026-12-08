@@ -4,8 +4,11 @@
 
 #include "wpi/telemetry/DiscardTelemetryBackend.hpp"
 
+#include <cstdint>
 #include <memory>
+#include <span>
 #include <string>
+#include <string_view>
 
 #include "wpi/telemetry/TelemetryEntry.hpp"
 

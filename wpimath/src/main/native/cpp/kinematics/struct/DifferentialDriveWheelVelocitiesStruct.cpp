@@ -4,6 +4,13 @@
 
 #include "wpi/math/kinematics/struct/DifferentialDriveWheelVelocitiesStruct.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
+
+#include "wpi/math/kinematics/DifferentialDriveWheelVelocities.hpp"
+#include "wpi/util/struct/Struct.hpp"
+
 namespace {
 constexpr size_t LEFT_OFF = 0;
 constexpr size_t RIGHT_OFF = LEFT_OFF + 8;

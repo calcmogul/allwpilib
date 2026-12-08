@@ -4,9 +4,13 @@
 
 #include "LoggerImpl.hpp"
 
+#include <mutex>
 #include <string>
+#include <string_view>
 
 #include "IListenerStorage.hpp"
+#include "wpi/nt/ntcore_c.h"
+#include "wpi/nt/ntcore_cpp.hpp"
 #include "wpi/util/Logger.hpp"
 #include "wpi/util/fs.hpp"
 #include "wpi/util/print.hpp"

@@ -2,6 +2,7 @@
 
 #include <stdint.h>
 
+#include <cstddef>
 #include <memory>
 
 #ifdef DIRECT_LINK_AVAHI

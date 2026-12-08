@@ -4,7 +4,10 @@
 
 #include "Robot.hpp"
 
+#include "wpi/framework/RobotBase.hpp"
+#include "wpi/framework/TimesliceRobot.hpp"
 #include "wpi/tunables/Tunables.hpp"
+#include "wpi/units/time.hpp"
 #include "wpi/util/print.hpp"
 
 // Run robot periodic() functions for 5 ms, and run controllers every 10 ms

@@ -4,12 +4,13 @@
 
 #include "LocalDataLoggerEntry.hpp"
 
+#include <cstdint>
 #include <format>
 #include <string>
 #include <string_view>
 
 #include "wpi/nt/NetworkTableValue.hpp"
-#include "wpi/util/StringExtras.hpp"
+#include "wpi/nt/ntcore_c.h"
 
 using namespace wpi::nt::local;
 

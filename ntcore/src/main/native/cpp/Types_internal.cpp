@@ -4,6 +4,10 @@
 
 #include "Types_internal.hpp"
 
+#include <string_view>
+
+#include "wpi/nt/ntcore_c.h"
+
 std::string_view wpi::nt::TypeToString(NT_Type type) {
   switch (type) {
     case NT_BOOLEAN:

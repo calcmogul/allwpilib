@@ -5,12 +5,17 @@
 #include "wpi/filterdesigner/nodes/WpiLogSourceNodeLogic.hpp"
 
 #include <algorithm>
+#include <cstdint>
 #include <optional>
 #include <span>
 #include <string>
 #include <string_view>
 #include <utility>
 #include <vector>
+
+#include "wpi/filterdesigner/io/WpiLogSource.hpp"
+#include "wpi/filterdesigner/model/Signal.hpp"
+#include "wpi/filterdesigner/nodes/NameTree.hpp"
 
 namespace wpi::filterdesigner {
 

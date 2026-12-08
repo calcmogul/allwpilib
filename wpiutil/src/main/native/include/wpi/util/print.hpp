@@ -5,6 +5,7 @@
 #pragma once
 
 #include <cstdio>
+#include <format>
 #include <print>
 #include <system_error>
 #include <utility>

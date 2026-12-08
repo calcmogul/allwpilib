@@ -5,11 +5,17 @@
 #include <jni.h>
 
 #include <cassert>
+#include <cstddef>
+#include <cstdint>
+#include <cstring>
 
 #include "HALUtil.hpp"
 #include "org_wpilib_hardware_hal_can_CANJNI.h"
 #include "wpi/hal/CAN.h"
+#include "wpi/hal/CANAPITypes.h"
 #include "wpi/hal/Errors.h"
+#include "wpi/hal/Types.h"
+#include "wpi/util/SmallVector.hpp"
 #include "wpi/util/jni_util.hpp"
 
 using namespace wpi::hal;

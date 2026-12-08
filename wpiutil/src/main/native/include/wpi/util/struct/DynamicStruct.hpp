@@ -8,6 +8,7 @@
 
 #include <bit>
 #include <cassert>
+#include <cstddef>
 #include <span>
 #include <string>
 #include <string_view>

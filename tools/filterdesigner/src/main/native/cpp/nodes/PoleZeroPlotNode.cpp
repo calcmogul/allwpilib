@@ -6,27 +6,29 @@
 
 #include <algorithm>
 #include <array>
-#include <format>
 #include <memory>
 #include <optional>
 #include <utility>
 
 #include <ImNodeFlow.h>
+#include <imgui.h>
 
 #include "wpi/filterdesigner/graph/Graph.hpp"
 #include "wpi/filterdesigner/graph/JsonInt.hpp"
 #include "wpi/filterdesigner/graph/NodeRegistry.hpp"
 #include "wpi/filterdesigner/model/DesignedFilter.hpp"
 #include "wpi/filterdesigner/nodes/PlotPalette.hpp"
+#include "wpi/filterdesigner/nodes/PoleZeroPlotNodeLogic.hpp"
+#include "wpi/util/json.hpp"
 
 #ifndef RUNNING_FILTERDESIGNER_TESTS
 #include <cmath>
 #include <cstdio>
+#include <format>
 #include <numbers>
 #include <string>
 #include <vector>
 
-#include <imgui.h>
 #include <implot.h>
 
 #include "wpi/filterdesigner/graph/Topology.hpp"

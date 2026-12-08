@@ -6,6 +6,8 @@
 
 #include <atomic>
 
+#include "wpi/hal/Types.h"
+#include "wpi/hal/Value.h"
 #include "wpi/hal/simulation/SimDataValue.hpp"
 
 namespace wpi::hal {

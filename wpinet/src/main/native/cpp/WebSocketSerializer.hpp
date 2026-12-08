@@ -4,13 +4,17 @@
 
 #pragma once
 
+#include <cassert>
+#include <cstddef>
 #include <functional>
 #include <memory>
+#include <span>
 #include <utility>
 
 #include "WebSocketDebug.hpp"
 #include "wpi/net/WebSocket.hpp"
 #include "wpi/net/uv/Buffer.hpp"
+#include "wpi/net/uv/Error.hpp"
 #include "wpi/util/SmallVector.hpp"
 #include "wpi/util/SpanExtras.hpp"
 

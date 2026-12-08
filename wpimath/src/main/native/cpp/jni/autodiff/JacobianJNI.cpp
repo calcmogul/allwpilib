@@ -4,12 +4,14 @@
 
 #include <jni.h>
 
+#include <cstddef>
 #include <utility>
 #include <vector>
 
 #include <sleipnir/autodiff/jacobian.hpp>
 #include <sleipnir/autodiff/variable.hpp>
 #include <sleipnir/autodiff/variable_matrix.hpp>
+#include <sleipnir/util/empty.hpp>
 
 #include "../SleipnirJNIUtil.hpp"
 #include "org_wpilib_math_autodiff_JacobianJNI.h"

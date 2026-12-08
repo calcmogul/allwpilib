@@ -5,6 +5,7 @@
 #include "wpi/tunables/Tunables.hpp"
 
 #include <memory>
+#include <string_view>
 #include <utility>
 
 #include "wpi/tunables/TunableTable.hpp"

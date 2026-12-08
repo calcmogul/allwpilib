@@ -4,8 +4,10 @@
 
 #include "wpi/hardware/expansionhub/ExpansionHubCRServo.hpp"
 
+#include <algorithm>
 #include <format>
 
+#include "wpi/nt/ntcore_cpp.hpp"
 #include "wpi/system/Errors.hpp"
 #include "wpi/system/SystemServer.hpp"
 

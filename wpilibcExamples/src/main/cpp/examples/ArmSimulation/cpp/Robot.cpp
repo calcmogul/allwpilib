@@ -4,6 +4,8 @@
 
 #include "Robot.hpp"
 
+#include "wpi/framework/RobotBase.hpp"  // IWYU pragma: keep
+
 void Robot::SimulationPeriodic() {
   arm.SimulationPeriodic();
 }

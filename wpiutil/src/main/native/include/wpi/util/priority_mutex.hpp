@@ -9,8 +9,6 @@
 #include <pthread.h>
 #endif
 
-#include <mutex>
-
 namespace wpi::util {
 
 #if defined(__FIRST_SYSTEMCORE__) && !defined(WPI_USE_PRIORITY_MUTEX)

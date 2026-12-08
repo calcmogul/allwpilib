@@ -5,6 +5,8 @@
 #include "Robot.hpp"
 
 #include "Constants.hpp"
+#include "wpi/framework/RobotBase.hpp"  // IWYU pragma: keep
+#include "wpi/units/length.hpp"
 
 void Robot::RobotPeriodic() {
   // Update the telemetry, including mechanism visualization, regardless of

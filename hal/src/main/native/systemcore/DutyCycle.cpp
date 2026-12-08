@@ -4,14 +4,19 @@
 
 #include "wpi/hal/DutyCycle.h"
 
+#include <chrono>
+#include <cstdint>
 #include <cstdio>
 #include <thread>
+
+#include <mrclib/SmartIO.h>
 
 #include "HALInitializer.hpp"
 #include "PortsInternal.hpp"
 #include "SmartIo.hpp"
 #include "wpi/hal/ErrorHandling.hpp"
 #include "wpi/hal/Errors.h"
+#include "wpi/hal/Types.h"
 #include "wpi/hal/handles/HandlesInternal.hpp"
 #include "wpi/hal/monotonic_clock.hpp"
 

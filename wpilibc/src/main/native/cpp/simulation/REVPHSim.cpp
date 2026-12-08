@@ -4,9 +4,14 @@
 
 #include "wpi/simulation/REVPHSim.hpp"
 
+#include <cstdint>
 #include <memory>
 
+#include "wpi/hal/REVPH.h"
 #include "wpi/hal/simulation/REVPHData.h"
+#include "wpi/hardware/pneumatic/PneumaticsBase.hpp"
+#include "wpi/simulation/CallbackStore.hpp"
+#include "wpi/simulation/PneumaticsBaseSim.hpp"
 #include "wpi/util/SensorUtil.hpp"
 
 using namespace wpi;

@@ -5,9 +5,11 @@
 #include "wpi/hal/IMU.h"
 
 #include <cmath>
+#include <cstdint>
 
 #include "mockdata/IMUDataInternal.hpp"
 #include "wpi/hal/Errors.h"
+#include "wpi/hal/IMUTypes.h"
 
 using namespace wpi::hal;
 

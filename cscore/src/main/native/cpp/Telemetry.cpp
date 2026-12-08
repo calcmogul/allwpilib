@@ -5,13 +5,18 @@
 #include "Telemetry.hpp"
 
 #include <chrono>
+#include <condition_variable>
+#include <cstdint>
+#include <mutex>
 #include <utility>
 
 #include "Handle.hpp"
 #include "Instance.hpp"
 #include "Notifier.hpp"
 #include "SourceImpl.hpp"
+#include "wpi/cs/cscore_c.h"
 #include "wpi/util/DenseMap.hpp"
+#include "wpi/util/SafeThread.hpp"
 
 using namespace wpi::cs;
 

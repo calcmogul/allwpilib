@@ -4,6 +4,10 @@
 
 #include "wpi/math/kinematics/struct/DifferentialDriveWheelAccelerationsStruct.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
+
 #include "wpi/math/kinematics/DifferentialDriveWheelAccelerations.hpp"
 #include "wpi/util/struct/Struct.hpp"
 

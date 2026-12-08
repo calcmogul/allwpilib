@@ -4,7 +4,9 @@
 
 #include "ConnectionList.hpp"
 
+#include <mutex>
 #include <string>
+#include <string_view>
 #include <vector>
 
 #include "IListenerStorage.hpp"

@@ -6,9 +6,14 @@
 
 #include <algorithm>
 #include <bit>
+#include <cassert>
+#include <cstdint>
 #include <cstdio>
 #include <cstdlib>
 #include <cstring>
+#include <mutex>
+#include <optional>
+#include <span>
 #include <string>
 #include <utility>
 #include <vector>
@@ -17,6 +22,7 @@
 #include "wpi/util/Logger.hpp"
 #include "wpi/util/SmallString.hpp"
 #include "wpi/util/print.hpp"
+#include "wpi/util/string.h"
 #include "wpi/util/string.hpp"
 #include "wpi/util/timestamp.hpp"
 

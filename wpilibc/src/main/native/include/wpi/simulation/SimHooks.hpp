@@ -4,8 +4,6 @@
 
 #pragma once
 
-#include <stdint.h>
-
 #include "wpi/hal/DriverStationTypes.hpp"
 #include "wpi/hal/HAL.h"
 #include "wpi/units/time.hpp"

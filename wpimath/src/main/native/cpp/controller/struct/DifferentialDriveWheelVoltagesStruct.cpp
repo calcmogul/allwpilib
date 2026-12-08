@@ -4,6 +4,13 @@
 
 #include "wpi/math/controller/struct/DifferentialDriveWheelVoltagesStruct.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
+
+#include "wpi/math/controller/DifferentialDriveWheelVoltages.hpp"
+#include "wpi/util/struct/Struct.hpp"
+
 namespace {
 constexpr size_t LEFT_OFF = 0;
 constexpr size_t RIGHT_OFF = LEFT_OFF + 8;

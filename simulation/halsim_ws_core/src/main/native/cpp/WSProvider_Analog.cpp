@@ -5,7 +5,10 @@
 #include "wpi/halsim/ws_core/WSProvider_Analog.hpp"
 
 #include "wpi/hal/Ports.h"
+#include "wpi/hal/Value.h"
 #include "wpi/hal/simulation/AnalogInData.h"
+#include "wpi/halsim/ws_core/WSHalProviders.hpp"
+#include "wpi/util/json.hpp"
 
 #define REGISTER_AIN(halsim, jsonid, ctype, haltype)                       \
   HALSIM_RegisterAnalogIn##halsim##Callback(                               \

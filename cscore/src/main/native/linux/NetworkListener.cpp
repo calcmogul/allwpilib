@@ -15,9 +15,12 @@
 
 #include <algorithm>
 #include <cerrno>
+#include <cstring>
+#include <memory>
 
 #include "Log.hpp"
 #include "Notifier.hpp"
+#include "wpi/util/Logger.hpp"
 #include "wpi/util/SafeThread.hpp"
 
 using namespace wpi::cs;

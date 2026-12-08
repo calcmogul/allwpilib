@@ -4,13 +4,12 @@
 
 #pragma once
 
-#include <stdint.h>
-
 #include <concepts>
 #include <memory>
 #include <string_view>
 #include <utility>
 
+#include "wpi/tunables/CustomTunable.hpp"
 #include "wpi/tunables/Tunable.hpp"
 #include "wpi/tunables/TunableTable.hpp"
 

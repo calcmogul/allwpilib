@@ -8,8 +8,11 @@
 #include <memory>
 
 #include "wpi/hal/REVPH.h"
+#include "wpi/hardware/bus/CANPort.hpp"
+#include "wpi/hardware/pneumatic/CompressorConfigType.hpp"
 #include "wpi/hardware/pneumatic/PneumaticHub.hpp"
 #include "wpi/hardware/pneumatic/PneumaticsControlModule.hpp"
+#include "wpi/hardware/pneumatic/PneumaticsModuleType.hpp"
 #include "wpi/system/Errors.hpp"
 #include "wpi/util/SensorUtil.hpp"
 

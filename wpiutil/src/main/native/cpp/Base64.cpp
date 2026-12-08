@@ -57,7 +57,11 @@
 
 #include "wpi/util/Base64.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
 #include <string>
+#include <string_view>
 #include <vector>
 
 #include "wpi/util/raw_ostream.hpp"

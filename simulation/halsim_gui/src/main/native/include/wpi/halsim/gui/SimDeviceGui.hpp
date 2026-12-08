@@ -4,7 +4,7 @@
 
 #pragma once
 
-#include "wpi/hal/SimDevice.h"
+#include "wpi/hal/Types.h"
 
 namespace wpi::glass {
 class DataSource;

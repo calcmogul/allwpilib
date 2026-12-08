@@ -4,11 +4,14 @@
 
 #include "wpi/net/WorkerThread.hpp"
 
+#include <mutex>
+
 #include <catch2/catch_test_macros.hpp>
 
 #include "wpi/net/EventLoopRunner.hpp"
 #include "wpi/net/uv/Loop.hpp"
 #include "wpi/util/condition_variable.hpp"
+#include "wpi/util/future.hpp"
 #include "wpi/util/mutex.hpp"
 
 namespace wpi::net {

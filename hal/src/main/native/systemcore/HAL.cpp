@@ -6,14 +6,20 @@
 
 #include <dlfcn.h>
 #include <signal.h>  // linux for kill
+#include <stdio.h>
 #include <sys/prctl.h>
 
 #include <algorithm>
 #include <atomic>
+#include <cstdint>
 #include <cstdio>
 #include <cstdlib>
+#include <mutex>
 #include <string>
 #include <string_view>
+
+#include <mrclib/MrcLibTypes.h>
+#include <mrclib/MrcString.h>
 
 #include "CANInternal.hpp"
 #include "HALInitializer.hpp"
@@ -23,9 +29,11 @@
 #include "mrclib/Systemcore.h"
 #include "wpi/hal/CAN.h"
 #include "wpi/hal/Errors.h"
+#include "wpi/hal/Types.h"
 #include "wpi/util/MemoryBuffer.hpp"
 #include "wpi/util/StringExtras.hpp"
 #include "wpi/util/mutex.hpp"
+#include "wpi/util/string.h"
 #include "wpi/util/timestamp.hpp"
 
 using namespace wpi::hal;

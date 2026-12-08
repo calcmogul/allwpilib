@@ -10,6 +10,7 @@
 #include "wpi/commands2/CommandScheduler.hpp"
 #include "wpi/commands2/WaitUntilCommand.hpp"
 #include "wpi/driverstation/Joystick.hpp"
+#include "wpi/driverstation/POVDirection.hpp"
 #include "wpi/simulation/JoystickSim.hpp"
 
 using namespace wpi::cmd;

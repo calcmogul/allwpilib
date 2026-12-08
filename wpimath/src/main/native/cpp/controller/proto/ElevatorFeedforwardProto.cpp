@@ -6,7 +6,9 @@
 
 #include <optional>
 
+#include "wpi/math/controller/ElevatorFeedforward.hpp"
 #include "wpi/math/protobuf/controller.npb.h"
+#include "wpi/units/base.hpp"
 
 std::optional<wpi::math::ElevatorFeedforward> wpi::util::Protobuf<
     wpi::math::ElevatorFeedforward>::Unpack(InputStream& stream) {

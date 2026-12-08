@@ -4,8 +4,10 @@
 
 #pragma once
 
+#include "wpi/math/geometry/Pose2d.hpp"
 #include "wpi/math/trajectory/constraint/TrajectoryConstraint.hpp"
 #include "wpi/units/acceleration.hpp"
+#include "wpi/units/angle.hpp"
 #include "wpi/units/curvature.hpp"
 #include "wpi/units/math.hpp"
 #include "wpi/units/velocity.hpp"

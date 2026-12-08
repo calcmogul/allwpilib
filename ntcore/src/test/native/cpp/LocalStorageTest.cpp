@@ -4,13 +4,16 @@
 
 #include "LocalStorage.hpp"
 
-#include <algorithm>
+#include <cstddef>
+#include <cstdint>
+#include <optional>
 #include <span>
 #include <string>
 #include <string_view>
 #include <type_traits>
 #include <vector>
 
+#include <catch2/catch_message.hpp>
 #include <catch2/catch_test_macros.hpp>
 
 #include "MockAssertions.hpp"
@@ -18,9 +21,9 @@
 #include "MockLogger.hpp"
 #include "TestPrinters.hpp"
 #include "net/MockMessageHandler.hpp"
-#include "net/MockNetworkInterface.hpp"
 #include "wpi/nt/ntcore_c.h"
 #include "wpi/nt/ntcore_cpp.hpp"
+#include "wpi/util/Synchronization.hpp"
 
 namespace wpi::nt {
 

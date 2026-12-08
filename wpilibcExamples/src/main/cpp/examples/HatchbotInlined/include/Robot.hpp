@@ -9,7 +9,7 @@
 #include "subsystems/DriveSubsystem.hpp"
 #include "subsystems/HatchSubsystem.hpp"
 #include "wpi/commands2/Command.hpp"
-#include "wpi/commands2/Commands.hpp"
+#include "wpi/commands2/CommandPtr.hpp"
 #include "wpi/commands2/button/CommandDualShock4Controller.hpp"
 #include "wpi/framework/TimedRobot.hpp"
 #include "wpi/tunables/Selectable.hpp"

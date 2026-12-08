@@ -16,6 +16,7 @@
 #include "HALInitializer.hpp"
 #include "PortsInternal.hpp"
 #include "mrclib/PcmTokenizer.h"
+#include "wpi/hal/CAN.h"
 #include "wpi/hal/CANAPI.h"
 #include "wpi/hal/CANAPITypes.h"
 #include "wpi/hal/ErrorHandling.hpp"

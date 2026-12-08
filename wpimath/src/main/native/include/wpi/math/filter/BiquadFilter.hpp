@@ -13,7 +13,6 @@
 #include <type_traits>
 #include <vector>
 
-#include "wpi/math/util/MathShared.hpp"
 #include "wpi/units/frequency.hpp"
 #include "wpi/util/SymbolExports.hpp"
 #include "wpi/util/UsageReporting.hpp"

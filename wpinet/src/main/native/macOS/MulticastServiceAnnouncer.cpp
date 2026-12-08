@@ -6,8 +6,11 @@
 
 #include <arpa/inet.h>
 
+#include <cstdint>
 #include <memory>
+#include <span>
 #include <string>
+#include <string_view>
 #include <utility>
 
 #include "dns_sd.h"

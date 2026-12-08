@@ -4,9 +4,13 @@
 
 #include "wpi/math/trajectory/proto/DifferentialTrajectoryProto.hpp"
 
+#include <cstdint>
+#include <optional>
 #include <utility>
 
 #include "wpi/math/protobuf/trajectory.npb.h"
+#include "wpi/math/trajectory/DifferentialSample.hpp"
+#include "wpi/math/trajectory/DifferentialTrajectory.hpp"
 #include "wpi/math/trajectory/proto/DifferentialSampleProto.hpp"
 #include "wpi/util/protobuf/ProtobufCallbacks.hpp"
 

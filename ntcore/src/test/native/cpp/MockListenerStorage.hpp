@@ -4,7 +4,7 @@
 
 #pragma once
 
-#include <memory>
+#include <cstdint>
 #include <span>
 #include <string>
 #include <string_view>
@@ -12,6 +12,9 @@
 #include <vector>
 
 #include "IListenerStorage.hpp"
+#include "wpi/nt/NetworkTableValue.hpp"
+#include "wpi/nt/ntcore_c.h"
+#include "wpi/nt/ntcore_cpp.hpp"
 
 namespace wpi::nt {
 

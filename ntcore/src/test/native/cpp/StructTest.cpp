@@ -4,6 +4,13 @@
 
 #include "wpi/util/struct/Struct.hpp"
 
+#include <array>
+#include <concepts>
+#include <cstddef>
+#include <cstdint>
+#include <span>
+#include <string_view>
+
 #include <catch2/catch_test_macros.hpp>
 
 #include "wpi/nt/NetworkTableInstance.hpp"

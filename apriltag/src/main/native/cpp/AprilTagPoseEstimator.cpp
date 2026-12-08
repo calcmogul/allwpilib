@@ -4,9 +4,15 @@
 
 #include "wpi/apriltag/AprilTagPoseEstimator.hpp"
 
+#include <cstring>
+#include <span>
+
 #include <Eigen/QR>
 
+#include "matd.h"
 #include "wpi/apriltag/AprilTagDetection.hpp"
+#include "wpi/apriltag/AprilTagPoseEstimate.hpp"
+#include "wpi/math/geometry/Transform3d.hpp"
 
 #ifdef _WIN32
 #pragma warning(disable : 4200)

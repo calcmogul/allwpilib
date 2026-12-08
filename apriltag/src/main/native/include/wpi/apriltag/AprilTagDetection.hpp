@@ -4,8 +4,6 @@
 
 #pragma once
 
-#include <stdint.h>
-
 #include <span>
 #include <string_view>
 

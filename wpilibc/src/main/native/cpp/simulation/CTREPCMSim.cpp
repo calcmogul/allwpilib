@@ -4,9 +4,13 @@
 
 #include "wpi/simulation/CTREPCMSim.hpp"
 
+#include <cstdint>
 #include <memory>
 
 #include "wpi/hal/simulation/CTREPCMData.h"
+#include "wpi/hardware/pneumatic/PneumaticsBase.hpp"
+#include "wpi/simulation/CallbackStore.hpp"
+#include "wpi/simulation/PneumaticsBaseSim.hpp"
 #include "wpi/util/SensorUtil.hpp"
 
 using namespace wpi;

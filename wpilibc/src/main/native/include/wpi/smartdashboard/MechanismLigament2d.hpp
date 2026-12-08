@@ -7,6 +7,7 @@
 #include <string_view>
 
 #include "wpi/smartdashboard/MechanismObject2d.hpp"
+#include "wpi/telemetry/TelemetryTable.hpp"
 #include "wpi/units/angle.hpp"
 #include "wpi/util/Color8Bit.hpp"
 

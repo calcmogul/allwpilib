@@ -6,6 +6,8 @@
 
 #include <cmath>
 
+#include "subsystems/DriveSubsystem.hpp"
+
 DriveDistance::DriveDistance(double inches, double velocity,
                              DriveSubsystem* subsystem)
     : drive(subsystem), distance(inches), velocity(velocity) {

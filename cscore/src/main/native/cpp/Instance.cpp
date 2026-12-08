@@ -8,6 +8,9 @@
 #include <string_view>
 #include <utility>
 
+#include "SinkImpl.hpp"
+#include "SourceImpl.hpp"
+#include "wpi/cs/cscore_c.h"
 #include "wpi/util/fs.hpp"
 #include "wpi/util/print.hpp"
 

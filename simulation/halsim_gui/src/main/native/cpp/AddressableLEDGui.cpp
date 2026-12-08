@@ -4,15 +4,23 @@
 
 #include "AddressableLEDGui.hpp"
 
+#include <cstddef>
+#include <cstdint>
 #include <memory>
+#include <span>
 #include <vector>
 
 #include <imgui.h>
 
+#include "wpi/glass/Model.hpp"
+#include "wpi/glass/View.hpp"
+#include "wpi/glass/Window.hpp"
 #include "wpi/glass/hardware/LEDDisplay.hpp"
+#include "wpi/hal/AddressableLEDTypes.h"
 #include "wpi/hal/Ports.h"
 #include "wpi/hal/simulation/AddressableLEDData.h"
 #include "wpi/halsim/gui/HALSimGui.hpp"
+#include "wpi/util/function_ref.hpp"
 
 using namespace halsimgui;
 

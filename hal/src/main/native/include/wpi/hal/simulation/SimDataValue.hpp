@@ -4,8 +4,11 @@
 
 #pragma once
 
+#include <cstdint>
 #include <mutex>
 
+#include "wpi/hal/Types.h"
+#include "wpi/hal/Value.h"
 #include "wpi/hal/simulation/NotifyListener.h"
 #include "wpi/hal/simulation/SimCallbackRegistry.hpp"
 #include "wpi/util/Compiler.hpp"

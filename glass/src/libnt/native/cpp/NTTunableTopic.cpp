@@ -6,6 +6,7 @@
 
 #include <string_view>
 
+#include "wpi/nt/Topic.hpp"
 #include "wpi/nt/ntcore_c.h"
 #include "wpi/util/json.hpp"
 

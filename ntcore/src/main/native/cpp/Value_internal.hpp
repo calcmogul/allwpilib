@@ -5,8 +5,8 @@
 #pragma once
 
 #include <concepts>
+#include <cstdint>
 #include <cstring>
-#include <memory>
 #include <span>
 #include <string>
 #include <string_view>
@@ -17,6 +17,7 @@
 #include "wpi/nt/ntcore_c.h"
 #include "wpi/nt/ntcore_cpp_types.hpp"
 #include "wpi/util/MemAlloc.hpp"
+#include "wpi/util/string.h"
 
 namespace wpi::nt {
 

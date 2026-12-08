@@ -5,6 +5,7 @@
 #include "wpi/hardware/range/SharpIR.hpp"
 
 #include <algorithm>
+#include <cmath>
 
 #include "wpi/hardware/discrete/AnalogInput.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"

@@ -5,15 +5,25 @@
 #include "ServerClient4Base.hpp"
 
 #include <algorithm>
+#include <cstddef>
 #include <format>
 #include <memory>
+#include <optional>
+#include <span>
 #include <string>
+#include <string_view>
+#include <variant>
 #include <vector>
 
 #include "Log.hpp"
+#include "PubSubOptions.hpp"
+#include "net/Message.hpp"
+#include "net/NetworkOutgoingQueue.hpp"
 #include "server/ServerImpl.hpp"
 #include "server/ServerPublisher.hpp"
+#include "wpi/nt/NetworkTableValue.hpp"
 #include "wpi/util/SpanExtras.hpp"
+#include "wpi/util/json.hpp"
 
 using namespace wpi::nt::server;
 

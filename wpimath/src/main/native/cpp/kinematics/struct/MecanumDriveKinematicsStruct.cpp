@@ -4,6 +4,14 @@
 
 #include "wpi/math/kinematics/struct/MecanumDriveKinematicsStruct.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
+
+#include "wpi/math/geometry/Translation2d.hpp"
+#include "wpi/math/kinematics/MecanumDriveKinematics.hpp"
+#include "wpi/util/struct/Struct.hpp"
+
 namespace {
 constexpr size_t FRONT_LEFT_OFF = 0;
 constexpr size_t FRONT_RIGHT_OFF =

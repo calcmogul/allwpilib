@@ -4,10 +4,14 @@
 
 #pragma once
 
+#include <cstddef>
+#include <cstdlib>
 #include <string_view>
 #include <vector>
 
 #include <opencv2/core/core.hpp>
+#include <opencv2/core/hal/interface.h>
+#include <opencv2/core/mat.hpp>
 
 #ifdef __linux__
 #include "default_init_allocator.hpp"

@@ -9,6 +9,7 @@
 #include "subsystems/Drivetrain.hpp"
 #include "wpi/commands2/CommandHelper.hpp"
 #include "wpi/commands2/SequentialCommandGroup.hpp"
+#include "wpi/units/time.hpp"
 
 class AutonomousTime
     : public wpi::cmd::CommandHelper<wpi::cmd::SequentialCommandGroup,

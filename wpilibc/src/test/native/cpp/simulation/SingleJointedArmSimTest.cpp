@@ -4,10 +4,18 @@
 
 #include "wpi/simulation/SingleJointedArmSim.hpp"
 
+#include <cstddef>
 #include <numbers>
 
 #include <catch2/catch_test_macros.hpp>
+#include <catch2/matchers/catch_matchers.hpp>
 #include <catch2/matchers/catch_matchers_floating_point.hpp>
+
+#include "wpi/math/system/DCMotor.hpp"
+#include "wpi/units/angle.hpp"
+#include "wpi/units/length.hpp"
+#include "wpi/units/moment_of_inertia.hpp"
+#include "wpi/units/time.hpp"
 
 TEST_CASE("SingleJointedArmTest Disabled", "[wpilibc][simulation]") {
   wpi::sim::SingleJointedArmSim sim(wpi::math::DCMotor::Vex775Pro(2), 300,

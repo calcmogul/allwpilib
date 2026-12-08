@@ -4,15 +4,21 @@
 
 #include "wpi/commands2/Command.hpp"
 
+#include <functional>
+#include <optional>
 #include <string>
+#include <string_view>
 #include <utility>
 
 #include "wpi/commands2/CommandPtr.hpp"
 #include "wpi/commands2/CommandScheduler.hpp"
+#include "wpi/commands2/Requirements.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"
 #include "wpi/tunables/TunableConfig.hpp"
 #include "wpi/tunables/TunableTable.hpp"
+#include "wpi/units/time.hpp"
 #include "wpi/util/Demangle.hpp"
+#include "wpi/util/SmallSet.hpp"
 #include "wpi/util/StackTrace.hpp"
 
 using namespace wpi::cmd;

@@ -5,10 +5,19 @@
 #include "RawSourceImpl.hpp"
 
 #include <memory>
+#include <string_view>
 
+#include "ConfigurableSourceImpl.hpp"
 #include "Instance.hpp"
 #include "Notifier.hpp"
+#include "Telemetry.hpp"
+#include "wpi/cs/VideoMode.hpp"
+#include "wpi/cs/cscore_c.h"
 #include "wpi/cs/cscore_raw.h"
+#include "wpi/util/Logger.hpp"
+#include "wpi/util/PixelFormat.hpp"
+#include "wpi/util/RawFrame.h"
+#include "wpi/util/string.h"
 #include "wpi/util/string.hpp"
 #include "wpi/util/timestamp.hpp"
 

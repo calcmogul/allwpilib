@@ -4,8 +4,12 @@
 
 #include "wpi/driverstation/GenericHID.hpp"
 
+#include <algorithm>
+#include <cstdint>
 #include <string>
 
+#include "wpi/driverstation/POVDirection.hpp"
+#include "wpi/driverstation/TouchpadFinger.hpp"
 #include "wpi/driverstation/internal/DriverStationBackend.hpp"
 #include "wpi/event/BooleanEvent.hpp"
 #include "wpi/hal/DriverStation.h"

@@ -5,8 +5,10 @@
 #include "wpi/driverstation/DriverStationDisplay.hpp"
 
 #include <cctype>
+#include <chrono>
 #include <cstdint>
 #include <format>
+#include <mutex>
 #include <string>
 #include <string_view>
 #include <vector>
@@ -16,6 +18,7 @@
 #include "wpi/util/StringMap.hpp"
 #include "wpi/util/UsageReporting.hpp"
 #include "wpi/util/mutex.hpp"
+#include "wpi/util/string.h"
 #include "wpi/util/string.hpp"
 
 using namespace wpi;

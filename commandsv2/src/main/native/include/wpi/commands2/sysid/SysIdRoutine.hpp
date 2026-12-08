@@ -5,6 +5,7 @@
 #pragma once
 
 #include <functional>
+#include <optional>
 #include <string>
 #include <string_view>
 #include <utility>
@@ -13,6 +14,9 @@
 #include "wpi/commands2/Subsystem.hpp"
 #include "wpi/sysid/SysIdRoutineLog.hpp"
 #include "wpi/system/Timer.hpp"
+#include "wpi/units/base.hpp"
+#include "wpi/units/time.hpp"
+#include "wpi/units/voltage.hpp"
 
 namespace wpi::cmd::sysid {
 

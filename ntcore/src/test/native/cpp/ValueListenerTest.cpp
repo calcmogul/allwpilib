@@ -9,6 +9,7 @@
 
 #include "wpi/nt/ntcore_c.h"
 #include "wpi/nt/ntcore_cpp.hpp"
+#include "wpi/nt/ntcore_cpp_types.hpp"
 #include "wpi/util/Synchronization.hpp"
 
 namespace wpi::nt {

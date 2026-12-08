@@ -4,6 +4,7 @@
 
 #include "Robot.hpp"
 
+#include "wpi/framework/RobotBase.hpp"
 #include "wpi/tunables/Tunables.hpp"
 #include "wpi/util/print.hpp"
 

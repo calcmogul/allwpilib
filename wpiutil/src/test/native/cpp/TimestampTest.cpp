@@ -4,11 +4,9 @@
 
 #include "wpi/util/timestamp.h"
 
-#include <catch2/catch_template_test_macros.hpp>
+#include <cstdint>
+
 #include <catch2/catch_test_macros.hpp>
-#include <catch2/matchers/catch_matchers_floating_point.hpp>
-#include <catch2/matchers/catch_matchers_range_equals.hpp>
-#include <catch2/matchers/catch_matchers_vector.hpp>
 
 #include "wpi/util/timestamp.hpp"
 

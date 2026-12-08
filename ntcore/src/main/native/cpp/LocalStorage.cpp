@@ -4,7 +4,16 @@
 
 #include "LocalStorage.hpp"
 
+#include <mutex>
+#include <span>
+#include <string_view>
 #include <vector>
+
+#include "Types_internal.hpp"
+#include "Value_internal.hpp"
+#include "wpi/nt/NetworkTableValue.hpp"
+#include "wpi/nt/ntcore_c.h"
+#include "wpi/nt/ntcore_cpp.hpp"
 
 using namespace wpi::nt;
 

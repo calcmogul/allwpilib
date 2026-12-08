@@ -5,6 +5,7 @@
 #include "wpi/commands2/sysid/SysIdRoutine.hpp"
 
 #include <algorithm>
+#include <optional>
 #include <utility>
 #include <vector>
 
@@ -12,9 +13,13 @@
 
 #include "wpi/commands2/Subsystem.hpp"
 #include "wpi/simulation/SimHooks.hpp"
+#include "wpi/sysid/SysIdRoutineLog.hpp"
 #include "wpi/system/DataLogManager.hpp"
-#include "wpi/system/Timer.hpp"
+#include "wpi/units/length.hpp"
 #include "wpi/units/math.hpp"
+#include "wpi/units/time.hpp"
+#include "wpi/units/velocity.hpp"
+#include "wpi/units/voltage.hpp"
 
 #define CHECK_NEAR_UNITS(val1, val2, eps) \
   CHECK(wpi::units::math::abs(val1 - val2) <= eps)

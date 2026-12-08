@@ -15,6 +15,7 @@
 #include "wpi/commands2/Requirements.hpp"
 #include "wpi/commands2/SubsystemBase.hpp"
 #include "wpi/simulation/DriverStationSim.hpp"
+#include "wpi/util/SmallSet.hpp"
 
 namespace wpi::cmd {
 

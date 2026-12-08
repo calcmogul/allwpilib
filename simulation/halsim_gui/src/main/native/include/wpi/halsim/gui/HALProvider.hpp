@@ -4,14 +4,11 @@
 
 #pragma once
 
-#include <functional>
-#include <memory>
-#include <string>
 #include <string_view>
-#include <vector>
 
 #include "wpi/glass/Model.hpp"
 #include "wpi/glass/Provider.hpp"
+#include "wpi/glass/Window.hpp"
 
 namespace halsimgui {
 

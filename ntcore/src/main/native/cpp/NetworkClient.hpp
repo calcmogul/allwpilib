@@ -5,6 +5,7 @@
 #pragma once
 
 #include <atomic>
+#include <cstdint>
 #include <functional>
 #include <memory>
 #include <optional>
@@ -27,6 +28,7 @@
 #include "wpi/net/WebSocket.hpp"
 #include "wpi/net/uv/Async.hpp"
 #include "wpi/net/uv/Timer.hpp"
+#include "wpi/nt/ntcore_c.h"
 
 namespace wpi::util {
 class Logger;

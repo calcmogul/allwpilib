@@ -4,6 +4,10 @@
 
 #include "wpi/math/kinematics/struct/MecanumDriveWheelAccelerationsStruct.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
+
 #include "wpi/math/kinematics/MecanumDriveWheelAccelerations.hpp"
 #include "wpi/util/struct/Struct.hpp"
 

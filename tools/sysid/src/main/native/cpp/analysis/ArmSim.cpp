@@ -7,6 +7,8 @@
 #include <cmath>
 
 #include "wpi/math/system/NumericalIntegration.hpp"
+#include "wpi/units/time.hpp"
+#include "wpi/units/voltage.hpp"
 #include "wpi/util/MathExtras.hpp"
 
 using namespace sysid;

@@ -5,9 +5,14 @@
 #include "wpi/halsim/xrp/XRP.hpp"
 
 #include <bit>
+#include <cstddef>
+#include <cstdint>
+#include <span>
+#include <stdexcept>
 #include <string>
 #include <utility>
 
+#include "wpi/net/raw_uv_ostream.hpp"
 #include "wpi/util/Endian.hpp"
 #include "wpi/util/json.hpp"
 

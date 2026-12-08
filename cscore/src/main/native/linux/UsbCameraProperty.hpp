@@ -7,9 +7,11 @@
 #include <linux/videodev2.h>
 
 #include <memory>
+#include <mutex>
 #include <string_view>
 
 #include "PropertyImpl.hpp"
+#include "wpi/cs/cscore_c.h"
 #include "wpi/util/mutex.hpp"
 
 namespace wpi::cs {

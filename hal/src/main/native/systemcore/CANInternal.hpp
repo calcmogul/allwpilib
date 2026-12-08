@@ -7,6 +7,7 @@
 #include <stdint.h>
 
 #include "wpi/hal/CANAPITypes.h"
+#include "wpi/hal/Types.h"
 
 namespace wpi::hal {
 

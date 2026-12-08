@@ -10,8 +10,10 @@
 #include "HALUtil.hpp"
 #include "org_wpilib_hardware_hal_NotifierJNI.h"
 #include "wpi/hal/Notifier.h"
+#include "wpi/hal/Types.h"
 #include "wpi/util/jni_util.hpp"
 #include "wpi/util/string.h"
+#include "wpi/util/string.hpp"
 
 using namespace wpi::hal;
 

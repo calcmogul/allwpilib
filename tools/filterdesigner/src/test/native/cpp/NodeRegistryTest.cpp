@@ -6,10 +6,12 @@
 
 #include <memory>
 #include <string>
-#include <typeindex>
+#include <string_view>
 #include <utility>
 
+#include <catch2/catch_message.hpp>
 #include <catch2/catch_test_macros.hpp>
+#include <imgui.h>
 
 #include "wpi/filterdesigner/graph/FilterDesignerNode.hpp"
 #include "wpi/filterdesigner/graph/Graph.hpp"

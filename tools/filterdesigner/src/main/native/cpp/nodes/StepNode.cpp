@@ -9,14 +9,16 @@
 #include <utility>
 
 #include <ImNodeFlow.h>
+#include <imgui.h>
 
 #include "wpi/filterdesigner/graph/Graph.hpp"
 #include "wpi/filterdesigner/graph/JsonInt.hpp"
 #include "wpi/filterdesigner/graph/NodeRegistry.hpp"
 #include "wpi/filterdesigner/model/Signal.hpp"
+#include "wpi/filterdesigner/nodes/StepNodeLogic.hpp"
+#include "wpi/util/json.hpp"
 
 #ifndef RUNNING_FILTERDESIGNER_TESTS
-#include <imgui.h>
 
 #include "wpi/filterdesigner/nodes/NodeScale.hpp"
 #endif

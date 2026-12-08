@@ -8,8 +8,13 @@
 #include <utility>
 #include <vector>
 
+#include <catch2/catch_test_macros.hpp>
+
 #include "CommandTestBase.hpp"
 #include "CompositionTestBase.hpp"
+#include "wpi/commands2/Command.hpp"
+#include "wpi/commands2/CommandScheduler.hpp"
+#include "wpi/commands2/Commands.hpp"
 #include "wpi/commands2/InstantCommand.hpp"
 
 using namespace wpi::cmd;

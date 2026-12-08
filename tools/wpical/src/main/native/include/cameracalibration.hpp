@@ -5,6 +5,7 @@
 #pragma once
 
 #include <atomic>
+#include <cstddef>
 #include <memory>
 #include <optional>
 #include <string>
@@ -14,10 +15,6 @@
 #include <Eigen/Core>
 #include <mrcal_wrapper.h>
 #include <opencv2/core/eigen.hpp>
-#include <opencv2/core/mat.hpp>
-#include <opencv2/objdetect/aruco_board.hpp>
-#include <opencv2/objdetect/charuco_detector.hpp>
-#include <opencv2/videoio.hpp>
 
 #include "wpi/util/json.hpp"
 

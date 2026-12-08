@@ -5,10 +5,11 @@
 #include "wpi/hardware/expansionhub/ExpansionHubMotor.hpp"
 
 #include <catch2/catch_test_macros.hpp>
-#include <catch2/matchers/catch_matchers_floating_point.hpp>
 
 #include "wpi/hal/HAL.h"
+#include "wpi/hardware/motor/MotorController.hpp"
 #include "wpi/system/Errors.hpp"
+#include "wpi/units/voltage.hpp"
 
 namespace wpi {
 TEST_CASE("ExpansionHubMotorTest MotorControllerThrottle",

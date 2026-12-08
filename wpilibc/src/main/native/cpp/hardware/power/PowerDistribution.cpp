@@ -4,9 +4,13 @@
 
 #include "wpi/hardware/power/PowerDistribution.hpp"
 
+#include <cstdint>
+#include <cstring>
+#include <type_traits>
 #include <vector>
 
 #include "wpi/hal/PowerDistribution.h"
+#include "wpi/hardware/bus/CANPort.hpp"
 #include "wpi/system/Errors.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"
 #include "wpi/util/SmallVector.hpp"

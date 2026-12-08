@@ -4,9 +4,11 @@
 
 #include "wpi/hardware/counter/EdgeCounter.hpp"
 
+#include <cstdint>
 #include <string>
 
 #include "wpi/hal/Counter.h"
+#include "wpi/hardware/counter/EdgeConfiguration.hpp"
 #include "wpi/system/Errors.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"
 #include "wpi/util/StackTrace.hpp"

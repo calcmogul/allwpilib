@@ -4,6 +4,7 @@
 
 #include "wpi/commands2/button/RobotModeTriggers.hpp"
 
+#include "wpi/commands2/button/Trigger.hpp"
 #include "wpi/driverstation/RobotState.hpp"
 
 using namespace wpi::cmd;

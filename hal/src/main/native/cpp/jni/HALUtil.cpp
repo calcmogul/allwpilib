@@ -8,17 +8,23 @@
 
 #include <cassert>
 #include <cerrno>
+#include <cstdint>
 #include <cstdio>
 #include <cstring>
 #include <format>
+#include <span>
 #include <string>
+#include <string_view>
 
 #include "org_wpilib_hardware_hal_HALUtil.h"
 #include "wpi/hal/DriverStation.h"
+#include "wpi/hal/DriverStationTypes.h"
 #include "wpi/hal/Errors.h"
 #include "wpi/hal/HAL.h"
 #include "wpi/hal/Value.h"
 #include "wpi/util/jni_util.hpp"
+#include "wpi/util/string.h"
+#include "wpi/util/string.hpp"
 
 using namespace wpi::util::java;
 

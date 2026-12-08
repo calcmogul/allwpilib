@@ -7,6 +7,9 @@
 #include <memory>
 
 #include "wpi/hal/simulation/IMUData.h"
+#include "wpi/units/acceleration.hpp"
+#include "wpi/units/angle.hpp"
+#include "wpi/units/angular_velocity.hpp"
 
 namespace wpi::sim {
 

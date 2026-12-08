@@ -4,6 +4,12 @@
 
 #include "wpi/hal/simulation/AddressableLEDData.h"
 
+#include <cstdint>
+
+#include "wpi/hal/AddressableLEDTypes.h"
+#include "wpi/hal/Types.h"
+#include "wpi/hal/simulation/NotifyListener.h"
+#include "wpi/hal/simulation/SimCallbackRegistry.hpp"
 #include "wpi/hal/simulation/SimDataValue.hpp"
 
 extern "C" {

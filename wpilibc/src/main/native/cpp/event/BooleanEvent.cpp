@@ -4,8 +4,13 @@
 
 #include "wpi/event/BooleanEvent.hpp"
 
+#include <functional>
 #include <memory>
 #include <utility>
+
+#include "wpi/event/EventLoop.hpp"
+#include "wpi/math/filter/Debouncer.hpp"
+#include "wpi/units/time.hpp"
 
 using namespace wpi;
 

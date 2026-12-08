@@ -5,8 +5,10 @@
 #pragma once
 
 #include <atomic>
+#include <cstdint>
 #include <memory>
 #include <optional>
+#include <span>
 #include <string>
 #include <string_view>
 #include <utility>
@@ -14,12 +16,13 @@
 
 #include "ConnectionList.hpp"
 #include "Handle.hpp"
+#include "INetworkClient.hpp"
 #include "ListenerStorage.hpp"
 #include "LocalStorage.hpp"
-#include "Log.hpp"
 #include "LoggerImpl.hpp"
 #include "NetworkClient.hpp"
 #include "NetworkServer.hpp"
+#include "wpi/nt/ntcore_c.h"
 #include "wpi/util/mutex.hpp"
 
 namespace wpi::nt {

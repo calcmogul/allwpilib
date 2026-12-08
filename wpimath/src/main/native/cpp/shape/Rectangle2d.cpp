@@ -4,6 +4,7 @@
 
 #include "wpi/math/shape/Rectangle2d.hpp"
 
+#include "wpi/math/geometry/Pose2d.hpp"
 #include "wpi/util/json.hpp"
 
 using namespace wpi::math;

@@ -4,8 +4,11 @@
 
 #include "wpi/commands2/RepeatCommand.hpp"
 
+#include <catch2/catch_test_macros.hpp>
+
 #include "CommandTestBase.hpp"
 #include "CompositionTestBase.hpp"
+#include "wpi/commands2/CommandScheduler.hpp"
 #include "wpi/commands2/FunctionalCommand.hpp"
 
 using namespace wpi::cmd;

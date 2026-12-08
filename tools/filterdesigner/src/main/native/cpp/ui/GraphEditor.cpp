@@ -6,7 +6,7 @@
 
 #include <memory>
 #include <string>
-#include <utility>
+#include <string_view>
 
 #include "wpi/filterdesigner/graph/CreationPopup.hpp"
 #include "wpi/filterdesigner/graph/Graph.hpp"
@@ -23,11 +23,11 @@
 #include "wpi/filterdesigner/nodes/StepNode.hpp"
 #include "wpi/filterdesigner/nodes/TimePlotNode.hpp"
 #include "wpi/filterdesigner/nodes/WpiLogSourceNode.hpp"
-#include "wpi/gui/portable-file-dialogs.h"
+#include "wpi/gui/portable-file-dialogs.h"  // IWYU pragma: keep
 
 #ifndef RUNNING_FILTERDESIGNER_TESTS
-
 #include <filesystem>
+#include <utility>
 #include <vector>
 
 #include <imgui.h>

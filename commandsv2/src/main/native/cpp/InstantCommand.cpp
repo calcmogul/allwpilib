@@ -4,7 +4,11 @@
 
 #include "wpi/commands2/InstantCommand.hpp"
 
+#include <functional>
 #include <utility>
+
+#include "wpi/commands2/CommandHelper.hpp"
+#include "wpi/commands2/Requirements.hpp"
 
 using namespace wpi::cmd;
 

@@ -10,6 +10,8 @@
 #include <string>
 #include <string_view>
 
+#include <ImNodeFlow.h>
+
 #include "wpi/filterdesigner/graph/FilterDesignerNode.hpp"
 #include "wpi/filterdesigner/model/DesignedFilter.hpp"
 #include "wpi/filterdesigner/nodes/BiquadStageNodeLogic.hpp"

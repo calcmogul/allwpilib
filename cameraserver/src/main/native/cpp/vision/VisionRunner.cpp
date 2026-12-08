@@ -10,6 +10,7 @@
 #include <opencv2/core/mat.hpp>
 
 #include "wpi/cameraserver/CameraServerShared.hpp"
+#include "wpi/cs/VideoSource.hpp"
 
 using namespace wpi::vision;
 

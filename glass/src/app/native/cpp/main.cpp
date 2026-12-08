@@ -5,6 +5,7 @@
 #include <format>
 #include <memory>
 #include <string>
+#include <string_view>
 
 #define SDL_MAIN_HANDLED
 #include <SDL3/SDL.h>
@@ -25,6 +26,7 @@
 #ifdef RUNNING_IMGUI_TESTS
 #include "wpi/gui/test/GuiTestEngineRunner.hpp"
 #endif
+#include "wpi/nt/ntcore_c.h"
 #include "wpi/nt/ntcore_cpp.hpp"
 #include "wpi/util/StringExtras.hpp"
 #include "wpi/util/timestamp.hpp"

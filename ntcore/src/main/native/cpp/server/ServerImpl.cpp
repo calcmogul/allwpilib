@@ -6,18 +6,28 @@
 
 #include <stdint.h>
 
-#include <cmath>
+#include <cstddef>
 #include <format>
 #include <memory>
+#include <optional>
+#include <span>
 #include <string>
 #include <utility>
 #include <vector>
 
 #include "Log.hpp"
+#include "server/Functions.hpp"
 #include "server/MessagePackWriter.hpp"
+#include "server/ServerClient.hpp"
 #include "server/ServerClient4.hpp"
 #include "server/ServerClientLocal.hpp"
+#include "server/ServerSubscriber.hpp"
+#include "wpi/nt/NetworkTableValue.hpp"
+#include "wpi/nt/ntcore_cpp.hpp"
 #include "wpi/util/MessagePack.hpp"
+#include "wpi/util/SmallVector.hpp"
+#include "wpi/util/mpack.h"
+#include "wpi/util/raw_ostream.hpp"
 
 using namespace wpi::nt;
 using namespace wpi::nt::server;

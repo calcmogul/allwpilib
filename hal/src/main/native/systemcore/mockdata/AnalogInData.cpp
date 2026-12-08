@@ -4,6 +4,10 @@
 
 #include "wpi/hal/simulation/AnalogInData.h"
 
+#include <cstdint>
+
+#include "wpi/hal/Types.h"
+#include "wpi/hal/simulation/NotifyListener.h"
 #include "wpi/hal/simulation/SimDataValue.hpp"
 
 extern "C" {

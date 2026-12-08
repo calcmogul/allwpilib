@@ -4,7 +4,10 @@
 
 #pragma once
 
+#include <string_view>
+
 #include "wpi/hal/DutyCycle.h"
+#include "wpi/hal/Types.h"
 #include "wpi/telemetry/TelemetryLoggable.hpp"
 #include "wpi/units/frequency.hpp"
 #include "wpi/units/time.hpp"

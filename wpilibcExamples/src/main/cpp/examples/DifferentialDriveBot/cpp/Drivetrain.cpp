@@ -4,6 +4,10 @@
 
 #include "Drivetrain.hpp"
 
+#include "wpi/math/kinematics/DifferentialDriveWheelVelocities.hpp"
+#include "wpi/units/angular_velocity.hpp"
+#include "wpi/units/velocity.hpp"
+
 void Drivetrain::SetVelocities(
     const wpi::math::DifferentialDriveWheelVelocities& velocities) {
   const auto leftFeedforward = feedforward.Calculate(velocities.left);

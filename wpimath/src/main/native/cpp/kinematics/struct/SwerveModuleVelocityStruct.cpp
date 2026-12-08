@@ -4,6 +4,14 @@
 
 #include "wpi/math/kinematics/struct/SwerveModuleVelocityStruct.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
+
+#include "wpi/math/geometry/Rotation2d.hpp"
+#include "wpi/math/kinematics/SwerveModuleVelocity.hpp"
+#include "wpi/util/struct/Struct.hpp"
+
 namespace {
 constexpr size_t VELOCITY_OFF = 0;
 constexpr size_t ANGLE_OFF = VELOCITY_OFF + 8;

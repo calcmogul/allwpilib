@@ -7,6 +7,9 @@
 #include <stdint.h>
 
 #include "wpi/hal/AddressableLEDTypes.h"
+#include "wpi/hal/Types.h"
+#include "wpi/hal/Value.h"
+#include "wpi/hal/simulation/NotifyListener.h"
 #include "wpi/hal/simulation/SimCallbackRegistry.hpp"
 #include "wpi/hal/simulation/SimDataValue.hpp"
 #include "wpi/util/spinlock.hpp"

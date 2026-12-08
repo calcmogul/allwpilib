@@ -5,22 +5,25 @@
 #include "wpi/filterdesigner/nodes/BiquadStageNode.hpp"
 
 #include <cmath>
+#include <cstdint>
 #include <memory>
 #include <string>
 #include <utility>
 
 #include <ImNodeFlow.h>
+#include <imgui.h>
 
 #include "wpi/filterdesigner/graph/Graph.hpp"
 #include "wpi/filterdesigner/graph/JsonInt.hpp"
 #include "wpi/filterdesigner/graph/NodeRegistry.hpp"
 #include "wpi/filterdesigner/model/DesignedFilter.hpp"
 #include "wpi/filterdesigner/model/Signal.hpp"
+#include "wpi/filterdesigner/model/Stage.hpp"
+#include "wpi/filterdesigner/nodes/BiquadStageNodeLogic.hpp"
+#include "wpi/util/json.hpp"
 
 #ifndef RUNNING_FILTERDESIGNER_TESTS
 #include <algorithm>
-
-#include <imgui.h>
 
 #include "wpi/filterdesigner/graph/Topology.hpp"
 #include "wpi/filterdesigner/nodes/NodeScale.hpp"

@@ -4,9 +4,13 @@
 
 #include <jni.h>
 
+#include <cstdint>
+
 #include "CallbackStore.hpp"
 #include "org_wpilib_hardware_hal_simulation_CTREPCMDataJNI.h"
+#include "wpi/hal/Types.h"
 #include "wpi/hal/simulation/CTREPCMData.h"
+#include "wpi/hal/simulation/NotifyListener.h"
 
 using namespace wpi::hal;
 

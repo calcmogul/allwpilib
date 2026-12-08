@@ -10,10 +10,13 @@
 
 #include <catch2/catch_test_macros.hpp>
 
+#include "wpi/math/geometry/Pose2d.hpp"
+#include "wpi/smartdashboard/FieldObject2d.hpp"
 #include "wpi/tunables/MockTunableBackend.hpp"
 #include "wpi/tunables/TunableRegistry.hpp"
 #include "wpi/tunables/Tunables.hpp"
 #include "wpi/units/angle.hpp"
+#include "wpi/units/length.hpp"
 
 struct Field2dTest {
   Field2dTest() {

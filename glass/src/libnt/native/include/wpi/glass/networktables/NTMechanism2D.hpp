@@ -8,14 +8,19 @@
 #include <memory>
 #include <string>
 #include <string_view>
-#include <utility>
 #include <vector>
 
+#include <imgui.h>
+
 #include "wpi/glass/other/Mechanism2D.hpp"
+#include "wpi/math/geometry/Rotation2d.hpp"
 #include "wpi/math/geometry/Translation2d.hpp"
 #include "wpi/nt/MultiSubscriber.hpp"
 #include "wpi/nt/NetworkTableInstance.hpp"
 #include "wpi/nt/NetworkTableListener.hpp"
+#include "wpi/nt/ntcore_cpp.hpp"
+#include "wpi/units/length.hpp"
+#include "wpi/util/function_ref.hpp"
 
 namespace wpi::glass {
 

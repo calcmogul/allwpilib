@@ -7,14 +7,18 @@
 #include <chrono>
 #include <filesystem>
 #include <fstream>
+#include <ios>
 #include <iterator>
 #include <memory>
 #include <string>
+#include <string_view>
 #include <utility>
 #include <vector>
 
 #include <ImNodeFlow.h>
+#include <catch2/catch_message.hpp>
 #include <catch2/catch_test_macros.hpp>
+#include <imgui.h>
 
 #include "TestAssertions.hpp"
 #include "wpi/filterdesigner/graph/FilterDesignerNode.hpp"

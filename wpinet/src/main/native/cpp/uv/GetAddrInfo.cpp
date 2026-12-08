@@ -6,8 +6,11 @@
 
 #include <functional>
 #include <memory>
+#include <optional>
+#include <string_view>
 #include <utility>
 
+#include "wpi/net/uv/Error.hpp"
 #include "wpi/net/uv/Loop.hpp"
 #include "wpi/util/SmallString.hpp"
 

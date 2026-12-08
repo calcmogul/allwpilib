@@ -4,6 +4,8 @@
 
 #include "NetworkListener.hpp"
 
+#include "wpi/util/Logger.hpp"
+
 using namespace wpi::cs;
 
 class NetworkListener::Impl {};

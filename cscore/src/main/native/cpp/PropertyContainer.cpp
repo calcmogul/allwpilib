@@ -5,10 +5,14 @@
 #include "PropertyContainer.hpp"
 
 #include <memory>
+#include <mutex>
+#include <stdexcept>
 #include <string>
+#include <string_view>
 #include <utility>
 #include <vector>
 
+#include "wpi/cs/cscore_c.h"
 #include "wpi/util/Logger.hpp"
 #include "wpi/util/json.hpp"
 

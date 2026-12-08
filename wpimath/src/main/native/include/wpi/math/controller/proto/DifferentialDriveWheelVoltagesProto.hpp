@@ -4,7 +4,8 @@
 
 #pragma once
 
-#include "pb.h"
+#include <optional>
+
 #include "wpi/math/controller/DifferentialDriveWheelVoltages.hpp"
 #include "wpi/math/protobuf/controller.npb.h"
 #include "wpi/util/SymbolExports.hpp"

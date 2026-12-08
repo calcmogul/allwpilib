@@ -5,8 +5,11 @@
 #include "wpi/event/NetworkBooleanEvent.hpp"
 
 #include <memory>
+#include <string_view>
 #include <utility>
 
+#include "wpi/event/BooleanEvent.hpp"
+#include "wpi/event/EventLoop.hpp"
 #include "wpi/nt/BooleanTopic.hpp"
 #include "wpi/nt/NetworkTable.hpp"
 #include "wpi/nt/NetworkTableInstance.hpp"

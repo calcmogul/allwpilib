@@ -4,11 +4,14 @@
 
 #include "Robot.hpp"
 
+#include <cstdint>
 #include <format>
 #include <string>
 
+#include "wpi/driverstation/Alliance.hpp"
 #include "wpi/driverstation/MatchState.hpp"
 #include "wpi/driverstation/RobotState.hpp"
+#include "wpi/framework/RobotBase.hpp"  // IWYU pragma: keep
 #include "wpi/system/Timer.hpp"
 
 void Robot::RobotPeriodic() {

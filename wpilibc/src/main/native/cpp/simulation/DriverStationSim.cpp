@@ -4,13 +4,22 @@
 
 #include "wpi/simulation/DriverStationSim.hpp"
 
+#include <cstdint>
 #include <memory>
+#include <string_view>
 
+#include "wpi/driverstation/MatchType.hpp"
+#include "wpi/driverstation/POVDirection.hpp"
 #include "wpi/driverstation/internal/DriverStationBackend.hpp"
 #include "wpi/hal/DriverStation.h"
+#include "wpi/hal/DriverStationTypes.h"
+#include "wpi/hal/DriverStationTypes.hpp"
+#include "wpi/hal/Types.h"
 #include "wpi/hal/simulation/DriverStationData.h"
 #include "wpi/hal/simulation/MockHooks.h"
+#include "wpi/simulation/CallbackStore.hpp"
 #include "wpi/util/Synchronization.hpp"
+#include "wpi/util/string.h"
 #include "wpi/util/string.hpp"
 
 using namespace wpi;

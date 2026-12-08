@@ -4,9 +4,16 @@
 
 #include "SmartIo.hpp"
 
+#include <cstdint>
+
+#include <mrclib/MrcLibTypes.h>
+
 #include "HALInitializer.hpp"
+#include "PortsInternal.hpp"
 #include "mrclib/SmartIO.h"
-#include "wpi/hal/AddressableLEDTypes.h"
+#include "wpi/hal/Types.h"
+#include "wpi/hal/handles/DigitalHandleResource.hpp"
+#include "wpi/util/mutex.hpp"
 
 namespace wpi::hal {
 

@@ -4,12 +4,18 @@
 
 #include "Notifier.hpp"
 
+#include <climits>
+#include <functional>
+#include <string_view>
 #include <utility>
 
 #include "Handle.hpp"
 #include "Instance.hpp"
 #include "SinkImpl.hpp"
 #include "SourceImpl.hpp"
+#include "wpi/cs/RawEvent.hpp"
+#include "wpi/cs/VideoMode.hpp"
+#include "wpi/cs/cscore_c.h"
 
 using namespace wpi::cs;
 

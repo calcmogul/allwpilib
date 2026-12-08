@@ -4,6 +4,11 @@
 
 #include "wpi/net/uv/Handle.hpp"
 
+#include <cstddef>
+#include <cstdlib>
+
+#include "wpi/net/uv/Buffer.hpp"
+
 using namespace wpi::net::uv;
 
 Handle::~Handle() noexcept {

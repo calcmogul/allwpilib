@@ -4,8 +4,9 @@
 
 #pragma once
 
-#include <catch2/catch_test_macros.hpp>
-#include <catch2/matchers/catch_matchers_floating_point.hpp>
+#include <catch2/catch_test_macros.hpp>  // IWYU pragma: keep
+#include <catch2/matchers/catch_matchers.hpp>
+#include <catch2/matchers/catch_matchers_floating_point.hpp>  // IWYU pragma: keep
 
 // Floating-point assertions mirroring the semantics of the GoogleTest macros
 // these tests were originally written against: *_EQ compares within 4 ULP and

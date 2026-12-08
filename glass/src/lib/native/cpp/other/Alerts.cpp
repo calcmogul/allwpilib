@@ -5,6 +5,7 @@
 #include "wpi/glass/other/Alerts.hpp"
 
 #include <algorithm>
+#include <cstddef>
 #include <vector>
 
 #include <IconsFontAwesome6.h>

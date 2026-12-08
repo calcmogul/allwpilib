@@ -4,9 +4,13 @@
 
 #include "wpi/math/trajectory/proto/HolonomicTrajectoryProto.hpp"
 
+#include <cstdint>
+#include <optional>
 #include <utility>
 
 #include "wpi/math/protobuf/trajectory.npb.h"
+#include "wpi/math/trajectory/HolonomicSample.hpp"
+#include "wpi/math/trajectory/HolonomicTrajectory.hpp"
 #include "wpi/math/trajectory/proto/HolonomicSampleProto.hpp"
 #include "wpi/util/protobuf/ProtobufCallbacks.hpp"
 

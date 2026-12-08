@@ -4,6 +4,8 @@
 
 #include "wpi/hal/PowerDistribution.h"
 
+#include <chrono>
+#include <cstdint>
 #include <cstring>
 #include <thread>
 
@@ -14,6 +16,7 @@
 #include "wpi/hal/ErrorHandling.hpp"
 #include "wpi/hal/Errors.h"
 #include "wpi/hal/HAL.h"
+#include "wpi/hal/Types.h"
 #include "wpi/hal/handles/HandlesInternal.hpp"
 
 using namespace wpi::hal;

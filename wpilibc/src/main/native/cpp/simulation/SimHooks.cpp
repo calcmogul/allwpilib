@@ -4,7 +4,13 @@
 
 #include "wpi/simulation/SimHooks.hpp"
 
+#include <cstdint>
+
+#include "wpi/hal/DriverStationTypes.hpp"
+#include "wpi/hal/HAL.h"
+#include "wpi/hal/simulation/MockHooks.h"
 #include "wpi/hal/simulation/MockHooks.hpp"
+#include "wpi/units/time.hpp"
 
 namespace wpi::sim {
 

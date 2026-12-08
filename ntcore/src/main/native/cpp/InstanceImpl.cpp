@@ -4,9 +4,21 @@
 
 #include "InstanceImpl.hpp"
 
+#include <atomic>
+#include <cstdint>
 #include <memory>
+#include <mutex>
+#include <optional>
+#include <span>
 #include <string>
+#include <string_view>
 #include <utility>
+
+#include "INetworkClient.hpp"
+#include "NetworkClient.hpp"
+#include "NetworkServer.hpp"
+#include "wpi/nt/ntcore_c.h"
+#include "wpi/util/mutex.hpp"
 
 using namespace wpi::nt;
 

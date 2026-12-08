@@ -3,13 +3,14 @@
 // the WPILib BSD license file in the root directory of this project.
 
 #include <atomic>
+#include <cstdint>
 #include <memory>
+#include <mutex>
 #include <thread>
 #include <utility>
 #include <vector>
 
 #include <imgui.h>
-#include <imgui_internal.h>
 #include <opencv2/core/core.hpp>
 #include <opencv2/core/mat.hpp>
 #include <opencv2/imgproc.hpp>
@@ -17,6 +18,7 @@
 #include "wpi/cs/CvSink.hpp"
 #include "wpi/cs/UsbCamera.hpp"
 #include "wpi/gui/wpigui.hpp"
+#include "wpi/util/PixelFormat.hpp"
 #include "wpi/util/mutex.hpp"
 #include "wpi/util/print.hpp"
 #include "wpi/util/spinlock.hpp"

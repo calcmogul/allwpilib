@@ -2,8 +2,14 @@
 // Open Source Software; you can modify and/or share it under the terms of
 // the WPILib BSD license file in the root directory of this project.
 
+#include <cstdint>
+
 #include "../PortsInternal.hpp"
 #include "REVPHDataInternal.hpp"
+#include "wpi/hal/REVPH.h"
+#include "wpi/hal/Types.h"
+#include "wpi/hal/simulation/NotifyListener.h"
+#include "wpi/hal/simulation/SimDataValue.hpp"
 
 using namespace wpi::hal;
 

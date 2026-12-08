@@ -4,7 +4,10 @@
 
 #include "wpi/telemetry/MockTelemetryBackend.hpp"
 
+#include <cstdint>
 #include <memory>
+#include <mutex>
+#include <span>
 #include <string>
 #include <string_view>
 #include <utility>

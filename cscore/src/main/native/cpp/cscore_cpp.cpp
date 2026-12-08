@@ -4,8 +4,11 @@
 
 #include "wpi/cs/cscore_cpp.hpp"
 
+#include <cstdint>
+#include <functional>
 #include <memory>
 #include <string>
+#include <string_view>
 #include <vector>
 
 #include "Handle.hpp"
@@ -16,6 +19,9 @@
 #include "SinkImpl.hpp"
 #include "SourceImpl.hpp"
 #include "Telemetry.hpp"
+#include "wpi/cs/RawEvent.hpp"
+#include "wpi/cs/VideoMode.hpp"
+#include "wpi/cs/cscore_c.h"
 #include "wpi/net/hostname.hpp"
 #include "wpi/util/PixelFormat.hpp"
 #include "wpi/util/json.hpp"

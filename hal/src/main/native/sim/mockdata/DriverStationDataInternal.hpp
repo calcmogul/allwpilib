@@ -11,9 +11,13 @@
 #include <vector>
 
 #include "wpi/hal/DriverStationTypes.h"
+#include "wpi/hal/Types.h"
+#include "wpi/hal/Value.h"
 #include "wpi/hal/simulation/DriverStationData.h"
+#include "wpi/hal/simulation/NotifyListener.h"
 #include "wpi/hal/simulation/SimCallbackRegistry.hpp"
 #include "wpi/hal/simulation/SimDataValue.hpp"
+#include "wpi/util/Compiler.hpp"
 #include "wpi/util/spinlock.hpp"
 
 namespace wpi::hal {

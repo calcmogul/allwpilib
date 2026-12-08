@@ -3,11 +3,17 @@
 // the WPILib BSD license file in the root directory of this project.
 
 #include <bit>
+#include <cstdint>
 #include <cstdio>
+#include <cstdlib>
 #include <memory>
+#include <optional>
+#include <span>
 #include <string>
+#include <string_view>
 
 #include "wpi/net/raw_uv_ostream.hpp"
+#include "wpi/net/uv/Buffer.hpp"
 #include "wpi/net/uv/Loop.hpp"
 #include "wpi/net/uv/Tcp.hpp"
 #include "wpi/net/uv/Tty.hpp"
@@ -193,6 +199,8 @@ int main(int argc, char* argv[]) {
   }
 
   // when our stdin closes, exit
+  // The event loop is single-threaded, so nothing races with exit()
+  // NOLINTNEXTLINE(concurrency-mt-unsafe)
   stdinTty->end.connect([] { std::exit(EXIT_SUCCESS); });
 
   if (useUdp) {

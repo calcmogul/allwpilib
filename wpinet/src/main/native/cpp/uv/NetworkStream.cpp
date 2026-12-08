@@ -7,6 +7,8 @@
 #include <functional>
 #include <utility>
 
+#include "wpi/net/uv/Error.hpp"
+
 namespace wpi::net::uv {
 
 ConnectReq::ConnectReq() {

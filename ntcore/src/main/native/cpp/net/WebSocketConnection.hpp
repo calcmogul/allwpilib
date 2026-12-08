@@ -4,7 +4,10 @@
 
 #pragma once
 
+#include <cstddef>
+#include <cstdint>
 #include <memory>
+#include <span>
 #include <string>
 #include <string_view>
 #include <vector>
@@ -12,6 +15,7 @@
 #include "WireConnection.hpp"
 #include "wpi/net/WebSocket.hpp"
 #include "wpi/net/uv/Buffer.hpp"
+#include "wpi/net/uv/Error.hpp"
 #include "wpi/net/uv/Stream.hpp"
 #include "wpi/util/function_ref.hpp"
 

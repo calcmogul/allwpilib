@@ -7,6 +7,8 @@
 #include <numbers>
 
 #include "wpi/math/geometry/Rotation2d.hpp"
+#include "wpi/math/kinematics/SwerveModulePosition.hpp"
+#include "wpi/math/kinematics/SwerveModuleVelocity.hpp"
 
 SwerveModule::SwerveModule(const int driveMotorChannel,
                            const int turningMotorChannel,

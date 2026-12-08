@@ -4,10 +4,12 @@
 
 #include "wpi/commands2/ConditionalCommand.hpp"
 
+#include <functional>
 #include <memory>
 #include <string>
 #include <utility>
 
+#include "wpi/commands2/Command.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"
 
 using namespace wpi::cmd;

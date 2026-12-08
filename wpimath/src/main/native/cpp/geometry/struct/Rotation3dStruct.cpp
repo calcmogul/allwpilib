@@ -4,6 +4,14 @@
 
 #include "wpi/math/geometry/struct/Rotation3dStruct.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
+
+#include "wpi/math/geometry/Quaternion.hpp"
+#include "wpi/math/geometry/Rotation3d.hpp"
+#include "wpi/util/struct/Struct.hpp"
+
 namespace {
 constexpr size_t Q_OFF = 0;
 }  // namespace

@@ -5,7 +5,10 @@
 #include "wpi/halsim/ws_core/WSProvider_DIO.hpp"
 
 #include "wpi/hal/Ports.h"
+#include "wpi/hal/Value.h"
 #include "wpi/hal/simulation/DIOData.h"
+#include "wpi/halsim/ws_core/WSHalProviders.hpp"
+#include "wpi/util/json.hpp"
 
 #define REGISTER(halsim, jsonid, ctype, haltype)                         \
   HALSIM_RegisterDIO##halsim##Callback(                                  \

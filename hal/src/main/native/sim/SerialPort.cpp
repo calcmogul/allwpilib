@@ -4,7 +4,10 @@
 
 #include "wpi/hal/SerialPort.h"
 
+#include <cstdint>
+
 #include "HALInitializer.hpp"
+#include "wpi/hal/Types.h"
 
 namespace wpi::hal::init {
 void InitializeSerialPort() {}

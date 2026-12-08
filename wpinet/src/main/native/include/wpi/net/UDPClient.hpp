@@ -4,12 +4,12 @@
 
 #pragma once
 
+#include <cstdint>
 #include <span>
 #include <string>
 #include <string_view>
 
 #include "wpi/util/SmallVector.hpp"
-#include "wpi/util/mutex.hpp"
 
 namespace wpi::util {
 class Logger;

@@ -6,12 +6,15 @@
 
 #include <jni.h>
 
+#include <cstdint>
 #include <cstdio>
 #include <memory>
 
 #include "../HALUtil.hpp"
 #include "SimulatorJNI.hpp"
+#include "wpi/hal/DriverStationTypes.h"
 #include "wpi/hal/Types.h"
+#include "wpi/hal/handles/HandlesInternal.hpp"
 #include "wpi/hal/handles/UnlimitedHandleResource.hpp"
 #include "wpi/util/jni_util.hpp"
 

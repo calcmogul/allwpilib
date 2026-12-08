@@ -4,6 +4,7 @@
 
 #include "wpi/hal/simulation/PWMData.h"
 
+#include <cstdint>
 #include <string>
 
 #include <catch2/catch_test_macros.hpp>
@@ -11,6 +12,8 @@
 #include "wpi/hal/Errors.h"
 #include "wpi/hal/HAL.h"
 #include "wpi/hal/PWM.h"
+#include "wpi/hal/Types.h"
+#include "wpi/hal/Value.h"
 #include "wpi/hal/handles/HandlesInternal.hpp"
 
 namespace wpi::hal {

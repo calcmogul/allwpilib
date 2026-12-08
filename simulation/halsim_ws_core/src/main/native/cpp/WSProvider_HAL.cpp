@@ -7,6 +7,8 @@
 #include <string_view>
 
 #include "wpi/hal/simulation/MockHooks.h"
+#include "wpi/halsim/ws_core/WSHalProviders.hpp"
+#include "wpi/util/json.hpp"
 
 namespace wpilibws {
 

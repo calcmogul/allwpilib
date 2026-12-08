@@ -4,18 +4,18 @@
 
 #pragma once
 
+#include <atomic>
 #include <memory>
 #include <string>
 #include <string_view>
 #include <thread>
 #include <vector>
 
-#include <implot.h>
-
 #include "wpi/glass/View.hpp"
 #include "wpi/sysid/analysis/AnalysisManager.hpp"
 #include "wpi/sysid/analysis/FeedbackAnalysis.hpp"
 #include "wpi/sysid/analysis/FeedbackControllerPreset.hpp"
+#include "wpi/sysid/analysis/Storage.hpp"
 #include "wpi/sysid/view/AnalyzerPlot.hpp"
 #include "wpi/units/time.hpp"
 #include "wpi/util/Logger.hpp"

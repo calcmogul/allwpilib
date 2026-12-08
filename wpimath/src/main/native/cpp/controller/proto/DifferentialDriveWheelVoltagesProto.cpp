@@ -6,6 +6,7 @@
 
 #include <optional>
 
+#include "wpi/math/controller/DifferentialDriveWheelVoltages.hpp"
 #include "wpi/math/protobuf/controller.npb.h"
 
 std::optional<wpi::math::DifferentialDriveWheelVoltages> wpi::util::Protobuf<

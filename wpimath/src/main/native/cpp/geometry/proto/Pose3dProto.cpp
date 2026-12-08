@@ -4,9 +4,12 @@
 
 #include "wpi/math/geometry/proto/Pose3dProto.hpp"
 
+#include <optional>
+
 #include "wpi/math/geometry/Pose3d.hpp"
+#include "wpi/math/geometry/Rotation3d.hpp"
+#include "wpi/math/geometry/Translation3d.hpp"
 #include "wpi/math/protobuf/geometry3d.npb.h"
-#include "wpi/util/protobuf/Protobuf.hpp"
 #include "wpi/util/protobuf/ProtobufCallbacks.hpp"
 
 std::optional<wpi::math::Pose3d> wpi::util::Protobuf<wpi::math::Pose3d>::Unpack(

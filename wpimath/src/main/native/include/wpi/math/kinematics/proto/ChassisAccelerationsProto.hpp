@@ -4,6 +4,8 @@
 
 #pragma once
 
+#include <optional>
+
 #include "wpi/math/kinematics/ChassisAccelerations.hpp"
 #include "wpi/math/protobuf/kinematics.npb.h"
 #include "wpi/util/SymbolExports.hpp"

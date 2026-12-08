@@ -4,7 +4,13 @@
 
 #pragma once
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
+#include <string_view>
+
 #include "wpi/math/linalg/EigenCore.hpp"
+#include "wpi/util/array.hpp"
 #include "wpi/util/ct_string.hpp"
 #include "wpi/util/struct/Struct.hpp"
 

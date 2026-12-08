@@ -5,6 +5,7 @@
 #include "wpi/system/SystemServer.hpp"
 
 #include "wpi/hal/SystemServer.h"
+#include "wpi/nt/NetworkTableInstance.hpp"
 
 namespace wpi {
 

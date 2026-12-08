@@ -9,6 +9,7 @@
 #include "wpi/cs/ImageSource.hpp"
 #include "wpi/cs/VideoMode.hpp"
 #include "wpi/cs/cscore_raw.hpp"
+#include "wpi/util/PixelFormat.hpp"
 #include "wpi/util/RawFrame.hpp"
 
 namespace wpi::cs {

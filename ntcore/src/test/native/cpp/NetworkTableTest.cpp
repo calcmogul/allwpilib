@@ -9,8 +9,8 @@
 
 #include <catch2/catch_test_macros.hpp>
 
-#include "TestPrinters.hpp"
 #include "wpi/nt/NetworkTableInstance.hpp"
+#include "wpi/nt/ntcore_cpp.hpp"
 
 TEST_CASE("NetworkTableTest BasenameKey", "[ntcore][network-table]") {
   CHECK("simple" == wpi::nt::NetworkTable::BasenameKey("simple"));

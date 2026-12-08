@@ -5,6 +5,8 @@
 #include "ServerTopic.hpp"
 
 #include "Log.hpp"
+#include "wpi/nt/ntcore_c.h"
+#include "wpi/util/json.hpp"
 
 using namespace wpi::nt::server;
 

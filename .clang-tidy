@@ -45,15 +45,19 @@ Checks:
   -clang-diagnostic-#warnings,
   -clang-diagnostic-pedantic,
   clang-analyzer-*,
+  -clang-analyzer-optin.core.EnumCastOutOfRange,
   -clang-analyzer-optin.cplusplus.UninitializedObject,
   -clang-analyzer-security.FloatLoopCounter,
+  concurrency-mt-unsafe,
   cppcoreguidelines-slicing,
   google-build-namespaces,
   google-explicit-constructor,
   google-global-names-in-headers,
   google-readability-casting,
+  google-runtime-int,
   google-runtime-operator,
   misc-definitions-in-headers,
+  misc-include-cleaner,
   misc-misplaced-const,
   misc-new-delete-overloads,
   misc-non-copyable-objects,
@@ -67,9 +71,23 @@ Checks:
   modernize-use-nullptr,
   modernize-use-override,
   modernize-use-using,
-  readability-braces-around-statements'
+  readability-braces-around-statements,
+  readability-duplicate-include,
+  readability-operators-representation'
 CheckOptions:
+  - key: concurrency-mt-unsafe.FunctionSet
+    value: 'glibc'
+  # * Umbrella headers whose internal headers shouldn't be included directly
+  # * Eigen modules whose member functions are declared in Eigen/Core but
+  #   defined in the module (e.g., householderQr() needs Eigen/QR)
+  # * Headers that only provide template specializations (Struct, Protobuf,
+  #   std::formatter), which misc-include-cleaner can't see being used
+  # * Platform-specific headers, since clang-tidy only analyzes the Linux build
+  - key: misc-include-cleaner.IgnoreHeaders
+    value: 'asm/.*;asm-generic/.*;bits/.*;jni_md\.h;Eigen/.*;benchmark/.*;gcem\.hpp;gcem_incl/.*;SDL3/.*;ada\.h;ada/.*;wpi/util/fs\.hpp;wpi/util/priority_mutex\.hpp;struct/[A-Za-z0-9]+Struct\.hpp;proto/[A-Za-z0-9]+Proto\.hpp;wpi/math/fmt/Eigen\.hpp;arpa/.*;linux/.*;netinet/.*;sys/.*;dlfcn\.h;fcntl\.h;netdb\.h;poll\.h;pthread\.h;unistd\.h;uv\.h;uv/unix\.h;uv/win\.h'
   - key: modernize-use-using.IgnoreExternC
     value: 'true'
+  - key: readability-operators-representation.BinaryOperators
+    value: '&&;&=;&;|;~;!;!=;||;|=;^;^='
 FormatStyle: file
 ExcludeHeaderFilterRegex: '\.gradle/|thirdparty/|generated/|wpigui/.*/portable-file-dialogs\.h$|wpimath/.*/units/base\.hpp$|wpiutil/.*/FastQueue\.hpp$|wpiutil/.*/util/fs\.hpp$'

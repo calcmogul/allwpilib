@@ -4,8 +4,11 @@
 
 #include "wpi/hal/I2C.h"
 
+#include <cstdint>
+
 #include "HALInitializer.hpp"
 #include "mockdata/I2CDataInternal.hpp"
+#include "wpi/hal/I2CTypes.h"
 
 using namespace wpi::hal;
 

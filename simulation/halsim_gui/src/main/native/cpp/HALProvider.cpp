@@ -5,9 +5,13 @@
 #include "wpi/halsim/gui/HALProvider.hpp"
 
 #include <string>
+#include <string_view>
 #include <utility>
 
+#include <imgui.h>
+
 #include "wpi/glass/Model.hpp"
+#include "wpi/glass/Provider.hpp"
 #include "wpi/glass/Storage.hpp"
 #include "wpi/hal/simulation/DriverStationData.h"
 

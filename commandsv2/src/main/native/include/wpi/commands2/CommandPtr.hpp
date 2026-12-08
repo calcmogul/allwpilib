@@ -5,14 +5,19 @@
 #pragma once
 
 #include <concepts>
+#include <cstddef>
 #include <functional>
 #include <memory>
 #include <string>
+#include <string_view>
+#include <type_traits>
 #include <utility>
 #include <vector>
 
 #include "wpi/commands2/Command.hpp"
 #include "wpi/commands2/Requirements.hpp"
+#include "wpi/commands2/Subsystem.hpp"
+#include "wpi/units/time.hpp"
 
 namespace wpi::cmd {
 /**

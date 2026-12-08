@@ -4,6 +4,9 @@
 
 #include "wpi/math/kinematics/proto/DifferentialDriveWheelAccelerationsProto.hpp"
 
+#include <optional>
+
+#include "wpi/math/kinematics/DifferentialDriveWheelAccelerations.hpp"
 #include "wpi/math/protobuf/kinematics.npb.h"
 
 std::optional<wpi::math::DifferentialDriveWheelAccelerations>

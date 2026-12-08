@@ -6,9 +6,14 @@
 
 #include <algorithm>
 #include <chrono>
+#include <cstddef>
+#include <cstdint>
+#include <filesystem>
 #include <format>
 #include <random>
 #include <string>
+#include <string_view>
+#include <system_error>
 #include <utility>
 #include <vector>
 
@@ -16,16 +21,19 @@
 #include "wpi/datalog/DataLogBackgroundWriter.hpp"
 #include "wpi/datalog/FileLogger.hpp"
 #include "wpi/driverstation/MatchState.hpp"
+#include "wpi/driverstation/MatchType.hpp"
 #include "wpi/driverstation/RobotState.hpp"
 #include "wpi/driverstation/internal/DriverStationBackend.hpp"
 #include "wpi/framework/RobotBase.hpp"
 #include "wpi/nt/NetworkTableInstance.hpp"
+#include "wpi/nt/ntcore_c.h"
 #include "wpi/system/Errors.hpp"
 #include "wpi/system/Filesystem.hpp"
 #include "wpi/system/RobotController.hpp"
 #include "wpi/util/Alert.hpp"
 #include "wpi/util/SafeThread.hpp"
 #include "wpi/util/StringExtras.hpp"
+#include "wpi/util/Synchronization.hpp"
 #include "wpi/util/UsageReporting.hpp"
 #include "wpi/util/fs.hpp"
 #include "wpi/util/print.hpp"

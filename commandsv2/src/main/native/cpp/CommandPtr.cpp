@@ -4,6 +4,7 @@
 
 #include "wpi/commands2/CommandPtr.hpp"
 
+#include <functional>
 #include <memory>
 #include <utility>
 #include <vector>
@@ -16,11 +17,13 @@
 #include "wpi/commands2/ParallelRaceGroup.hpp"
 #include "wpi/commands2/ProxyCommand.hpp"
 #include "wpi/commands2/RepeatCommand.hpp"
+#include "wpi/commands2/Requirements.hpp"
 #include "wpi/commands2/SequentialCommandGroup.hpp"
 #include "wpi/commands2/WaitCommand.hpp"
 #include "wpi/commands2/WaitUntilCommand.hpp"
 #include "wpi/commands2/WrapperCommand.hpp"
 #include "wpi/system/Errors.hpp"
+#include "wpi/units/time.hpp"
 #include "wpi/util/StackTrace.hpp"
 
 using namespace wpi::cmd;

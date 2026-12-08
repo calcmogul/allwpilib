@@ -4,6 +4,7 @@
 
 #pragma once
 
+#include <cstdint>
 #include <functional>
 #include <memory>
 #include <span>
@@ -13,8 +14,10 @@
 #include <vector>
 
 #include "wpi/nt/NetworkTableEntry.hpp"
+#include "wpi/nt/NetworkTableValue.hpp"
 #include "wpi/nt/Topic.hpp"
 #include "wpi/nt/ntcore_c.h"
+#include "wpi/nt/ntcore_cpp.hpp"
 #include "wpi/util/StringMap.hpp"
 #include "wpi/util/mutex.hpp"
 #include "wpi/util/protobuf/Protobuf.hpp"

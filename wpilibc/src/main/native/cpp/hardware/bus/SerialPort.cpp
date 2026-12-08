@@ -4,10 +4,13 @@
 
 #include "wpi/hardware/bus/SerialPort.hpp"
 
+#include <cstddef>
+#include <cstdint>
 #include <string>
 
 #include "wpi/hal/SerialPort.h"
 #include "wpi/system/Errors.hpp"
+#include "wpi/units/time.hpp"
 #include "wpi/util/UsageReporting.hpp"
 
 using namespace wpi;

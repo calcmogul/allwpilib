@@ -4,10 +4,20 @@
 
 #pragma once
 
+#include <cstddef>
+#include <cstdint>
+#include <optional>
 #include <span>
 #include <string_view>
 
+#include "net/ClientMessageQueue.hpp"
+#include "net/MessageHandler.hpp"
+#include "net/NetworkOutgoingQueue.hpp"
+#include "server/ServerClient.hpp"
 #include "server/ServerClient4Base.hpp"
+#include "wpi/nt/NetworkTableValue.hpp"
+#include "wpi/util/Logger.hpp"
+#include "wpi/util/json.hpp"
 
 namespace wpi::nt::server {
 

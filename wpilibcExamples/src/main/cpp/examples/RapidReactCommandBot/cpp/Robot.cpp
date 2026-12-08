@@ -7,6 +7,7 @@
 #include "Constants.hpp"
 #include "wpi/commands2/Commands.hpp"
 #include "wpi/commands2/button/Trigger.hpp"
+#include "wpi/framework/RobotBase.hpp"
 
 Robot::Robot() {
   // Configure default commands and condition bindings on robot startup

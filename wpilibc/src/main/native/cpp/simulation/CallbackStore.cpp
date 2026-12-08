@@ -4,7 +4,11 @@
 
 #include "wpi/simulation/CallbackStore.hpp"
 
+#include <cstdint>
 #include <utility>
+
+#include "wpi/hal/DriverStationTypes.h"
+#include "wpi/hal/Value.h"
 
 using namespace wpi;
 using namespace wpi::sim;

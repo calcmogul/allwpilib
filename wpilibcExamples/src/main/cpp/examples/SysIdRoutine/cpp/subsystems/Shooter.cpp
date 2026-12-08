@@ -4,7 +4,12 @@
 
 #include "subsystems/Shooter.hpp"
 
+#include <functional>
+
+#include "Constants.hpp"
+#include "wpi/commands2/CommandPtr.hpp"
 #include "wpi/commands2/Commands.hpp"
+#include "wpi/commands2/sysid/SysIdRoutine.hpp"
 #include "wpi/units/angle.hpp"
 #include "wpi/units/voltage.hpp"
 

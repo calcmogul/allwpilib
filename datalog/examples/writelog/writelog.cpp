@@ -3,11 +3,13 @@
 // the WPILib BSD license file in the root directory of this project.
 
 #include <chrono>
+#include <cstdlib>
 #include <numeric>
 #include <string>
 #include <utility>
 #include <vector>
 
+#include "wpi/datalog/DataLog.hpp"
 #include "wpi/datalog/DataLogBackgroundWriter.hpp"
 #include "wpi/util/print.hpp"
 

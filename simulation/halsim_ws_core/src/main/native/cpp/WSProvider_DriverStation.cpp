@@ -5,14 +5,20 @@
 #include "wpi/halsim/ws_core/WSProvider_DriverStation.hpp"
 
 #include <atomic>
+#include <cstddef>
+#include <cstdint>
 #include <span>
 #include <string>
 #include <string_view>
 #include <utility>
 
+#include "wpi/hal/DriverStationTypes.h"
 #include "wpi/hal/Extensions.h"
+#include "wpi/hal/Value.h"
 #include "wpi/hal/simulation/DriverStationData.h"
+#include "wpi/halsim/ws_core/WSHalProviders.hpp"
 #include "wpi/util/StringExtras.hpp"
+#include "wpi/util/json.hpp"
 #include "wpi/util/string.hpp"
 
 #define REGISTER(halsim, jsonid, ctype, haltype)                         \

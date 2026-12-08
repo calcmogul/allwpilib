@@ -7,7 +7,7 @@
 #include <stdint.h>
 
 #ifdef __cplusplus
-#include <cstddef>
+#include <cstddef>  // IWYU pragma: keep
 #else
 #include <stddef.h>
 #endif

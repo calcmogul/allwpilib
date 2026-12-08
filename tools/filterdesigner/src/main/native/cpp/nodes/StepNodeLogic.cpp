@@ -9,6 +9,8 @@
 #include <cstddef>
 #include <utility>
 
+#include "wpi/filterdesigner/model/Signal.hpp"
+
 namespace wpi::filterdesigner {
 
 const wpi::filterdesigner::Signal* StepNodeLogic::Signal() const {

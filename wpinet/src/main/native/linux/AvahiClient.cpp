@@ -5,6 +5,7 @@
 #include "AvahiClient.hpp"
 
 #include <memory>
+#include <mutex>
 
 #include "dlfcn.h"
 #include "wpi/util/mutex.hpp"

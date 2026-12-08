@@ -6,13 +6,19 @@
 
 #include <atomic>
 #include <chrono>
+#include <cstdint>
+#include <functional>
+#include <mutex>
 #include <thread>
 #include <utility>
 #include <vector>
 
 #include "wpi/hal/HAL.h"
+#include "wpi/hal/Notifier.h"
 #include "wpi/hal/Notifier.hpp"
+#include "wpi/hal/Types.h"
 #include "wpi/system/Errors.hpp"
+#include "wpi/units/time.hpp"
 #include "wpi/util/Synchronization.h"
 #include "wpi/util/mutex.hpp"
 #include "wpi/util/priority_queue.hpp"

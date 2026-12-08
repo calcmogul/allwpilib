@@ -5,6 +5,7 @@
 #pragma once
 
 #include <string>
+#include <string_view>
 
 #include "wpi/smartdashboard/MechanismRoot2d.hpp"
 #include "wpi/telemetry/TelemetryLoggable.hpp"

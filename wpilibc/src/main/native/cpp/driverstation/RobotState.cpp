@@ -12,14 +12,17 @@
 #include <string_view>
 #include <vector>
 
+#include "wpi/hal/DriverStation.h"
 #include "wpi/hal/DriverStation.hpp"
 #include "wpi/hal/DriverStationTypes.h"
+#include "wpi/hal/DriverStationTypes.hpp"
 #include "wpi/hal/HAL.h"
 #include "wpi/util/Color.hpp"
 #include "wpi/util/DenseMap.hpp"
 #include "wpi/util/StringExtras.hpp"
 #include "wpi/util/UsageReporting.hpp"
 #include "wpi/util/mutex.hpp"
+#include "wpi/util/string.h"
 #include "wpi/util/string.hpp"
 
 namespace {

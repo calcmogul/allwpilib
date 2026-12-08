@@ -4,9 +4,11 @@
 
 #include "wpi/preferences/Preferences.hpp"
 
+#include <cstdint>
 #include <format>
 #include <memory>
 #include <string>
+#include <string_view>
 #include <vector>
 
 #include "wpi/nt/MultiSubscriber.hpp"
@@ -14,6 +16,8 @@
 #include "wpi/nt/NetworkTableInstance.hpp"
 #include "wpi/nt/NetworkTableListener.hpp"
 #include "wpi/nt/StringTopic.hpp"
+#include "wpi/nt/ntcore_c.h"
+#include "wpi/nt/ntcore_cpp.hpp"
 #include "wpi/util/UsageReporting.hpp"
 #include "wpi/util/json.hpp"
 

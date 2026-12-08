@@ -4,9 +4,12 @@
 
 #include "wpi/opmode/PeriodicOpMode.hpp"
 
+#include <cstdint>
+#include <functional>
 #include <utility>
 
 #include "wpi/system/RobotController.hpp"
+#include "wpi/units/time.hpp"
 #include "wpi/util/UsageReporting.hpp"
 
 using namespace wpi;

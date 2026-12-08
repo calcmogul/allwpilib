@@ -6,6 +6,7 @@
 
 #include "../../StructTestBase.hpp"
 #include "wpi/math/spline/QuinticHermiteSpline.hpp"
+#include "wpi/util/array.hpp"
 
 using namespace wpi::math;
 

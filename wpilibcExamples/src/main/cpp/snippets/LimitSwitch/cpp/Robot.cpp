@@ -4,6 +4,7 @@
 
 #include "wpi/drivers/motor/PWMVictorSPX.hpp"
 #include "wpi/driverstation/Joystick.hpp"
+#include "wpi/framework/RobotBase.hpp"
 #include "wpi/framework/TimedRobot.hpp"
 #include "wpi/hardware/discrete/DigitalInput.hpp"
 

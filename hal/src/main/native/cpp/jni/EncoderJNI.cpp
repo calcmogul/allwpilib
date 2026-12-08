@@ -5,10 +5,12 @@
 #include <jni.h>
 
 #include <cassert>
+#include <cstdint>
 
 #include "HALUtil.hpp"
 #include "org_wpilib_hardware_hal_EncoderJNI.h"
 #include "wpi/hal/Encoder.h"
+#include "wpi/hal/Types.h"
 
 using namespace wpi::hal;
 

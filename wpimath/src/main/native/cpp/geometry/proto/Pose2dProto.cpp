@@ -4,6 +4,11 @@
 
 #include "wpi/math/geometry/proto/Pose2dProto.hpp"
 
+#include <optional>
+
+#include "wpi/math/geometry/Pose2d.hpp"
+#include "wpi/math/geometry/Rotation2d.hpp"
+#include "wpi/math/geometry/Translation2d.hpp"
 #include "wpi/math/protobuf/geometry2d.npb.h"
 #include "wpi/util/protobuf/ProtobufCallbacks.hpp"
 

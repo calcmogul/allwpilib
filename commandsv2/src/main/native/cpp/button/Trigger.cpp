@@ -9,6 +9,8 @@
 #include "wpi/commands2/CommandPtr.hpp"
 #include "wpi/math/filter/Debouncer.hpp"
 #include "wpi/math/filter/EdgeCounterFilter.hpp"
+#include "wpi/units/time.hpp"
+#include "wpi/util/FunctionExtras.hpp"
 
 using namespace wpi;
 using namespace wpi::cmd;

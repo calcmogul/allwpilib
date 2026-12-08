@@ -8,6 +8,7 @@
 #include "commands/ExampleCommand.hpp"
 #include "wpi/commands2/CommandScheduler.hpp"
 #include "wpi/commands2/button/Trigger.hpp"
+#include "wpi/framework/RobotBase.hpp"
 
 Robot::Robot() {
   // Initialize all of your commands and subsystems here

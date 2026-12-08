@@ -4,6 +4,11 @@
 
 #include "wpi/hal/simulation/REVPHData.h"
 
+#include <cstdint>
+
+#include "wpi/hal/REVPH.h"
+#include "wpi/hal/Types.h"
+#include "wpi/hal/simulation/NotifyListener.h"
 #include "wpi/hal/simulation/SimDataValue.hpp"
 
 extern "C" {

@@ -10,7 +10,7 @@
 
 #include "wpi/hal/DriverStationTypes.h"
 #include "wpi/util/Synchronization.h"
-#include "wpi/util/string.hpp"
+#include "wpi/util/string.h"
 
 namespace wpi::hal {
 using BackendPrintFunction = std::function<int32_t(

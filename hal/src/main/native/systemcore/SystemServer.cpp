@@ -5,6 +5,8 @@
 #include "wpi/hal/SystemServer.h"
 
 #include "SystemServerInternal.hpp"
+#include "wpi/nt/NetworkTableInstance.hpp"
+#include "wpi/nt/ntcore_c.h"
 
 #define ROBOT_SYSTEM_SERVER_NT_PORT 6810
 

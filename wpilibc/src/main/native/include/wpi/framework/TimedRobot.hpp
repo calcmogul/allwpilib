@@ -4,10 +4,12 @@
 
 #pragma once
 
+#include <chrono>
 #include <functional>
 
 #include "wpi/framework/IterativeRobotBase.hpp"
-#include "wpi/hal/Notifier.hpp"
+#include "wpi/hal/Notifier.h"
+#include "wpi/hal/Types.h"
 #include "wpi/internal/PeriodicPriorityQueue.hpp"
 #include "wpi/units/frequency.hpp"
 #include "wpi/units/time.hpp"

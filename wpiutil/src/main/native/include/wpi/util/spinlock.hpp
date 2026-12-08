@@ -6,7 +6,7 @@
 
 #include <atomic>
 #include <cassert>
-#include <mutex>
+#include <cstdint>
 #include <thread>
 
 #include "wpi/util/Compiler.hpp"

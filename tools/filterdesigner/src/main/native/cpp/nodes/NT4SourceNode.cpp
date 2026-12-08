@@ -10,20 +10,23 @@
 #include <vector>
 
 #include <ImNodeFlow.h>
+#include <imgui.h>
 
 #include "wpi/filterdesigner/graph/Graph.hpp"
 #include "wpi/filterdesigner/graph/JsonInt.hpp"
 #include "wpi/filterdesigner/graph/NodeRegistry.hpp"
 #include "wpi/filterdesigner/io/NT4Source.hpp"
 #include "wpi/filterdesigner/model/Signal.hpp"
+#include "wpi/filterdesigner/nodes/NT4SourceNodeLogic.hpp"
 #include "wpi/filterdesigner/nodes/NameTree.hpp"
 #include "wpi/nt/GenericEntry.hpp"
 #include "wpi/nt/NetworkTableType.hpp"
 #include "wpi/nt/NetworkTableValue.hpp"
 #include "wpi/nt/ntcore_c.h"
+#include "wpi/nt/ntcore_cpp.hpp"
+#include "wpi/util/json.hpp"
 
 #ifndef RUNNING_FILTERDESIGNER_TESTS
-#include <imgui.h>
 #include <imgui_stdlib.h>
 
 #include "wpi/filterdesigner/nodes/NameTreePicker.hpp"

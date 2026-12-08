@@ -6,6 +6,9 @@
 
 #include <catch2/catch_test_macros.hpp>
 
+#include "wpi/net/uv/Buffer.hpp"
+#include "wpi/util/SmallVector.hpp"
+
 namespace wpi::net {
 
 TEST_CASE("RawUvOstreamTest BasicWrite", "[uv][ostream]") {

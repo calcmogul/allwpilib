@@ -4,9 +4,11 @@
 
 #include "wpi/commands2/WaitUntilCommand.hpp"
 
+#include <functional>
 #include <utility>
 
 #include "wpi/system/Timer.hpp"
+#include "wpi/units/time.hpp"
 
 using namespace wpi::cmd;
 

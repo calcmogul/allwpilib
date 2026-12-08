@@ -5,6 +5,9 @@
 #include "commands/Autos.hpp"
 
 #include "Constants.hpp"
+#include "subsystems/DriveSubsystem.hpp"
+#include "subsystems/HatchSubsystem.hpp"
+#include "wpi/commands2/CommandPtr.hpp"
 #include "wpi/commands2/Commands.hpp"
 #include "wpi/commands2/FunctionalCommand.hpp"
 

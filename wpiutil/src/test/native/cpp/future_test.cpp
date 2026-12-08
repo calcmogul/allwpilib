@@ -4,15 +4,13 @@
 
 #include "wpi/util/future.hpp"
 
+#include <cstdint>
 #include <memory>
 #include <type_traits>
 #include <utility>
 
 #include <catch2/catch_template_test_macros.hpp>
 #include <catch2/catch_test_macros.hpp>
-#include <catch2/matchers/catch_matchers_floating_point.hpp>
-#include <catch2/matchers/catch_matchers_range_equals.hpp>
-#include <catch2/matchers/catch_matchers_vector.hpp>
 
 namespace wpi::util {
 
@@ -100,7 +98,8 @@ TEMPLATE_TEST_CASE("FutureTest MoveAssignmentDiscards", "[wpiutil]", void,
   }
   SECTION("completed") {
     complete(first);
-    result = std::move(replacement);
+    // Catch2 runs each SECTION separately, so replacement is only moved once
+    result = std::move(replacement);  // NOLINT(clang-analyzer-cplusplus.Move)
   }
   CHECK_FALSE(factory.IsReady(first));
   CHECK_FALSE(replacement.valid());

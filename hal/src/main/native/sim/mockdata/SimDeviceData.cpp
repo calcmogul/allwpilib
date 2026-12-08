@@ -5,10 +5,14 @@
 #include "wpi/hal/simulation/SimDeviceData.h"
 
 #include <algorithm>
+#include <cstdint>
 #include <memory>
+#include <mutex>
 #include <utility>
 
 #include "SimDeviceDataInternal.hpp"
+#include "wpi/hal/Types.h"
+#include "wpi/hal/Value.h"
 #include "wpi/util/StringExtras.hpp"
 
 using namespace wpi::hal;

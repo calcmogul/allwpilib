@@ -5,18 +5,24 @@
 #include "wpi/filterdesigner/nodes/WpiLogSourceNodeLogic.hpp"
 
 #include <chrono>
+#include <cstddef>
+#include <cstdint>
 #include <filesystem>
 #include <fstream>
+#include <ios>
 #include <memory>
 #include <string>
 #include <string_view>
 #include <vector>
 
+#include <catch2/catch_message.hpp>
 #include <catch2/catch_test_macros.hpp>
 
 #include "NameTreeSupport.hpp"
 #include "TestAssertions.hpp"
+#include "wpi/datalog/DataLog.hpp"
 #include "wpi/datalog/DataLogWriter.hpp"
+#include "wpi/filterdesigner/model/Signal.hpp"
 #include "wpi/filterdesigner/nodes/NameTree.hpp"
 #include "wpi/util/Logger.hpp"
 #include "wpi/util/raw_ostream.hpp"

@@ -5,6 +5,7 @@
 #include "AlertSimGui.hpp"
 
 #include <algorithm>
+#include <cstdint>
 #include <memory>
 #include <vector>
 

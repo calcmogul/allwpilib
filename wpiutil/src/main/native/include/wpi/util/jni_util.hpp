@@ -322,7 +322,6 @@ class JSpanBase {
     requires(!IsCritical)
       : m_valid{Size == std::dynamic_extent || size == Size},
         m_env{env},
-        m_jarr{nullptr},
         m_size{size},
         m_elements{static_cast<std::remove_cv_t<T>*>(
             bb ? env->GetDirectBufferAddress(bb) : nullptr)} {
@@ -402,6 +401,7 @@ class JSpanBase {
 
   // Provide std::string_view and span<const uint8_t> conversions for jbyte
 
+  // NOLINTNEXTLINE(google-explicit-constructor)
   operator std::string_view() const
     requires std::is_same_v<std::remove_cv_t<T>, jbyte>
   {
@@ -433,6 +433,7 @@ class JSpanBase {
   template <typename U>
     requires(sizeof(U) == sizeof(jlong) && std::integral<U> &&
              is_qualification_convertible_v<T, U>)
+  // NOLINTNEXTLINE(google-explicit-constructor)
   operator std::span<U, Size>() const
     requires std::is_same_v<std::remove_cv_t<T>, jlong>
   {

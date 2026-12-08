@@ -11,6 +11,9 @@
 #include <string_view>
 
 #include "SourceImpl.hpp"
+#include "wpi/cs/VideoMode.hpp"
+#include "wpi/cs/cscore_c.h"
+#include "wpi/util/Logger.hpp"
 
 namespace wpi::cs {
 

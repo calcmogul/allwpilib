@@ -6,9 +6,10 @@
 
 #include <stdint.h>
 
+#include <cstddef>
 #include <vector>
 
-#include "wpi/util/MessagePack.hpp"
+#include "wpi/util/mpack.h"
 #include "wpi/util/raw_ostream.hpp"
 
 namespace wpi::nt::server {

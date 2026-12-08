@@ -5,6 +5,8 @@
 #include <jni.h>
 
 #include <cassert>
+#include <cstdint>
+#include <cstring>
 #include <utility>
 #include <vector>
 
@@ -13,6 +15,8 @@
 #include "wpi/hal/DriverStation.h"
 #include "wpi/hal/DriverStationTypes.h"
 #include "wpi/util/jni_util.hpp"
+#include "wpi/util/string.h"
+#include "wpi/util/string.hpp"
 
 static_assert(
     org_wpilib_hardware_hal_DriverStationJNI_ALLIANCE_STATION_UNKNOWN ==

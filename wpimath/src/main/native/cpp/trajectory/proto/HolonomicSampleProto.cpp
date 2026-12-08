@@ -4,10 +4,16 @@
 
 #include "wpi/math/trajectory/proto/HolonomicSampleProto.hpp"
 
+#include <optional>
+
+#include "wpi/math/geometry/Pose2d.hpp"
 #include "wpi/math/geometry/proto/Pose2dProto.hpp"
+#include "wpi/math/kinematics/ChassisAccelerations.hpp"
+#include "wpi/math/kinematics/ChassisVelocities.hpp"
 #include "wpi/math/kinematics/proto/ChassisAccelerationsProto.hpp"
 #include "wpi/math/kinematics/proto/ChassisVelocitiesProto.hpp"
 #include "wpi/math/protobuf/trajectory.npb.h"
+#include "wpi/math/trajectory/HolonomicSample.hpp"
 #include "wpi/util/protobuf/ProtobufCallbacks.hpp"
 
 std::optional<wpi::math::HolonomicSample>

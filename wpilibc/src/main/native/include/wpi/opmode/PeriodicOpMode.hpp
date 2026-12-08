@@ -11,7 +11,6 @@
 
 #include "wpi/internal/PeriodicPriorityQueue.hpp"
 #include "wpi/opmode/OpMode.hpp"
-#include "wpi/system/RobotController.hpp"
 #include "wpi/units/time.hpp"
 
 namespace wpi {

@@ -15,6 +15,8 @@
 #include <utility>
 #include <vector>
 
+#include "wpi/glass/View.hpp"
+#include "wpi/glass/WindowManager.hpp"
 #include "wpi/util/StringExtras.hpp"
 
 #if defined(__GNUC__)

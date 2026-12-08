@@ -6,7 +6,6 @@
 
 #include <stdint.h>
 
-#include <memory>
 #include <span>
 #include <string_view>
 #include <utility>

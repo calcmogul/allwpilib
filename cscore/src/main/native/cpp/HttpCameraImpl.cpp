@@ -4,9 +4,17 @@
 
 #include "HttpCameraImpl.hpp"
 
+#include <chrono>
+#include <cstddef>
 #include <format>
+#include <initializer_list>
 #include <memory>
+#include <mutex>
+#include <span>
 #include <string>
+#include <string_view>
+#include <thread>
+#include <tuple>
 #include <utility>
 #include <vector>
 
@@ -16,8 +24,14 @@
 #include "Notifier.hpp"
 #include "Telemetry.hpp"
 #include "c_util.hpp"
+#include "wpi/cs/cscore_c.h"
+#include "wpi/net/HttpUtil.hpp"
 #include "wpi/net/TCPConnector.h"
+#include "wpi/util/PixelFormat.hpp"
+#include "wpi/util/SmallString.hpp"
+#include "wpi/util/SmallVector.hpp"
 #include "wpi/util/StringExtras.hpp"
+#include "wpi/util/string.h"
 #include "wpi/util/string.hpp"
 #include "wpi/util/timestamp.hpp"
 

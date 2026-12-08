@@ -7,11 +7,15 @@
 #include <algorithm>
 #include <cstdio>
 #include <memory>
+#include <string_view>
 #include <utility>
 
 #include "wpi/glass/Context.hpp"
 #include "wpi/glass/Storage.hpp"
+#include "wpi/glass/View.hpp"
+#include "wpi/glass/Window.hpp"
 #include "wpi/gui/wpigui.hpp"
+#include "wpi/util/FunctionExtras.hpp"
 #include "wpi/util/print.hpp"
 
 using namespace wpi::glass;

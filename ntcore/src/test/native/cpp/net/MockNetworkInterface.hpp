@@ -7,8 +7,10 @@
 #include <deque>
 #include <optional>
 #include <string>
+#include <string_view>
 #include <vector>
 
+#include "net/MessageHandler.hpp"
 #include "net/NetworkInterface.hpp"
 #include "wpi/nt/NetworkTableValue.hpp"
 #include "wpi/util/json.hpp"

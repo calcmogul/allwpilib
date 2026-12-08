@@ -4,6 +4,9 @@
 
 #include "wpi/hardware/accelerometer/AnalogAccelerometer.hpp"
 
+#include <memory>
+
+#include "wpi/hardware/discrete/AnalogInput.hpp"
 #include "wpi/system/Errors.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"
 #include "wpi/util/NullDeleter.hpp"

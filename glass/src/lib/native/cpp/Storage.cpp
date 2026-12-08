@@ -4,9 +4,15 @@
 
 #include "wpi/glass/Storage.hpp"
 
+#include <cassert>
 #include <concepts>
+#include <cstdint>
+#include <filesystem>
 #include <memory>
+#include <span>
 #include <string>
+#include <string_view>
+#include <system_error>
 #include <utility>
 #include <vector>
 

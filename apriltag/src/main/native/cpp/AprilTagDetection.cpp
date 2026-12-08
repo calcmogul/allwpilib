@@ -4,6 +4,8 @@
 
 #include "wpi/apriltag/AprilTagDetection.hpp"
 
+#include <span>
+#include <string_view>
 #include <type_traits>
 
 #ifdef _WIN32

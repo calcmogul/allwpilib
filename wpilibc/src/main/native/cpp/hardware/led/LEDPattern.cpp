@@ -6,12 +6,23 @@
 
 #include <algorithm>
 #include <cmath>
+#include <cstddef>
+#include <cstdint>
+#include <functional>
+#include <initializer_list>
 #include <numbers>
+#include <span>
 #include <unordered_map>
 #include <utility>
 #include <vector>
 
+#include "wpi/hardware/led/AddressableLED.hpp"
 #include "wpi/math/util/MathUtil.hpp"
+#include "wpi/units/frequency.hpp"
+#include "wpi/units/length.hpp"
+#include "wpi/units/time.hpp"
+#include "wpi/units/velocity.hpp"
+#include "wpi/util/Color.hpp"
 #include "wpi/util/MathExtras.hpp"
 #include "wpi/util/UsageReporting.hpp"
 #include "wpi/util/timestamp.hpp"

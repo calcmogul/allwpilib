@@ -4,11 +4,13 @@
 
 #include "wpi/filterdesigner/codegen/CodeGen.hpp"
 
+#include <cstddef>
 #include <format>
 #include <string>
 #include <string_view>
 
 #include "CodeGenLines.hpp"
+#include "wpi/filterdesigner/model/Stage.hpp"
 
 namespace wpi::filterdesigner {
 

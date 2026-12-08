@@ -4,6 +4,8 @@
 
 #include "wpi/backend/NetworkTablesTunableBackend.hpp"
 
+#include <cstddef>
+#include <cstdint>
 #include <format>
 #include <memory>
 #include <span>
@@ -30,6 +32,8 @@
 #include "wpi/tunables/TunableRegistry.hpp"
 #include "wpi/tunables/TunableTable.hpp"
 #include "wpi/tunables/Tunables.hpp"
+#include "wpi/tunables/detail/TunableDetail.hpp"
+#include "wpi/units/length.hpp"
 #include "wpi/util/json.hpp"
 #include "wpi/util/protobuf/Protobuf.hpp"
 #include "wpi/util/struct/Struct.hpp"

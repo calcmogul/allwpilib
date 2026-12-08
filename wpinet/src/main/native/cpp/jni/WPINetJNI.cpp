@@ -4,8 +4,11 @@
 
 #include <jni.h>
 
+#include <cstddef>
 #include <memory>
+#include <mutex>
 #include <string>
+#include <string_view>
 #include <utility>
 #include <vector>
 
@@ -15,6 +18,7 @@
 #include "wpi/net/MulticastServiceResolver.hpp"
 #include "wpi/net/PortForwarder.hpp"
 #include "wpi/net/WebServer.hpp"
+#include "wpi/util/SmallVector.hpp"
 #include "wpi/util/jni_util.hpp"
 
 using namespace wpi::util::java;

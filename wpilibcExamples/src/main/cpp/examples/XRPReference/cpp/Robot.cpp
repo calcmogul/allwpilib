@@ -9,7 +9,9 @@
 #include "wpi/commands2/Commands.hpp"
 #include "wpi/commands2/button/JoystickButton.hpp"
 #include "wpi/commands2/button/Trigger.hpp"
+#include "wpi/framework/RobotBase.hpp"
 #include "wpi/tunables/Tunables.hpp"
+#include "wpi/units/angle.hpp"
 
 Robot::Robot() {
   // Configure the button bindings

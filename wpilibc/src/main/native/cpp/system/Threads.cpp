@@ -4,7 +4,11 @@
 
 #include "wpi/system/Threads.hpp"
 
+#include <cstdint>
+#include <thread>
+
 #include "wpi/hal/Threads.h"
+#include "wpi/hal/Types.h"
 #include "wpi/system/Errors.hpp"
 
 namespace wpi {

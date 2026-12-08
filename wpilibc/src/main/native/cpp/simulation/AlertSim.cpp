@@ -5,10 +5,12 @@
 #include "wpi/simulation/AlertSim.hpp"
 
 #include <algorithm>
+#include <cstdint>
 #include <string>
 #include <vector>
 
 #include "wpi/util/Alert.h"
+#include "wpi/util/Alert.hpp"
 #include "wpi/util/string.hpp"
 
 using namespace wpi;

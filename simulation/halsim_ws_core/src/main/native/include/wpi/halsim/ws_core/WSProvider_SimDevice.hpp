@@ -4,18 +4,23 @@
 
 #pragma once
 
+#include <cstdint>
 #include <functional>
 #include <memory>
+#include <shared_mutex>
 #include <string>
 #include <string_view>
 #include <vector>
 
 #include "wpi/hal/Types.h"
 #include "wpi/hal/Value.h"
+#include "wpi/halsim/ws_core/HALSimBaseWebSocketConnection.hpp"
 #include "wpi/halsim/ws_core/WSBaseProvider.hpp"
 #include "wpi/halsim/ws_core/WSProviderContainer.hpp"
 #include "wpi/net/uv/AsyncFunction.hpp"
+#include "wpi/net/uv/Loop.hpp"
 #include "wpi/util/StringMap.hpp"
+#include "wpi/util/json.hpp"
 
 namespace wpilibws {
 

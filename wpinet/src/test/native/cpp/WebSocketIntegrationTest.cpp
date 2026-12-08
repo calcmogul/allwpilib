@@ -3,12 +3,17 @@
 // the WPILib BSD license file in the root directory of this project.
 
 // clang-format off
+#include <catch2/catch_test_macros.hpp>
+#include "wpi/net/WebSocket.hpp"
 #include "wpi/net/WebSocketServer.hpp"
 // clang-format on
 
+#include <cstdint>
+#include <string_view>
 #include <vector>
 
 #include "WebSocketTest.hpp"
+#include "wpi/net/uv/Error.hpp"
 
 namespace wpi::net {
 

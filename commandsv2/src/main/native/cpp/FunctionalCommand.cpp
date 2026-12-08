@@ -4,7 +4,10 @@
 
 #include "wpi/commands2/FunctionalCommand.hpp"
 
+#include <functional>
 #include <utility>
+
+#include "wpi/commands2/Requirements.hpp"
 
 using namespace wpi::cmd;
 

@@ -9,7 +9,7 @@
 #include <functional>
 #include <vector>
 
-#include "wpi/hal/Notifier.h"
+#include "wpi/hal/Types.h"
 #include "wpi/units/time.hpp"
 #include "wpi/util/priority_queue.hpp"
 

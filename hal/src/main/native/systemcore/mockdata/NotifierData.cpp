@@ -4,6 +4,8 @@
 
 #include "wpi/hal/simulation/NotifierData.h"
 
+#include <cstdint>
+
 extern "C" {
 
 int64_t HALSIM_GetNextNotifierTimeout(void) {

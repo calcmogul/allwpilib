@@ -4,6 +4,8 @@
 
 #include "commands/GrabHatch.hpp"
 
+#include "subsystems/HatchSubsystem.hpp"
+
 GrabHatch::GrabHatch(HatchSubsystem* subsystem) : hatch(subsystem) {
   AddRequirements(subsystem);
 }

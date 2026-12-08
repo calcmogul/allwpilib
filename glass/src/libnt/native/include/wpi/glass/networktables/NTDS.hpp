@@ -8,7 +8,6 @@
 
 #include "wpi/glass/DataSource.hpp"
 #include "wpi/glass/other/DS.hpp"
-#include "wpi/nt/BooleanTopic.hpp"
 #include "wpi/nt/IntegerTopic.hpp"
 #include "wpi/nt/NetworkTableInstance.hpp"
 #include "wpi/nt/RawTopic.hpp"

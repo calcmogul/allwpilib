@@ -9,7 +9,6 @@
 
 #include <gcem.hpp>
 
-#include "wpi/math/util/MathShared.hpp"
 #include "wpi/telemetry/TelemetryLoggable.hpp"
 #include "wpi/tunables/ComplexTunable.hpp"
 #include "wpi/tunables/Tunable.hpp"

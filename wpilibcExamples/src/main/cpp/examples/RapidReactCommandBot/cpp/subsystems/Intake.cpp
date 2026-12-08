@@ -4,6 +4,8 @@
 
 #include "subsystems/Intake.hpp"
 
+#include "wpi/commands2/CommandPtr.hpp"
+
 wpi::cmd::CommandPtr Intake::IntakeCommand() {
   return RunOnce([this] { piston.Set(wpi::DoubleSolenoid::FORWARD); })
       .AndThen(Run([this] { motor.SetThrottle(1.0); }))

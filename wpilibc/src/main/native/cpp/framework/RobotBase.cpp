@@ -14,24 +14,31 @@
 #include <print>
 #include <string>
 #include <string_view>
+#include <thread>
 #include <unordered_map>
-#include <utility>
 
 #include "wpi/backend/NetworkTablesTelemetryBackend.hpp"
 #include "wpi/backend/NetworkTablesTunableBackend.hpp"
 #include "wpi/driverstation/RobotState.hpp"
 #include "wpi/driverstation/internal/DriverStationBackend.hpp"
 #include "wpi/hal/HAL.h"
+#include "wpi/hal/UsageReporting.h"
 #include "wpi/hal/UsageReporting.hpp"
 #include "wpi/math/util/MathShared.hpp"
 #include "wpi/nt/NetworkTable.hpp"
 #include "wpi/nt/NetworkTableInstance.hpp"
+#include "wpi/nt/ntcore_c.h"
+#include "wpi/nt/ntcore_cpp.hpp"
 #include "wpi/system/Errors.hpp"
+#include "wpi/system/RuntimeType.hpp"
 #include "wpi/system/WPILibVersion.hpp"
 #include "wpi/telemetry/TelemetryRegistry.hpp"
 #include "wpi/tunables/TunableRegistry.hpp"
+#include "wpi/units/time.hpp"
 #include "wpi/util/Alert.hpp"
+#include "wpi/util/UsageReporting.h"
 #include "wpi/util/UsageReporting.hpp"
+#include "wpi/util/mutex.hpp"
 #include "wpi/util/print.hpp"
 #include "wpi/util/timestamp.hpp"
 

@@ -7,9 +7,10 @@
 #include <cmath>
 
 #include <catch2/catch_test_macros.hpp>
-#include <catch2/matchers/catch_matchers_floating_point.hpp>
+#include <catch2/matchers/catch_matchers.hpp>
+#include <catch2/matchers/catch_matchers_floating_point.hpp>  // IWYU pragma: keep
 
-#include "wpi/math/util/MathUtil.hpp"
+#include "wpi/math/util/MathUtil.hpp"  // IWYU pragma: keep
 
 #define AXIS_TEST(JoystickType, AxisName)                  \
   TEST_CASE(#JoystickType "Test Get" #AxisName,            \

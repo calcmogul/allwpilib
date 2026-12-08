@@ -4,6 +4,7 @@
 
 #pragma once
 
+#include <cstdint>
 #include <string>
 
 #include "wpi/halsim/ws_core/WSHalProviders.hpp"

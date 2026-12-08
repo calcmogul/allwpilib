@@ -9,6 +9,7 @@
 #include <array>
 #include <expected>
 #include <memory>
+#include <mutex>
 #include <string_view>
 #include <utility>
 

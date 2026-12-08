@@ -4,7 +4,10 @@
 
 #pragma once
 
+#include <string_view>
+
 #include "wpi/hal/DIO.h"
+#include "wpi/hal/Types.h"
 #include "wpi/telemetry/TelemetryLoggable.hpp"
 #include "wpi/util/Handle.hpp"
 

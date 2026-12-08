@@ -5,7 +5,10 @@
 #include "wpi/sysid/view/DataSelector.hpp"
 
 #include <algorithm>
+#include <cassert>
+#include <cstdint>
 #include <format>
+#include <future>
 #include <string>
 #include <string_view>
 #include <utility>
@@ -18,6 +21,7 @@
 #include "wpi/sysid/Util.hpp"
 #include "wpi/sysid/analysis/AnalysisType.hpp"
 #include "wpi/sysid/analysis/Storage.hpp"
+#include "wpi/units/time.hpp"
 #include "wpi/util/Logger.hpp"
 #include "wpi/util/StringExtras.hpp"
 

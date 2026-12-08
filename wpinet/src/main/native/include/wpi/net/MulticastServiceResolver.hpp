@@ -6,12 +6,13 @@
 
 #include <functional>
 #include <memory>
+#include <mutex>
 #include <string>
 #include <string_view>
 #include <utility>
 #include <vector>
 
-#include "wpi/net/MulticastServiceResolver.h"
+#include "wpi/util/Synchronization.h"
 #include "wpi/util/Synchronization.hpp"
 #include "wpi/util/mutex.hpp"
 

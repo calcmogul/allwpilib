@@ -4,6 +4,9 @@
 
 #include "wpi/math/kinematics/proto/ChassisAccelerationsProto.hpp"
 
+#include <optional>
+
+#include "wpi/math/kinematics/ChassisAccelerations.hpp"
 #include "wpi/math/protobuf/kinematics.npb.h"
 
 std::optional<wpi::math::ChassisAccelerations> wpi::util::Protobuf<

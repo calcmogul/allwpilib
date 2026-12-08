@@ -8,20 +8,35 @@
 
 #include <algorithm>
 #include <atomic>
+#include <cstddef>
 #include <format>
+#include <functional>
 #include <memory>
+#include <optional>
 #include <span>
 #include <string>
+#include <string_view>
 #include <utility>
 #include <vector>
 
 #include "IConnectionList.hpp"
+#include "INetworkClient.hpp"
 #include "Log.hpp"
 #include "net/NetworkInterface.hpp"
+#include "net/WebSocketConnection.hpp"
+#include "wpi/net/DsClient.hpp"
 #include "wpi/net/HttpUtil.hpp"
+#include "wpi/net/MulticastResolverClient.hpp"
+#include "wpi/net/ParallelTcpConnector.hpp"
+#include "wpi/net/SystemcoreResolverClient.hpp"
+#include "wpi/net/WebSocket.hpp"
 #include "wpi/net/uv/Loop.hpp"
 #include "wpi/net/uv/Tcp.hpp"
+#include "wpi/net/uv/Timer.hpp"
 #include "wpi/net/uv/util.hpp"
+#include "wpi/nt/ntcore_c.h"
+#include "wpi/nt/ntcore_cpp.hpp"
+#include "wpi/util/Logger.hpp"
 #include "wpi/util/StringExtras.hpp"
 
 using namespace wpi::nt;

@@ -4,7 +4,8 @@
 
 #pragma once
 
-#include "pb.h"
+#include <optional>
+
 #include "wpi/math/geometry/Translation2d.hpp"
 #include "wpi/math/protobuf/geometry2d.npb.h"
 #include "wpi/util/SymbolExports.hpp"

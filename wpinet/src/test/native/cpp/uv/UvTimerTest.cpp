@@ -3,6 +3,7 @@
 // the WPILib BSD license file in the root directory of this project.
 
 // clang-format off
+#include "wpi/net/uv/Error.hpp"
 #include "wpi/net/uv/Timer.hpp"
 // clang-format on
 

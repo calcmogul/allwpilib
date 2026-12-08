@@ -4,6 +4,14 @@
 
 #include "wpi/math/shape/struct/Rectangle2dStruct.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
+
+#include "wpi/math/geometry/Pose2d.hpp"
+#include "wpi/math/shape/Rectangle2d.hpp"
+#include "wpi/util/struct/Struct.hpp"
+
 namespace {
 constexpr size_t CENTER_OFF = 0;
 constexpr size_t X_WIDTH_OFF =

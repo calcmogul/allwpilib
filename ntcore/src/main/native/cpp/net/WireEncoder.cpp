@@ -4,12 +4,18 @@
 
 #include "WireEncoder.hpp"
 
+#include <cstddef>
+#include <cstdint>
 #include <optional>
+#include <span>
 #include <string>
+#include <string_view>
+#include <variant>
 
 #include "Message.hpp"
 #include "PubSubOptions.hpp"
 #include "wpi/nt/NetworkTableValue.hpp"
+#include "wpi/nt/ntcore_c.h"
 #include "wpi/util/json.hpp"
 #include "wpi/util/mpack.h"
 #include "wpi/util/raw_ostream.hpp"

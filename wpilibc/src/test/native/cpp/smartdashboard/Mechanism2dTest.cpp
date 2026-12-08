@@ -10,6 +10,7 @@
 #include <catch2/catch_test_macros.hpp>
 
 #include "wpi/smartdashboard/MechanismLigament2d.hpp"
+#include "wpi/smartdashboard/MechanismRoot2d.hpp"
 #include "wpi/telemetry/MockTelemetryBackend.hpp"
 #include "wpi/telemetry/Telemetry.hpp"
 #include "wpi/telemetry/TelemetryRegistry.hpp"

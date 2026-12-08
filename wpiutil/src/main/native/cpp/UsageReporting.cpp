@@ -8,7 +8,10 @@
 
 #include <atomic>
 #include <format>
+#include <string_view>
 
+#include "wpi/util/UsageReporting.h"
+#include "wpi/util/string.h"
 #include "wpi/util/string.hpp"
 
 using namespace wpi::util;

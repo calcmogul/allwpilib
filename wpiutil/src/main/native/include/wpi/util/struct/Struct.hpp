@@ -6,10 +6,14 @@
 
 #include <stdint.h>
 
+#include <array>
 #include <bit>
 #include <concepts>
+#include <cstddef>
 #include <format>
 #include <memory>
+#include <mutex>
+#include <ranges>
 #include <span>
 #include <string>
 #include <string_view>

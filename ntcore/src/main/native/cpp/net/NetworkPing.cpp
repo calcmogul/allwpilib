@@ -4,6 +4,8 @@
 
 #include "NetworkPing.hpp"
 
+#include <cstdint>
+
 #include "WireConnection.hpp"
 
 using namespace wpi::nt::net;

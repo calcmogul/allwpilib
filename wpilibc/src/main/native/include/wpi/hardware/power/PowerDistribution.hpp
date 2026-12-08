@@ -4,9 +4,12 @@
 
 #pragma once
 
+#include <cstdint>
+#include <string_view>
 #include <vector>
 
 #include "wpi/hal/PowerDistribution.h"
+#include "wpi/hal/Types.h"
 #include "wpi/hardware/bus/CANPort.hpp"
 #include "wpi/telemetry/TelemetryLoggable.hpp"
 #include "wpi/util/Handle.hpp"

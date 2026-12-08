@@ -4,6 +4,8 @@
 
 #pragma once
 
+#include <optional>
+
 #include "wpi/math/protobuf/trajectory.npb.h"
 #include "wpi/math/trajectory/HolonomicSample.hpp"
 #include "wpi/util/SymbolExports.hpp"

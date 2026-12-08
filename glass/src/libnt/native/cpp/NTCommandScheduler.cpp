@@ -5,10 +5,14 @@
 #include "wpi/glass/networktables/NTCommandScheduler.hpp"
 
 #include <array>
+#include <cstddef>
+#include <cstdint>
 #include <format>
+#include <string_view>
 #include <utility>
 
 #include "wpi/glass/networktables/NTTunableTopic.hpp"
+#include "wpi/nt/NetworkTableInstance.hpp"
 #include "wpi/util/StringExtras.hpp"
 
 using namespace wpi::glass;

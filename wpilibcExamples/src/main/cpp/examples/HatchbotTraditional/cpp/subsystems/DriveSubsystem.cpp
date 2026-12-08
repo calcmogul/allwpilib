@@ -4,6 +4,8 @@
 
 #include "subsystems/DriveSubsystem.hpp"
 
+#include "Constants.hpp"
+#include "wpi/commands2/SubsystemBase.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"
 
 using namespace DriveConstants;

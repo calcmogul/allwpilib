@@ -4,9 +4,13 @@
 
 #include "wpi/net/DsClient.hpp"
 
+#include <cstddef>
 #include <memory>
+#include <stdexcept>
 #include <string>
 
+#include "wpi/net/uv/Buffer.hpp"
+#include "wpi/net/uv/Error.hpp"
 #include "wpi/net/uv/Tcp.hpp"
 #include "wpi/net/uv/Timer.hpp"
 #include "wpi/util/Logger.hpp"

@@ -7,12 +7,15 @@
 #include <stdint.h>
 
 #include <array>
+#include <cstddef>
 #include <format>
 #include <span>
 #include <string>
+#include <string_view>
 #include <utility>
 
 #include "wpi/glass/networktables/NTTunableTopic.hpp"
+#include "wpi/nt/NetworkTableInstance.hpp"
 #include "wpi/nt/ntcore_c.h"
 #include "wpi/util/StringExtras.hpp"
 #include "wpi/util/struct/Struct.hpp"

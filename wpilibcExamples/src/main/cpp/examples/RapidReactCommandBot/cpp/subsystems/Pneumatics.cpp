@@ -4,6 +4,9 @@
 
 #include "subsystems/Pneumatics.hpp"
 
+#include "wpi/commands2/CommandPtr.hpp"
+#include "wpi/units/pressure.hpp"
+
 Pneumatics::Pneumatics() {}
 
 wpi::cmd::CommandPtr Pneumatics::DisableCompressorCommand() {

@@ -7,6 +7,7 @@
 #include <memory>
 #include <utility>
 
+#include "wpi/hardware/discrete/AnalogInput.hpp"
 #include "wpi/system/RobotController.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"
 #include "wpi/util/NullDeleter.hpp"

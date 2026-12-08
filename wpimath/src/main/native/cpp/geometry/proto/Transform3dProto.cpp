@@ -4,6 +4,11 @@
 
 #include "wpi/math/geometry/proto/Transform3dProto.hpp"
 
+#include <optional>
+
+#include "wpi/math/geometry/Rotation3d.hpp"
+#include "wpi/math/geometry/Transform3d.hpp"
+#include "wpi/math/geometry/Translation3d.hpp"
 #include "wpi/math/protobuf/geometry3d.npb.h"
 #include "wpi/util/protobuf/ProtobufCallbacks.hpp"
 

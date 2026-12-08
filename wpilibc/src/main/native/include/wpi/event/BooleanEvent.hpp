@@ -10,7 +10,6 @@
 #include "EventLoop.hpp"
 #include "wpi/math/filter/Debouncer.hpp"
 #include "wpi/units/time.hpp"
-#include "wpi/util/FunctionExtras.hpp"
 
 namespace wpi {
 

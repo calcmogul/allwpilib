@@ -4,13 +4,14 @@
 
 #include "wpi/util/Alert.hpp"
 
-#include <algorithm>
+#include <stdio.h>
+
 #include <array>
+#include <cstdint>
 #include <cstdio>
 #include <memory>
 #include <string>
 #include <string_view>
-#include <vector>
 
 #ifdef _WIN32
 #include <io.h>
@@ -18,13 +19,11 @@
 #include <unistd.h>
 #endif
 
-#include <catch2/catch_template_test_macros.hpp>
 #include <catch2/catch_test_macros.hpp>
-#include <catch2/matchers/catch_matchers_floating_point.hpp>
-#include <catch2/matchers/catch_matchers_range_equals.hpp>
-#include <catch2/matchers/catch_matchers_vector.hpp>
 
 #include "wpi/util/Alert.h"
+#include "wpi/util/Handle.h"
+#include "wpi/util/string.h"
 #include "wpi/util/string.hpp"
 #include "wpi/util/timestamp.h"
 

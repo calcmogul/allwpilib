@@ -4,12 +4,18 @@
 
 #pragma once
 
+#include <cstdint>
 #include <memory>
+#include <string_view>
 
 #include "PneumaticsBase.hpp"
 #include "wpi/hal/Types.h"
 #include "wpi/hardware/bus/CANPort.hpp"
+#include "wpi/hardware/pneumatic/CompressorConfigType.hpp"
+#include "wpi/units/current.hpp"
 #include "wpi/units/pressure.hpp"
+#include "wpi/units/time.hpp"
+#include "wpi/units/voltage.hpp"
 #include "wpi/util/DenseMap.hpp"
 #include "wpi/util/mutex.hpp"
 

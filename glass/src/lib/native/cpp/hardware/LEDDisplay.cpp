@@ -4,7 +4,10 @@
 
 #include "wpi/glass/hardware/LEDDisplay.hpp"
 
+#include <memory>
 #include <vector>
+
+#include <imgui.h>
 
 #include "wpi/glass/Context.hpp"
 #include "wpi/glass/Storage.hpp"

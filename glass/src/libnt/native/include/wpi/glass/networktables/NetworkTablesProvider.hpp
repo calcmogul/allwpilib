@@ -7,14 +7,15 @@
 #include <functional>
 #include <memory>
 #include <string_view>
-#include <vector>
 
 #include "wpi/glass/Model.hpp"
 #include "wpi/glass/Provider.hpp"
+#include "wpi/glass/View.hpp"
 #include "wpi/nt/NetworkTableInstance.hpp"
 #include "wpi/nt/NetworkTableListener.hpp"
 #include "wpi/nt/StringTopic.hpp"
 #include "wpi/nt/Topic.hpp"
+#include "wpi/nt/ntcore_c.h"
 #include "wpi/util/DenseMap.hpp"
 #include "wpi/util/StringMap.hpp"
 

@@ -5,12 +5,19 @@
 #include "wpi/datalog/DataLogReader.hpp"
 
 #include <bit>
+#include <cstddef>
+#include <cstdint>
 #include <limits>
+#include <memory>
 #include <optional>
+#include <span>
+#include <string_view>
 #include <utility>
+#include <vector>
 
 #include "wpi/datalog/DataLog.hpp"
 #include "wpi/util/Endian.hpp"
+#include "wpi/util/MemoryBuffer.hpp"
 
 using namespace wpi::log;
 

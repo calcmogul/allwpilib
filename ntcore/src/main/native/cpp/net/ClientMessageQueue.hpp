@@ -4,8 +4,12 @@
 
 #pragma once
 
+#include <cstddef>
+#include <mutex>
 #include <span>
 #include <string>
+#include <string_view>
+#include <variant>
 
 #include "Message.hpp"
 #include "MessageHandler.hpp"

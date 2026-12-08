@@ -4,7 +4,9 @@
 
 #include "wpi/smartdashboard/MechanismObject2d.hpp"
 
+#include <mutex>
 #include <string>
+#include <string_view>
 
 #include "wpi/telemetry/TelemetryTable.hpp"
 

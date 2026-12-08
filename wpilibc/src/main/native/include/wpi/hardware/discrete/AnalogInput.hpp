@@ -4,9 +4,10 @@
 
 #pragma once
 
-#include <stdint.h>
+#include <string_view>
 
 #include "wpi/hal/AnalogInput.h"
+#include "wpi/hal/Types.h"
 #include "wpi/telemetry/TelemetryLoggable.hpp"
 #include "wpi/util/Handle.hpp"
 

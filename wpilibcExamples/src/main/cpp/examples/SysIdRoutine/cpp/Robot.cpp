@@ -5,7 +5,8 @@
 #include "Robot.hpp"
 
 #include "wpi/commands2/CommandScheduler.hpp"
-#include "wpi/commands2/Commands.hpp"
+#include "wpi/commands2/sysid/SysIdRoutine.hpp"
+#include "wpi/framework/RobotBase.hpp"
 
 Robot::Robot() {
   ConfigureBindings();

@@ -174,7 +174,7 @@ class StringSubscriber : public Subscriber {
   TopicType GetTopic() const;
 
  private:
-  ValueType m_defaultValue;
+  ValueType m_defaultValue{};
 };
 
 /**

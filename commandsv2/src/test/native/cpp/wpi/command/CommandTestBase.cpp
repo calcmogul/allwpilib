@@ -4,6 +4,9 @@
 
 #include "CommandTestBase.hpp"
 
+#include "wpi/commands2/CommandScheduler.hpp"
+#include "wpi/simulation/DriverStationSim.hpp"
+
 using namespace wpi::cmd;
 
 CommandTestBase::CommandTestBase() {

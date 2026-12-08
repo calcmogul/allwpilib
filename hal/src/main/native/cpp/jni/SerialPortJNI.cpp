@@ -5,10 +5,13 @@
 #include <jni.h>
 
 #include <cassert>
+#include <cstdint>
 
 #include "HALUtil.hpp"
 #include "org_wpilib_hardware_hal_SerialPortJNI.h"
 #include "wpi/hal/SerialPort.h"
+#include "wpi/hal/Types.h"
+#include "wpi/util/SmallVector.hpp"
 #include "wpi/util/jni_util.hpp"
 
 using namespace wpi::hal;

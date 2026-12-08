@@ -4,13 +4,16 @@
 
 #pragma once
 
+#include <cstdint>
 #include <memory>
 #include <span>
 #include <string_view>
 
 #include "wpi/net/HttpParser.hpp"
+#include "wpi/net/uv/Buffer.hpp"
 #include "wpi/net/uv/Stream.hpp"
 #include "wpi/net/uv/Timer.hpp"
+#include "wpi/util/Signal.h"
 
 namespace wpi::util {
 class raw_ostream;

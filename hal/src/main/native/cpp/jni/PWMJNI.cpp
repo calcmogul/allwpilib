@@ -5,10 +5,12 @@
 #include <jni.h>
 
 #include <cassert>
+#include <cstdint>
 
 #include "HALUtil.hpp"
 #include "org_wpilib_hardware_hal_PWMJNI.h"
 #include "wpi/hal/PWM.h"
+#include "wpi/hal/Types.h"
 #include "wpi/util/jni_util.hpp"
 
 using namespace wpi::hal;

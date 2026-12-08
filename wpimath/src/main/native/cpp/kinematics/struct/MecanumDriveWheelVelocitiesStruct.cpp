@@ -4,6 +4,13 @@
 
 #include "wpi/math/kinematics/struct/MecanumDriveWheelVelocitiesStruct.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
+
+#include "wpi/math/kinematics/MecanumDriveWheelVelocities.hpp"
+#include "wpi/util/struct/Struct.hpp"
+
 namespace {
 constexpr size_t FRONT_LEFT_OFF = 0;
 constexpr size_t FRONT_RIGHT_OFF = FRONT_LEFT_OFF + 8;

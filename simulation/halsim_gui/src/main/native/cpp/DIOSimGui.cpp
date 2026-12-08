@@ -4,19 +4,25 @@
 
 #include "DIOSimGui.hpp"
 
+#include <cstdint>
 #include <memory>
 #include <vector>
 
+#include <imgui.h>
+
 #include "EncoderSimGui.hpp"
+#include "wpi/glass/Model.hpp"
+#include "wpi/glass/View.hpp"
+#include "wpi/glass/Window.hpp"
 #include "wpi/glass/hardware/DIO.hpp"
 #include "wpi/glass/hardware/Encoder.hpp"
 #include "wpi/hal/Ports.h"
 #include "wpi/hal/simulation/DIOData.h"
 #include "wpi/hal/simulation/DutyCycleData.h"
-#include "wpi/hal/simulation/EncoderData.h"
 #include "wpi/hal/simulation/SimDeviceData.h"
 #include "wpi/halsim/gui/HALDataSource.hpp"
 #include "wpi/halsim/gui/HALSimGui.hpp"
+#include "wpi/util/function_ref.hpp"
 
 using namespace halsimgui;
 

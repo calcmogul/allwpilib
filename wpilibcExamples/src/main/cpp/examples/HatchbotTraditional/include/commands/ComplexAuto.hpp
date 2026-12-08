@@ -4,9 +4,8 @@
 
 #pragma once
 
-#include "Constants.hpp"
-#include "commands/DriveDistance.hpp"
-#include "commands/ReleaseHatch.hpp"
+#include "subsystems/DriveSubsystem.hpp"
+#include "subsystems/HatchSubsystem.hpp"
 #include "wpi/commands2/CommandHelper.hpp"
 #include "wpi/commands2/SequentialCommandGroup.hpp"
 

@@ -6,9 +6,11 @@
 
 #include <atomic>
 #include <chrono>
+#include <cstdint>
 #include <functional>
 #include <limits>
 #include <memory>
+#include <mutex>
 #include <string>
 #include <utility>
 #include <vector>
@@ -18,11 +20,13 @@
 #include "wpi/hal/HAL.h"
 #include "wpi/hal/Threads.h"
 #include "wpi/hal/Types.h"
+#include "wpi/hal/handles/HandlesInternal.hpp"
 #include "wpi/hal/handles/UnlimitedHandleResource.hpp"
 #include "wpi/util/SafeThread.hpp"
 #include "wpi/util/Synchronization.hpp"
 #include "wpi/util/print.hpp"
 #include "wpi/util/priority_queue.hpp"
+#include "wpi/util/string.h"
 #include "wpi/util/string.hpp"
 
 namespace {

@@ -5,7 +5,6 @@
 #include "wpi/glass/hardware/MotorController.hpp"
 
 #include <imgui.h>
-#include <imgui_internal.h>
 
 #include "wpi/glass/DataSource.hpp"
 

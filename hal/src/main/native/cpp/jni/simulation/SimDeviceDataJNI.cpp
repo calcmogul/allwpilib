@@ -6,14 +6,19 @@
 
 #include <jni.h>
 
+#include <cstdint>
 #include <cstdio>
 #include <memory>
+#include <span>
 #include <string>
 #include <utility>
 #include <vector>
 
 #include "SimulatorJNI.hpp"
 #include "org_wpilib_hardware_hal_simulation_SimDeviceDataJNI.h"
+#include "wpi/hal/Types.h"
+#include "wpi/hal/Value.h"
+#include "wpi/hal/handles/HandlesInternal.hpp"
 #include "wpi/hal/handles/UnlimitedHandleResource.hpp"
 #include "wpi/hal/simulation/SimDeviceData.h"
 #include "wpi/util/jni_util.hpp"

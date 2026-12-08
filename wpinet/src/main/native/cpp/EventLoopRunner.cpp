@@ -9,8 +9,8 @@
 
 #include "wpi/net/uv/AsyncFunction.hpp"
 #include "wpi/net/uv/Loop.hpp"
-#include "wpi/util/condition_variable.hpp"
-#include "wpi/util/mutex.hpp"
+#include "wpi/util/SafeThread.hpp"
+#include "wpi/util/future.hpp"
 
 using namespace wpi::net;
 

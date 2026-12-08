@@ -2084,4 +2084,4 @@ void NT_Meta_FreeClients(struct NT_Meta_Client* arr, size_t count);
 }  // extern "C"
 #endif
 
-#include "wpi/nt/ntcore_c_types.h"
+#include "wpi/nt/ntcore_c_types.h"  // IWYU pragma: export

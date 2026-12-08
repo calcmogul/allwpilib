@@ -4,8 +4,11 @@
 
 #include "wpi/hardware/accelerometer/ADXL345_I2C.hpp"
 
+#include <cstdint>
 #include <format>
+#include <span>
 
+#include "wpi/hardware/bus/I2C.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"
 #include "wpi/util/UsageReporting.hpp"
 #include "wpi/util/struct/Struct.hpp"

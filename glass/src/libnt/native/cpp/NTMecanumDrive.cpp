@@ -5,10 +5,12 @@
 #include "wpi/glass/networktables/NTMecanumDrive.hpp"
 
 #include <format>
+#include <string_view>
 
 #include <imgui.h>
 
 #include "wpi/glass/networktables/NTTunableTopic.hpp"
+#include "wpi/nt/NetworkTableInstance.hpp"
 #include "wpi/util/StringExtras.hpp"
 
 using namespace wpi::glass;

@@ -4,11 +4,13 @@
 
 #include "wpi/simulation/SimDeviceSim.hpp"
 
+#include <cstdint>
 #include <format>
 #include <string>
 #include <vector>
 
-#include "wpi/hal/SimDevice.h"
+#include "wpi/hal/SimDevice.hpp"
+#include "wpi/hal/Types.h"
 #include "wpi/hal/simulation/SimDeviceData.h"
 
 using namespace wpi;

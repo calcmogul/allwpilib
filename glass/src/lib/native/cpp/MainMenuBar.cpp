@@ -4,6 +4,7 @@
 
 #include "wpi/glass/MainMenuBar.hpp"
 
+#include <functional>
 #include <memory>
 #include <utility>
 
@@ -11,8 +12,8 @@
 
 #include "wpi/glass/Context.hpp"
 #include "wpi/glass/ContextInternal.hpp"
+#include "wpi/gui/portable-file-dialogs.h"
 #include "wpi/gui/wpigui.hpp"
-#include "wpi/util/StringExtras.hpp"
 
 using namespace wpi::glass;
 

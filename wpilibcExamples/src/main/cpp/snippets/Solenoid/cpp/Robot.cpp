@@ -4,6 +4,7 @@
 
 #include "Robot.hpp"
 
+#include "wpi/framework/RobotBase.hpp"
 #include "wpi/telemetry/Telemetry.hpp"
 #include "wpi/units/pressure.hpp"
 

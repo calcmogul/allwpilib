@@ -5,10 +5,12 @@
 #pragma once
 
 #include <concepts>
+#include <cstddef>
 #include <memory>
 #include <utility>
 
 #include "Handle.hpp"
+#include "wpi/nt/ntcore_c.h"
 #include "wpi/util/UidVector.hpp"
 
 namespace wpi::nt {

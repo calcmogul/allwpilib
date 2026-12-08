@@ -13,7 +13,6 @@
 #include "wpi/math/kinematics/SwerveModuleAcceleration.hpp"
 #include "wpi/math/kinematics/SwerveModulePosition.hpp"
 #include "wpi/math/kinematics/SwerveModuleVelocity.hpp"
-#include "wpi/math/util/MathShared.hpp"
 #include "wpi/util/SymbolExports.hpp"
 #include "wpi/util/UsageReporting.hpp"
 #include "wpi/util/array.hpp"

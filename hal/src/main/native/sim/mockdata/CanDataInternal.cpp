@@ -4,6 +4,9 @@
 
 #include "CanDataInternal.hpp"
 
+#include "wpi/hal/simulation/CanData.h"
+#include "wpi/hal/simulation/SimCallbackRegistry.hpp"
+
 using namespace wpi::hal;
 
 namespace wpi::hal::init {

@@ -8,9 +8,7 @@
 #include <numbers>
 
 #include <imgui.h>
-#include <imgui_internal.h>
 
-#include "wpi/glass/Context.hpp"
 #include "wpi/glass/DataSource.hpp"
 #include "wpi/util/StringExtras.hpp"
 

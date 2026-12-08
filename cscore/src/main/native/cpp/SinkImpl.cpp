@@ -4,14 +4,23 @@
 
 #include "SinkImpl.hpp"
 
+#include <memory>
+#include <mutex>
 #include <string>
+#include <string_view>
 #include <utility>
 
 #include "Instance.hpp"
+#include "Log.hpp"
 #include "Notifier.hpp"
+#include "PropertyImpl.hpp"
 #include "SourceImpl.hpp"
 #include "c_util.hpp"
+#include "wpi/cs/cscore_c.h"
+#include "wpi/util/Logger.hpp"
 #include "wpi/util/json.hpp"
+#include "wpi/util/raw_ostream.hpp"
+#include "wpi/util/string.h"
 #include "wpi/util/string.hpp"
 
 using namespace wpi::cs;

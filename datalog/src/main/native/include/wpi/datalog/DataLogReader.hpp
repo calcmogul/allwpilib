@@ -6,10 +6,11 @@
 
 #include <stdint.h>
 
+#include <cstddef>
 #include <iterator>
 #include <memory>
 #include <span>
-#include <utility>
+#include <string_view>
 #include <vector>
 
 #include "wpi/util/MemoryBuffer.hpp"

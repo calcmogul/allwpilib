@@ -4,27 +4,39 @@
 
 #include "wpi/net/WebServer.hpp"
 
+#include <llhttp.h>
+
 #ifndef _WIN32
 #include <unistd.h>
 #endif
 
+#include <cstddef>
+#include <cstdint>
+#include <filesystem>
 #include <format>
+#include <functional>
 #include <memory>
 #include <string>
+#include <string_view>
+#include <system_error>
 #include <utility>
 
 #include "wpi/net/EventLoopRunner.hpp"
 #include "wpi/net/HttpServerConnection.hpp"
 #include "wpi/net/HttpUtil.hpp"
 #include "wpi/net/raw_uv_ostream.hpp"
+#include "wpi/net/uv/Buffer.hpp"
+#include "wpi/net/uv/Error.hpp"
 #include "wpi/net/uv/GetAddrInfo.hpp"
+#include "wpi/net/uv/Request.hpp"
 #include "wpi/net/uv/Stream.hpp"
 #include "wpi/net/uv/Tcp.hpp"
 #include "wpi/net/uv/Timer.hpp"
 #include "wpi/util/DenseMap.hpp"
-#include "wpi/util/MemoryBuffer.hpp"
+#include "wpi/util/MemoryBuffer.hpp"  // IWYU pragma: keep
 #include "wpi/util/Signal.h"
 #include "wpi/util/SmallString.hpp"
+#include "wpi/util/SmallVector.hpp"
 #include "wpi/util/StringExtras.hpp"
 #include "wpi/util/StringMap.hpp"
 #include "wpi/util/fs.hpp"

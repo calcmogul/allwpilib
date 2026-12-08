@@ -5,10 +5,11 @@
 #include "wpi/simulation/DutyCycleSim.hpp"
 
 #include <memory>
-#include <stdexcept>
 
 #include "wpi/hal/simulation/DutyCycleData.h"
 #include "wpi/hardware/rotation/DutyCycle.hpp"
+#include "wpi/simulation/CallbackStore.hpp"
+#include "wpi/units/frequency.hpp"
 
 using namespace wpi;
 using namespace wpi::sim;

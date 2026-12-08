@@ -6,6 +6,11 @@
 
 #include <memory>
 
+#include <imgui.h>
+
+#include "wpi/glass/Model.hpp"
+#include "wpi/glass/View.hpp"
+#include "wpi/glass/Window.hpp"
 #include "wpi/glass/hardware/Systemcore.hpp"
 #include "wpi/hal/simulation/SystemcoreData.h"
 #include "wpi/halsim/gui/HALDataSource.hpp"

@@ -6,8 +6,10 @@
 
 #include "wpi/driverstation/RobotState.hpp"
 #include "wpi/driverstation/internal/DriverStationBackend.hpp"
+#include "wpi/framework/RobotBase.hpp"
 #include "wpi/hal/DriverStation.hpp"
 #include "wpi/internal/DriverStationModeThread.hpp"
+#include "wpi/util/Synchronization.hpp"
 
 Robot::Robot() {}
 

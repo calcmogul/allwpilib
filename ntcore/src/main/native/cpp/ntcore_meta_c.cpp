@@ -2,11 +2,17 @@
 // Open Source Software; you can modify and/or share it under the terms of
 // the WPILib BSD license file in the root directory of this project.
 
+#include <cstddef>
+#include <cstdint>
+#include <cstdlib>
 #include <optional>
 #include <vector>
 
 #include "Value_internal.hpp"
+#include "wpi/nt/ntcore_c.h"
 #include "wpi/nt/ntcore_cpp.hpp"
+#include "wpi/util/MemAlloc.hpp"
+#include "wpi/util/string.h"
 
 using namespace wpi::nt;
 using namespace wpi::nt::meta;

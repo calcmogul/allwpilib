@@ -4,11 +4,14 @@
 
 #include "wpi/hardware/rotation/Encoder.hpp"
 
+#include <cstdint>
 #include <format>
 
 #include "wpi/hal/Encoder.h"
+#include "wpi/hal/Types.h"
 #include "wpi/system/Errors.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"
+#include "wpi/units/time.hpp"
 #include "wpi/util/UsageReporting.hpp"
 
 using namespace wpi;

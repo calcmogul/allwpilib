@@ -8,8 +8,11 @@
 
 #include "wpi/hardware/expansionhub/ExpansionHubPositionConstants.hpp"
 #include "wpi/hardware/expansionhub/ExpansionHubVelocityConstants.hpp"
+#include "wpi/nt/ntcore_cpp.hpp"
 #include "wpi/system/Errors.hpp"
 #include "wpi/system/SystemServer.hpp"
+#include "wpi/units/current.hpp"
+#include "wpi/units/voltage.hpp"
 
 static constexpr int PERCENTAGE_MODE = 0;
 static constexpr int VOLTAGE_MODE = 1;

@@ -5,9 +5,11 @@
 #include "wpi/commands2/ProxyCommand.hpp"
 
 #include <format>
+#include <memory>
 #include <string>
 #include <utility>
 
+#include "wpi/commands2/Command.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"
 
 using namespace wpi::cmd;

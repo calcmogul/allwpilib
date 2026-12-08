@@ -6,8 +6,12 @@
 
 #include <format>
 #include <string>
+#include <string_view>
 #include <utility>
 #include <vector>
+
+#include "wpi/glass/other/Alerts.hpp"
+#include "wpi/nt/NetworkTableInstance.hpp"
 
 using namespace wpi::glass;
 

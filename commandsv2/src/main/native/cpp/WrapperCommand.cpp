@@ -4,9 +4,12 @@
 
 #include "wpi/commands2/WrapperCommand.hpp"
 
+#include <memory>
 #include <utility>
 
 #include "wpi/commands2/Command.hpp"
+#include "wpi/commands2/Subsystem.hpp"
+#include "wpi/util/SmallSet.hpp"
 
 using namespace wpi::cmd;
 

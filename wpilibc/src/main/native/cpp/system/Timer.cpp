@@ -11,6 +11,7 @@
 
 #include "wpi/driverstation/MatchState.hpp"
 #include "wpi/system/RobotController.hpp"
+#include "wpi/units/time.hpp"
 
 namespace wpi {
 

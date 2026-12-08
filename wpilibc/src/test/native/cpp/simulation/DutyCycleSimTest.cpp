@@ -5,11 +5,11 @@
 #include "wpi/simulation/DutyCycleSim.hpp"
 
 #include <catch2/catch_test_macros.hpp>
-#include <catch2/matchers/catch_matchers_floating_point.hpp>
 
 #include "callback_helpers/TestCallbackHelpers.hpp"
 #include "wpi/hal/HAL.h"
 #include "wpi/hardware/rotation/DutyCycle.hpp"
+#include "wpi/units/frequency.hpp"
 
 namespace wpi::sim {
 

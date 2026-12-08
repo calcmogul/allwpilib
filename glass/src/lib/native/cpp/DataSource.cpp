@@ -4,9 +4,11 @@
 
 #include "wpi/glass/DataSource.hpp"
 
+#include <cstdarg>
 #include <cstdio>
 #include <format>
 #include <string>
+#include <string_view>
 
 #include <imgui.h>
 

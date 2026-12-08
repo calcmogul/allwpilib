@@ -4,7 +4,8 @@
 
 #pragma once
 
-#include "pb.h"
+#include <optional>
+
 #include "wpi/math/protobuf/trajectory.npb.h"
 #include "wpi/math/trajectory/DifferentialTrajectory.hpp"
 #include "wpi/util/SymbolExports.hpp"

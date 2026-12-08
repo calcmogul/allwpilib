@@ -4,6 +4,11 @@
 
 #include "subsystems/HatchSubsystem.hpp"
 
+#include "Constants.hpp"
+#include "wpi/commands2/CommandPtr.hpp"
+#include "wpi/commands2/SubsystemBase.hpp"
+#include "wpi/hardware/bus/CANPort.hpp"
+#include "wpi/hardware/pneumatic/PneumaticsModuleType.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"
 
 using namespace HatchConstants;

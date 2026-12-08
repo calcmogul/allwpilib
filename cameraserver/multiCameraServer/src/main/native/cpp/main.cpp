@@ -2,7 +2,10 @@
 // Open Source Software; you can modify and/or share it under the terms of
 // the WPILib BSD license file in the root directory of this project.
 
+#include <chrono>
 #include <cstdio>
+#include <cstdlib>
+#include <stdexcept>
 #include <string>
 #include <string_view>
 #include <thread>
@@ -13,10 +16,8 @@
 #include "wpi/nt/NetworkTableInstance.hpp"
 #include "wpi/util/MemoryBuffer.hpp"
 #include "wpi/util/StringExtras.hpp"
-#include "wpi/util/fmt/raw_ostream.hpp"
 #include "wpi/util/json.hpp"
 #include "wpi/util/print.hpp"
-#include "wpi/util/raw_ostream.hpp"
 
 /*
    JSON format:

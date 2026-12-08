@@ -4,6 +4,7 @@
 
 #include "wpi/xrp/XRPGyro.hpp"
 
+#include "wpi/math/geometry/Rotation2d.hpp"
 #include "wpi/units/angle.hpp"
 #include "wpi/units/angular_velocity.hpp"
 

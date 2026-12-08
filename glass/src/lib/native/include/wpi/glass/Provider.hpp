@@ -13,6 +13,8 @@
 #include <vector>
 
 #include "wpi/glass/Model.hpp"
+#include "wpi/glass/View.hpp"
+#include "wpi/glass/Window.hpp"
 #include "wpi/glass/WindowManager.hpp"
 #include "wpi/gui/wpigui.hpp"
 

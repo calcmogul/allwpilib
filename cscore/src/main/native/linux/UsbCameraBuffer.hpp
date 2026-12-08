@@ -6,6 +6,7 @@
 
 #include <sys/mman.h>
 
+#include <cstddef>
 #include <utility>
 
 namespace wpi::cs {

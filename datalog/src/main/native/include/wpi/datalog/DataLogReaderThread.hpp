@@ -7,14 +7,12 @@
 #include <atomic>
 #include <functional>
 #include <map>
+#include <mutex>
 #include <string>
 #include <string_view>
 #include <thread>
 #include <utility>
 #include <vector>
-
-#include <upb/mem/arena.h>
-#include <upb/reflection/def.h>
 
 #include "wpi/datalog/DataLogReader.hpp"
 #include "wpi/util/DenseMap.hpp"

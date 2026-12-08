@@ -4,12 +4,27 @@
 
 #include "wpi/halsim/xrp/HALSimXRP.hpp"
 
+#include <cstdint>
 #include <cstdio>
+#include <cstdlib>
+#include <memory>
+#include <mutex>
+#include <span>
+#include <stdexcept>
 #include <string>
 
+#include "wpi/halsim/ws_core/WSBaseProvider.hpp"
+#include "wpi/halsim/ws_core/WSProviderContainer.hpp"
+#include "wpi/halsim/ws_core/WSProvider_SimDevice.hpp"
+#include "wpi/halsim/xrp/XRP.hpp"
 #include "wpi/net/raw_uv_ostream.hpp"
+#include "wpi/net/uv/Buffer.hpp"
+#include "wpi/net/uv/Error.hpp"
+#include "wpi/net/uv/Loop.hpp"
+#include "wpi/net/uv/Udp.hpp"
 #include "wpi/net/uv/util.hpp"
 #include "wpi/util/SmallString.hpp"
+#include "wpi/util/SmallVector.hpp"
 #include "wpi/util/print.hpp"
 
 namespace uv = wpi::net::uv;

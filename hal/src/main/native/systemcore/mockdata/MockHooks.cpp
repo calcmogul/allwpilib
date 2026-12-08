@@ -4,6 +4,12 @@
 
 #include "wpi/hal/simulation/MockHooks.h"
 
+#include <cstdint>
+
+#include "wpi/hal/DriverStationTypes.h"
+#include "wpi/hal/HAL.h"
+#include "wpi/hal/Types.h"
+
 extern "C" {
 
 void HALSIM_SetRuntimeType(HAL_RuntimeType type) {}

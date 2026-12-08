@@ -13,6 +13,7 @@
 
 #include "Frame.hpp"
 #include "SinkImpl.hpp"
+#include "wpi/util/Logger.hpp"
 #include "wpi/util/RawFrame.h"
 
 namespace wpi::cs {

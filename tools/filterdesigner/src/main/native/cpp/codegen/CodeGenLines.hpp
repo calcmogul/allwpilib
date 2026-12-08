@@ -4,10 +4,10 @@
 
 #pragma once
 
+#include <cstddef>
 #include <format>
 #include <string>
 #include <string_view>
-#include <utility>
 #include <vector>
 
 namespace wpi::filterdesigner::detail {

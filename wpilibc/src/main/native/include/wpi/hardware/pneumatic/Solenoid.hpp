@@ -5,6 +5,7 @@
 #pragma once
 
 #include <memory>
+#include <string_view>
 
 #include "wpi/hardware/bus/CANPort.hpp"
 #include "wpi/hardware/pneumatic/PneumaticsBase.hpp"

@@ -4,6 +4,10 @@
 
 #include "wpi/commands2/ScheduleCommand.hpp"
 
+#include <span>
+
+#include "wpi/commands2/Command.hpp"
+
 using namespace wpi::cmd;
 
 ScheduleCommand::ScheduleCommand(std::span<Command* const> toSchedule) {

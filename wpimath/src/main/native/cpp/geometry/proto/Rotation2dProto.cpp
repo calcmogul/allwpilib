@@ -4,6 +4,9 @@
 
 #include "wpi/math/geometry/proto/Rotation2dProto.hpp"
 
+#include <optional>
+
+#include "wpi/math/geometry/Rotation2d.hpp"
 #include "wpi/math/protobuf/geometry2d.npb.h"
 
 std::optional<wpi::math::Rotation2d>

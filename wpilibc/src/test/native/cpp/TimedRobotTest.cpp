@@ -14,13 +14,14 @@
 #include <vector>
 
 #include <catch2/catch_test_macros.hpp>
-#include <catch2/matchers/catch_matchers_floating_point.hpp>
 
-#include "wpi/hal/DriverStationTypes.h"
+#include "wpi/framework/IterativeRobotBase.hpp"
+#include "wpi/hal/DriverStationTypes.hpp"
 #include "wpi/nt/DoubleTopic.hpp"
 #include "wpi/nt/IntegerTopic.hpp"
 #include "wpi/nt/NetworkTableInstance.hpp"
 #include "wpi/nt/StringTopic.hpp"
+#include "wpi/nt/ntcore_cpp.hpp"
 #include "wpi/simulation/AlertSim.hpp"
 #include "wpi/simulation/DriverStationSim.hpp"
 #include "wpi/simulation/SimHooks.hpp"
@@ -30,6 +31,7 @@
 #include "wpi/tunables/Tunable.hpp"
 #include "wpi/tunables/TunableRegistry.hpp"
 #include "wpi/tunables/Tunables.hpp"
+#include "wpi/units/time.hpp"
 #include "wpi/util/timestamp.hpp"
 
 using namespace wpi;

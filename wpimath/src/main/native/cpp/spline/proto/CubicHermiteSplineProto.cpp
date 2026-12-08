@@ -4,7 +4,10 @@
 
 #include "wpi/math/spline/proto/CubicHermiteSplineProto.hpp"
 
+#include <optional>
+
 #include "wpi/math/protobuf/spline.npb.h"
+#include "wpi/math/spline/CubicHermiteSpline.hpp"
 #include "wpi/util/protobuf/ProtobufCallbacks.hpp"
 
 std::optional<wpi::math::CubicHermiteSpline> wpi::util::Protobuf<

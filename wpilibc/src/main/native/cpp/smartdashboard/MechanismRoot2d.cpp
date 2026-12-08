@@ -4,6 +4,10 @@
 
 #include "wpi/smartdashboard/MechanismRoot2d.hpp"
 
+#include <mutex>
+#include <string_view>
+
+#include "wpi/smartdashboard/MechanismObject2d.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"
 
 using namespace wpi;

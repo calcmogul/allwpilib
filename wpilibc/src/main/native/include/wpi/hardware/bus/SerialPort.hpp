@@ -7,6 +7,7 @@
 #include <string_view>
 
 #include "wpi/hal/SerialPort.h"
+#include "wpi/hal/Types.h"
 #include "wpi/units/time.hpp"
 #include "wpi/util/Handle.hpp"
 

@@ -24,6 +24,7 @@
  */
 
 // clang-format off
+#include "wpi/net/uv/Error.hpp"
 #include "wpi/net/uv/GetNameInfo.hpp"
 // clang-format on
 

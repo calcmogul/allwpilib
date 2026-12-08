@@ -4,6 +4,8 @@
 
 #include "wpi/util/RawFrame.h"
 
+#include <cstdint>
+#include <cstdlib>
 #include <cstring>
 
 #include "wpi/util/MemAlloc.hpp"

@@ -5,15 +5,20 @@
 #pragma once
 
 #include <functional>
+#include <optional>
 
 #include "Constants.hpp"
+#include "wpi/commands2/CommandPtr.hpp"
 #include "wpi/commands2/SubsystemBase.hpp"
 #include "wpi/commands2/sysid/SysIdRoutine.hpp"
 #include "wpi/drivers/motor/PWMSparkMax.hpp"
 #include "wpi/hardware/rotation/Encoder.hpp"
 #include "wpi/math/controller/PIDController.hpp"
 #include "wpi/math/controller/SimpleMotorFeedforward.hpp"
+#include "wpi/sysid/SysIdRoutineLog.hpp"
 #include "wpi/system/RobotController.hpp"
+#include "wpi/units/angle.hpp"
+#include "wpi/units/voltage.hpp"
 
 class Shooter : public wpi::cmd::SubsystemBase {
  public:

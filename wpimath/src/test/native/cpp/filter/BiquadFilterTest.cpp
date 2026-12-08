@@ -9,8 +9,11 @@
 #include <cstddef>
 #include <numbers>
 #include <random>
+#include <span>
+#include <stdexcept>
 #include <vector>
 
+#include <catch2/catch_message.hpp>
 #include <catch2/catch_test_macros.hpp>
 
 #include "wpi/math/TestAssertions.hpp"

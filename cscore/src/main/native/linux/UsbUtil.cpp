@@ -5,13 +5,16 @@
 #include "UsbUtil.hpp"
 
 #include <fcntl.h>
-#include <libgen.h>
 #include <sys/ioctl.h>
 
+#include <cerrno>
+#include <cstring>
 #include <format>
 #include <string>
+#include <string_view>
 
 #include "Instance.hpp"
+#include "wpi/util/Logger.hpp"
 #include "wpi/util/StringExtras.hpp"
 #include "wpi/util/fs.hpp"
 #include "wpi/util/raw_istream.hpp"
@@ -146,8 +149,9 @@ std::string GetUsbNameFromId(int vendor, int product) {
   return {};
 }
 
-int CheckedIoctl(int fd, unsigned long req, void* data,  // NOLINT(runtime/int)
-                 const char* name, const char* file, int line, bool quiet) {
+// NOLINTNEXTLINE(google-runtime-int,runtime/int)
+int CheckedIoctl(int fd, unsigned long req, void* data, const char* name,
+                 const char* file, int line, bool quiet) {
   int retval = ioctl(fd, req, data);
   if (!quiet && retval < 0) {
     WPI_ERROR(Instance::GetInstance().logger, "ioctl {} failed at {}:{}: {}",

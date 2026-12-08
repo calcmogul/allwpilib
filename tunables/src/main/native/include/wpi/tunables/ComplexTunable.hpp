@@ -8,6 +8,7 @@
 #include <utility>
 
 #include "wpi/tunables/detail/TunableBase.hpp"
+#include "wpi/tunables/detail/TunableTypeValue.hpp"
 #include "wpi/util/SymbolExports.hpp"
 
 namespace wpi::tunables {

@@ -11,6 +11,7 @@
 #include <optional>
 
 #include "wpi/filterdesigner/model/PoleZero.hpp"
+#include "wpi/filterdesigner/model/Stage.hpp"
 
 namespace wpi::filterdesigner {
 

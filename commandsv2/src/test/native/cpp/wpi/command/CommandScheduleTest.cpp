@@ -3,12 +3,17 @@
 // the WPILib BSD license file in the root directory of this project.
 
 #include <array>
+#include <cstdint>
 #include <memory>
+#include <span>
 #include <string>
 #include <vector>
 
+#include <catch2/catch_test_macros.hpp>
+
 #include "CommandTestBase.hpp"
 #include "wpi/backend/NetworkTablesTunableBackend.hpp"
+#include "wpi/commands2/CommandScheduler.hpp"
 #include "wpi/commands2/FunctionalCommand.hpp"
 #include "wpi/commands2/InstantCommand.hpp"
 #include "wpi/commands2/RunCommand.hpp"

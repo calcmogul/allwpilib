@@ -6,14 +6,22 @@
 
 #include <algorithm>
 #include <cmath>
+#include <cstdint>
 #include <format>
 #include <memory>
+#include <mutex>
+#include <shared_mutex>
 #include <string>
 #include <utility>
 
 #include "wpi/hal/SimDevice.h"
+#include "wpi/hal/Types.h"
+#include "wpi/hal/Value.h"
 #include "wpi/hal/simulation/SimDeviceData.h"
+#include "wpi/halsim/ws_core/HALSimBaseWebSocketConnection.hpp"
+#include "wpi/net/uv/Loop.hpp"
 #include "wpi/util/StringExtras.hpp"
+#include "wpi/util/json.hpp"
 
 namespace wpilibws {
 

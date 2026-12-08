@@ -2,12 +2,14 @@
 // Open Source Software; you can modify and/or share it under the terms of
 // the WPILib BSD license file in the root directory of this project.
 
-#include "wpi/commands2/PrintCommand.hpp"
+#include <stdio.h>
 
 #include <array>
 #include <cstdio>
 #include <regex>
 #include <string>
+
+#include <catch2/catch_test_macros.hpp>
 
 #ifdef _WIN32
 #include <io.h>
@@ -16,6 +18,7 @@
 #endif
 
 #include "CommandTestBase.hpp"
+#include "wpi/commands2/CommandScheduler.hpp"
 #include "wpi/commands2/Commands.hpp"
 
 using namespace wpi::cmd;

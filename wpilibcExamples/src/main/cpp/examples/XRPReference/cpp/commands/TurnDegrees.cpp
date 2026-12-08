@@ -6,6 +6,8 @@
 
 #include <numbers>
 
+#include "wpi/units/angle.hpp"
+#include "wpi/units/length.hpp"
 #include "wpi/units/math.hpp"
 
 void TurnDegrees::Initialize() {

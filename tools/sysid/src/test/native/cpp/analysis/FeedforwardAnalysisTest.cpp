@@ -8,6 +8,7 @@
 
 #include <bitset>
 #include <cmath>
+#include <cstddef>
 #include <span>
 #include <sstream>
 #include <string>
@@ -16,11 +17,11 @@
 #include <catch2/catch_message.hpp>
 #include <catch2/catch_test_macros.hpp>
 
-#include "wpi/sysid/analysis/AnalysisManager.hpp"
 #include "wpi/sysid/analysis/AnalysisType.hpp"
 #include "wpi/sysid/analysis/ArmSim.hpp"
 #include "wpi/sysid/analysis/ElevatorSim.hpp"
 #include "wpi/sysid/analysis/SimpleMotorSim.hpp"
+#include "wpi/sysid/analysis/Storage.hpp"
 #include "wpi/units/time.hpp"
 #include "wpi/units/voltage.hpp"
 

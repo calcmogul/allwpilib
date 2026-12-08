@@ -4,6 +4,8 @@
 
 #include "wpi/net/MimeTypes.hpp"
 
+#include <string_view>
+
 #include "wpi/util/StringExtras.hpp"
 #include "wpi/util/StringMap.hpp"
 

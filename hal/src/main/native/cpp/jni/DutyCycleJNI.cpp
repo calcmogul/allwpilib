@@ -4,9 +4,12 @@
 
 #include <jni.h>
 
+#include <cstdint>
+
 #include "HALUtil.hpp"
 #include "org_wpilib_hardware_hal_DutyCycleJNI.h"
 #include "wpi/hal/DutyCycle.h"
+#include "wpi/hal/Types.h"
 #include "wpi/util/jni_util.hpp"
 
 using namespace wpi::hal;

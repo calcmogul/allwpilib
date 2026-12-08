@@ -4,6 +4,8 @@
 
 #pragma once
 
+#include <optional>
+
 #include "wpi/math/geometry/Quaternion.hpp"
 #include "wpi/math/protobuf/geometry3d.npb.h"
 #include "wpi/util/SymbolExports.hpp"

@@ -4,9 +4,12 @@
 
 #include "Drivetrain.hpp"
 #include "wpi/driverstation/XboxController.hpp"
+#include "wpi/framework/RobotBase.hpp"
 #include "wpi/framework/TimedRobot.hpp"
 #include "wpi/math/filter/SlewRateLimiter.hpp"
 #include "wpi/math/util/MathUtil.hpp"
+#include "wpi/units/dimensionless.hpp"
+#include "wpi/units/time.hpp"
 
 class Robot : public wpi::TimedRobot {
  public:

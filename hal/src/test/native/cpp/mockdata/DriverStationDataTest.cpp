@@ -5,11 +5,13 @@
 #include "wpi/hal/simulation/DriverStationData.h"
 
 #include <cstring>
+#include <string_view>
 
 #include <catch2/catch_approx.hpp>
 #include <catch2/catch_test_macros.hpp>
 
 #include "wpi/hal/DriverStation.h"
+#include "wpi/hal/DriverStationTypes.h"
 #include "wpi/util/StringExtras.hpp"
 
 namespace wpi::hal {

@@ -19,7 +19,12 @@
 
 #include "wpi/util/sha1.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
 #include <string>
+#include <string_view>
+#include <system_error>
 #include <vector>
 
 #include "wpi/util/raw_istream.hpp"

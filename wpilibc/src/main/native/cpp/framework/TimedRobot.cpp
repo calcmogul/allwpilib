@@ -7,11 +7,18 @@
 #include <stdint.h>
 
 #include <cstdio>
+#include <functional>
 #include <utility>
 
 #include "wpi/driverstation/RobotState.hpp"
+#include "wpi/framework/IterativeRobotBase.hpp"
+#include "wpi/hal/Notifier.h"
+#include "wpi/hal/Notifier.hpp"
+#include "wpi/hal/Types.h"
 #include "wpi/system/Errors.hpp"
 #include "wpi/system/RobotController.hpp"
+#include "wpi/units/frequency.hpp"
+#include "wpi/units/time.hpp"
 #include "wpi/util/UsageReporting.hpp"
 
 using namespace wpi;

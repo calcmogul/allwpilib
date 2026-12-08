@@ -7,6 +7,7 @@
 #include <concepts>
 #include <memory>
 #include <string>
+#include <string_view>
 #include <type_traits>
 #include <utility>
 #include <vector>
@@ -16,6 +17,7 @@
 #include "wpi/hardware/motor/MotorController.hpp"
 #include "wpi/hardware/motor/MotorSafety.hpp"
 #include "wpi/telemetry/TelemetryLoggable.hpp"
+#include "wpi/units/time.hpp"
 #include "wpi/units/voltage.hpp"
 
 namespace wpi {

@@ -4,12 +4,15 @@
 
 #pragma once
 
+#include <condition_variable>
+#include <cstddef>
+#include <cstdint>
 #include <memory>
 #include <string>
+#include <string_view>
 #include <thread>
 #include <vector>
 
-#include "wpi/util/condition_variable.hpp"
 #include "wpi/util/mutex.hpp"
 
 namespace wpi::glass {

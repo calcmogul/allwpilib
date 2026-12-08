@@ -6,10 +6,17 @@
 
 #include <algorithm>
 #include <atomic>
+#include <bit>
+#include <cstddef>
+#include <cstdint>
+#include <limits>
 #include <vector>
 
 #include "wpi/hal/DriverStationTypes.h"
+#include "wpi/hal/Value.h"
 #include "wpi/hal/simulation/DriverStationData.h"
+#include "wpi/halsim/ws_core/WSHalProviders.hpp"
+#include "wpi/util/json.hpp"
 
 namespace wpilibws {
 

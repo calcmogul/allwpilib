@@ -4,6 +4,9 @@
 
 #include "wpi/net/raw_uv_ostream.hpp"
 
+#include <algorithm>
+#include <cassert>
+#include <cstdint>
 #include <cstring>
 
 using namespace wpi::net;

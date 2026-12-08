@@ -5,6 +5,7 @@
 #include "wpi/glass/other/DeviceTree.hpp"
 
 #include <cinttypes>
+#include <cstdint>
 #include <string>
 #include <string_view>
 

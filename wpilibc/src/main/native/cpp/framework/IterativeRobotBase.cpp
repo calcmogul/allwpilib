@@ -8,11 +8,13 @@
 
 #include "wpi/driverstation/RobotState.hpp"
 #include "wpi/driverstation/internal/DriverStationBackend.hpp"
+#include "wpi/hal/DriverStation.h"
 #include "wpi/hal/DriverStation.hpp"
 #include "wpi/hal/DriverStationTypes.hpp"
+#include "wpi/hal/HAL.h"
 #include "wpi/nt/NetworkTableInstance.hpp"
-#include "wpi/system/Errors.hpp"
 #include "wpi/tunables/TunableRegistry.hpp"
+#include "wpi/units/time.hpp"
 #include "wpi/util/print.hpp"
 
 using namespace wpi;

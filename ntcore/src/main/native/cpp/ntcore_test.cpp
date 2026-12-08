@@ -4,10 +4,14 @@
 
 #include "wpi/nt/ntcore_test.hpp"
 
+#include <cstdint>
+#include <cstdlib>
 #include <cstring>
 
 #include "Value_internal.hpp"
+#include "wpi/nt/ntcore_c.h"
 #include "wpi/util/MemAlloc.hpp"
+#include "wpi/util/string.h"
 
 extern "C" {
 struct WPI_String* NT_GetStringForTesting(const char* str, int* struct_size) {

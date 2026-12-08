@@ -4,12 +4,17 @@
 
 #include "wpi/net/uv/Stream.hpp"
 
+#include <cstddef>
 #include <format>
 #include <functional>
 #include <memory>
+#include <span>
 #include <string>
 #include <utility>
 
+#include "wpi/net/uv/Buffer.hpp"
+#include "wpi/net/uv/Error.hpp"
+#include "wpi/net/uv/Handle.hpp"
 #include "wpi/util/Logger.hpp"
 #include "wpi/util/SmallVector.hpp"
 #include "wpi/util/raw_ostream.hpp"

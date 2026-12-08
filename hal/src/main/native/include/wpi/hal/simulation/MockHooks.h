@@ -4,9 +4,12 @@
 
 #pragma once
 
+#include <stdint.h>
+
 #include "wpi/hal/DriverStationTypes.h"
 #include "wpi/hal/HAL.h"
 #include "wpi/hal/Types.h"
+#include "wpi/util/string.h"
 
 #ifdef __cplusplus
 extern "C" {

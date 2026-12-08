@@ -4,6 +4,7 @@
 
 #include "wpi/romi/RomiServo.hpp"
 
+#include <algorithm>
 #include <format>
 #include <numbers>
 #include <string>

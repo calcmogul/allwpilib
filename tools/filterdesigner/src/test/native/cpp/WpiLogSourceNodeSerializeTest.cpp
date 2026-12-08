@@ -6,18 +6,21 @@
 #include <cstdint>
 #include <filesystem>
 #include <fstream>
+#include <ios>
 #include <memory>
 #include <string>
 #include <vector>
 
-#include <ImNodeFlow.h>
+#include <catch2/catch_message.hpp>
 #include <catch2/catch_test_macros.hpp>
 
 #include "TestAssertions.hpp"
+#include "wpi/datalog/DataLog.hpp"
 #include "wpi/datalog/DataLogWriter.hpp"
 #include "wpi/filterdesigner/graph/Graph.hpp"
 #include "wpi/filterdesigner/graph/NodeRegistry.hpp"
 #include "wpi/filterdesigner/graph/Serialize.hpp"
+#include "wpi/filterdesigner/model/Signal.hpp"
 #include "wpi/filterdesigner/nodes/TimePlotNode.hpp"
 #include "wpi/filterdesigner/nodes/WpiLogSourceNode.hpp"
 #include "wpi/util/Logger.hpp"

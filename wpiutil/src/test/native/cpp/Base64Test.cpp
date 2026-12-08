@@ -4,6 +4,7 @@
 
 #include "wpi/util/Base64.hpp"
 
+#include <ostream>
 #include <string>
 #include <string_view>
 

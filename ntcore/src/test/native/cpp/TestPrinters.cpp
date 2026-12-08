@@ -14,6 +14,7 @@
 #include "PubSubOptions.hpp"
 #include "net/Message.hpp"
 #include "wpi/nt/NetworkTableValue.hpp"
+#include "wpi/nt/ntcore_c.h"
 #include "wpi/nt/ntcore_cpp.hpp"
 #include "wpi/util/fmt/raw_ostream.hpp"
 #include "wpi/util/json.hpp"

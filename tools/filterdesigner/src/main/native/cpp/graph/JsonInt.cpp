@@ -6,7 +6,11 @@
 
 #include <cmath>
 #include <limits>
+#include <optional>
+#include <string_view>
 #include <utility>
+
+#include "wpi/util/json.hpp"
 
 namespace wpi::filterdesigner {
 

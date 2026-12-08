@@ -5,7 +5,6 @@
 #pragma once
 
 #include <format>
-#include <memory>
 #include <string_view>
 #include <thread>
 #include <utility>

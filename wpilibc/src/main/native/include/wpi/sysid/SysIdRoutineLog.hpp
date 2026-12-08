@@ -16,6 +16,7 @@
 #include "wpi/units/length.hpp"
 #include "wpi/units/velocity.hpp"
 #include "wpi/units/voltage.hpp"
+#include "wpi/util/StringMap.hpp"
 
 namespace wpi::sysid {
 

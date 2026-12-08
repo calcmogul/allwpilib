@@ -6,11 +6,17 @@
 
 #include <algorithm>
 #include <atomic>
+#include <chrono>
+#include <climits>
+#include <condition_variable>
 #include <cstring>
 #include <mutex>
+#include <span>
 
 #include "wpi/util/DenseMap.hpp"
+#include "wpi/util/Handle.h"
 #include "wpi/util/SmallVector.hpp"
+#include "wpi/util/Synchronization.h"
 #include "wpi/util/UidVector.hpp"
 #include "wpi/util/condition_variable.hpp"
 #include "wpi/util/mutex.hpp"

@@ -5,21 +5,35 @@
 #include "wpi/hardware/pneumatic/PneumaticHub.hpp"
 
 #include <array>
-#include <cstdio>
+#include <cstdint>
+#include <cstring>
 #include <format>
 #include <memory>
+#include <mutex>
 #include <string>
+#include <type_traits>
 
 #include "wpi/hal/Ports.h"
 #include "wpi/hal/REVPH.h"
+#include "wpi/hal/Types.h"
+#include "wpi/hardware/bus/CANPort.hpp"
 #include "wpi/hardware/pneumatic/Compressor.hpp"
+#include "wpi/hardware/pneumatic/CompressorConfigType.hpp"
 #include "wpi/hardware/pneumatic/DoubleSolenoid.hpp"
+#include "wpi/hardware/pneumatic/PneumaticsBase.hpp"
+#include "wpi/hardware/pneumatic/PneumaticsModuleType.hpp"
 #include "wpi/hardware/pneumatic/Solenoid.hpp"
 #include "wpi/system/Errors.hpp"
+#include "wpi/units/current.hpp"
+#include "wpi/units/pressure.hpp"
+#include "wpi/units/time.hpp"
+#include "wpi/units/voltage.hpp"
+#include "wpi/util/DenseMap.hpp"
 #include "wpi/util/NullDeleter.hpp"
 #include "wpi/util/SensorUtil.hpp"
 #include "wpi/util/StackTrace.hpp"
 #include "wpi/util/UsageReporting.hpp"
+#include "wpi/util/mutex.hpp"
 
 using namespace wpi;
 

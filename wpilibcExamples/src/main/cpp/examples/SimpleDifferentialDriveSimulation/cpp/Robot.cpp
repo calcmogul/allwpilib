@@ -6,6 +6,7 @@
 
 #include "Drivetrain.hpp"
 #include "wpi/driverstation/DualSenseController.hpp"
+#include "wpi/framework/RobotBase.hpp"
 #include "wpi/framework/TimedRobot.hpp"
 #include "wpi/math/controller/LTVUnicycleController.hpp"
 #include "wpi/math/filter/SlewRateLimiter.hpp"

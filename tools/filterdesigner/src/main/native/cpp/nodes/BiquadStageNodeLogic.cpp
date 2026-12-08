@@ -11,6 +11,9 @@
 #include <utility>
 
 #include "wpi/filterdesigner/model/ApplyFilter.hpp"
+#include "wpi/filterdesigner/model/DesignedFilter.hpp"
+#include "wpi/filterdesigner/model/Signal.hpp"
+#include "wpi/filterdesigner/model/Stage.hpp"
 #include "wpi/math/filter/BiquadFilter.hpp"
 #include "wpi/units/frequency.hpp"
 

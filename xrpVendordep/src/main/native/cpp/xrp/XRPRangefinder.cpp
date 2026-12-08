@@ -4,6 +4,8 @@
 
 #include "wpi/xrp/XRPRangefinder.hpp"
 
+#include "wpi/units/length.hpp"
+
 using namespace wpi::xrp;
 
 wpi::units::meter_t XRPRangefinder::GetDistance() const {

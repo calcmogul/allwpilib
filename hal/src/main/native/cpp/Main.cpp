@@ -4,6 +4,9 @@
 
 #include "wpi/hal/Main.h"
 
+#include <mutex>
+
+#include "wpi/hal/Types.h"
 #include "wpi/util/condition_variable.hpp"
 #include "wpi/util/mutex.hpp"
 
