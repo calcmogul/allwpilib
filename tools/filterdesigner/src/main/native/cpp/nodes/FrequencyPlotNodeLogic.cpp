@@ -7,6 +7,9 @@
 #include <algorithm>
 #include <cmath>
 
+#include "wpi/filterdesigner/model/Signal.hpp"
+#include "wpi/filterdesigner/model/Spectrum.hpp"
+
 namespace wpi::filterdesigner {
 
 const Spectrum* FrequencyPlotNodeLogic::SpectrumFor(int slot,

@@ -4,10 +4,14 @@
 
 #include "wpi/halsim/ws_server/HALSimHttpConnection.hpp"
 
+#include <cstdint>
 #include <cstdio>
+#include <filesystem>
 #include <format>
-#include <string>
+#include <mutex>
+#include <stdexcept>
 #include <string_view>
+#include <system_error>
 
 #include <llhttp.h>
 #include <uv.h>
@@ -15,6 +19,8 @@
 #include "wpi/net/HttpUtil.hpp"
 #include "wpi/net/MimeTypes.hpp"
 #include "wpi/net/raw_uv_ostream.hpp"
+#include "wpi/net/uv/Buffer.hpp"
+#include "wpi/net/uv/Error.hpp"
 #include "wpi/util/MemoryBuffer.hpp"
 #include "wpi/util/SmallVector.hpp"
 #include "wpi/util/StringExtras.hpp"
@@ -185,6 +191,7 @@ void HALSimHttpConnection::ProcessRequest() {
       MySendError(404, std::format("Resource '{}' not found", path));
     } else {
       auto contentType = wpi::net::MimeTypeFromPath(nativePath.string());
+      // NOLINTNEXTLINE(build/include_what_you_use)
       SendFileResponse(200, "OK", contentType, nativePath.string());
     }
   } else {

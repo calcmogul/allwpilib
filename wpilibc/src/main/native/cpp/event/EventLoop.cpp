@@ -7,6 +7,7 @@
 #include <utility>
 
 #include "wpi/system/Errors.hpp"
+#include "wpi/util/FunctionExtras.hpp"
 
 using namespace wpi;
 

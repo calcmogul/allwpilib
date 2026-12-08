@@ -11,14 +11,25 @@
 #include <algorithm>
 #include <bit>
 #include <cmath>
+#include <cstddef>
+#include <cstdint>
 #include <format>
-#include <limits>
+#include <iterator>
+#include <optional>
 #include <stdexcept>
 #include <string>
 #include <utility>
 #include <vector>
 
+#include "wpi/hardware/bus/I2C.hpp"
+#include "wpi/math/geometry/Pose2d.hpp"
+#include "wpi/math/geometry/Quaternion.hpp"
 #include "wpi/math/geometry/Rotation2d.hpp"
+#include "wpi/math/geometry/Rotation3d.hpp"
+#include "wpi/units/angular_velocity.hpp"
+#include "wpi/units/frequency.hpp"
+#include "wpi/units/length.hpp"
+#include "wpi/units/velocity.hpp"
 #include "wpi/util/UsageReporting.hpp"
 
 using namespace wpi;

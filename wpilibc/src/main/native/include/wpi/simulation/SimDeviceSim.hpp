@@ -9,6 +9,8 @@
 #include <vector>
 
 #include "wpi/hal/SimDevice.hpp"
+#include "wpi/hal/Types.h"
+#include "wpi/hal/Value.h"
 #include "wpi/hal/simulation/SimDeviceData.h"
 
 namespace wpi::sim {

@@ -6,9 +6,17 @@
 
 #include <stdint.h>
 
+#include <cstddef>
+#include <initializer_list>
+#include <mutex>
 #include <span>
 #include <utility>
 #include <vector>
+
+#include "wpi/math/geometry/Pose2d.hpp"
+#include "wpi/math/geometry/Rotation2d.hpp"
+#include "wpi/units/length.hpp"
+#include "wpi/util/mutex.hpp"
 
 using namespace wpi;
 

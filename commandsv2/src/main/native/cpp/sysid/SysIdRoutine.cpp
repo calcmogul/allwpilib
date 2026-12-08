@@ -4,7 +4,9 @@
 
 #include "wpi/commands2/sysid/SysIdRoutine.hpp"
 
+#include "wpi/commands2/CommandPtr.hpp"
 #include "wpi/sysid/SysIdRoutineLog.hpp"
+#include "wpi/units/voltage.hpp"
 
 using namespace wpi::cmd::sysid;
 

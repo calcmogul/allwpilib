@@ -6,11 +6,11 @@
 
 #include <stdint.h>
 
+#include <cstddef>
 #include <string>
 #include <string_view>
 #include <vector>
 
-#include "wpi/glass/DataSource.hpp"
 #include "wpi/glass/other/CommandScheduler.hpp"
 #include "wpi/nt/IntegerArrayTopic.hpp"
 #include "wpi/nt/NetworkTableInstance.hpp"

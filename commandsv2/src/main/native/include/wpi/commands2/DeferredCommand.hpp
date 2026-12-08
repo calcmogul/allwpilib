@@ -8,7 +8,9 @@
 
 #include "wpi/commands2/Command.hpp"
 #include "wpi/commands2/CommandHelper.hpp"
+#include "wpi/commands2/CommandPtr.hpp"
 #include "wpi/commands2/Requirements.hpp"
+#include "wpi/telemetry/TelemetryTable.hpp"
 #include "wpi/util/FunctionExtras.hpp"
 
 namespace wpi::cmd {

@@ -4,8 +4,9 @@
 
 #include "wpi/util/string.h"
 
+#include <cstddef>
+#include <cstdlib>
 #include <string>
-#include <string_view>
 
 #include "wpi/util/MemAlloc.hpp"
 

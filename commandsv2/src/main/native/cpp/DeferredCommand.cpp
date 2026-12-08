@@ -6,8 +6,11 @@
 
 #include <utility>
 
+#include "wpi/commands2/CommandPtr.hpp"
 #include "wpi/commands2/Commands.hpp"
+#include "wpi/commands2/Requirements.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"
+#include "wpi/util/FunctionExtras.hpp"
 
 using namespace wpi::cmd;
 

@@ -5,6 +5,10 @@
 #include "wpi/apriltag/AprilTagDetector.hpp"
 
 #include <cmath>
+#include <cstddef>
+#include <cstdint>
+#include <span>
+#include <string_view>
 #include <utility>
 
 #ifdef _WIN32
@@ -16,8 +20,10 @@
 #endif
 
 #include "apriltag.h"
+#include "image_types.h"
 #include "tag16h5.h"
 #include "tag36h11.h"
+#include "wpi/apriltag/AprilTagDetection.hpp"
 
 using namespace wpi::apriltag;
 

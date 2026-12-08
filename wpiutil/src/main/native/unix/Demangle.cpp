@@ -4,9 +4,12 @@
 
 #include "wpi/util/Demangle.hpp"
 
+#include <cstdint>
 #include <cstdio>
+#include <cstdlib>
 #include <cxxabi.h>
 #include <string>
+#include <string_view>
 
 #include "wpi/util/SmallString.hpp"
 

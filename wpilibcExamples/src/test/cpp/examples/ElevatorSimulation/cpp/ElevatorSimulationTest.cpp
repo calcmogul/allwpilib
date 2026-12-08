@@ -6,18 +6,18 @@
 #include <thread>
 
 #include <catch2/catch_test_macros.hpp>
+#include <catch2/matchers/catch_matchers.hpp>
 #include <catch2/matchers/catch_matchers_floating_point.hpp>
 
 #include "Constants.hpp"
 #include "Robot.hpp"
-#include "wpi/hal/DriverStationTypes.h"
-#include "wpi/hal/simulation/MockHooks.h"
+#include "wpi/hal/DriverStationTypes.hpp"
 #include "wpi/simulation/DriverStationSim.hpp"
+#include "wpi/simulation/EncoderSim.hpp"
 #include "wpi/simulation/JoystickSim.hpp"
 #include "wpi/simulation/PWMMotorControllerSim.hpp"
 #include "wpi/simulation/SimHooks.hpp"
 #include "wpi/units/length.hpp"
-#include "wpi/units/mass.hpp"
 #include "wpi/units/time.hpp"
 
 using namespace Constants;

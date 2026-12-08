@@ -5,8 +5,10 @@
 #include "wpi/glass/networktables/NTSubsystem.hpp"
 
 #include <format>
+#include <string_view>
 #include <utility>
 
+#include "wpi/nt/NetworkTableInstance.hpp"
 #include "wpi/util/StringExtras.hpp"
 
 using namespace wpi::glass;

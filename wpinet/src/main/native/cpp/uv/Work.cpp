@@ -8,6 +8,7 @@
 #include <memory>
 #include <utility>
 
+#include "wpi/net/uv/Error.hpp"
 #include "wpi/net/uv/Loop.hpp"
 
 namespace wpi::net::uv {

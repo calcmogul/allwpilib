@@ -5,6 +5,7 @@
 #include "wpi/simulation/GamepadSim.hpp"
 
 #include "wpi/driverstation/Gamepad.hpp"
+#include "wpi/simulation/GenericHIDSim.hpp"
 
 using namespace wpi;
 using namespace wpi::sim;

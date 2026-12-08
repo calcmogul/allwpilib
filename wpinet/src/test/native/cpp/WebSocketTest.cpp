@@ -4,15 +4,26 @@
 
 #include "wpi/net/WebSocket.hpp"
 
+#include <catch2/catch_message.hpp>
+#include <catch2/catch_test_macros.hpp>
+#include <llhttp.h>
+
 #ifndef _WIN32
 #include <unistd.h>
 #endif
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
+#include <string_view>
 #include <utility>
 #include <vector>
 
 #include "WebSocketTest.hpp"
 #include "wpi/net/HttpParser.hpp"
+#include "wpi/net/uv/Buffer.hpp"
+#include "wpi/net/uv/Timer.hpp"
+#include "wpi/util/SmallVector.hpp"
 #include "wpi/util/StringExtras.hpp"
 
 namespace wpi::net {

@@ -5,11 +5,13 @@
 #pragma once
 
 #include <functional>
+#include <string_view>
 #include <utility>
 
 #include "Handle.hpp"
 #include "wpi/cs/RawEvent.hpp"
 #include "wpi/cs/VideoMode.hpp"
+#include "wpi/cs/cscore_c.h"
 #include "wpi/util/CallbackManager.hpp"
 
 namespace wpi::cs {

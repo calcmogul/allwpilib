@@ -4,6 +4,10 @@
 
 #include "wpi/math/kinematics/struct/ChassisAccelerationsStruct.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
+
 #include "wpi/math/kinematics/ChassisAccelerations.hpp"
 #include "wpi/util/struct/Struct.hpp"
 

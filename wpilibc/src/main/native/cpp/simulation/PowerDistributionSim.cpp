@@ -8,6 +8,7 @@
 
 #include "wpi/hal/simulation/PowerDistributionData.h"
 #include "wpi/hardware/power/PowerDistribution.hpp"
+#include "wpi/simulation/CallbackStore.hpp"
 
 using namespace wpi;
 using namespace wpi::sim;

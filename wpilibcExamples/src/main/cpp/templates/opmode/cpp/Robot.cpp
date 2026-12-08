@@ -6,6 +6,8 @@
 
 #include "opmode/MyAuto.hpp"
 #include "opmode/MyTeleop.hpp"
+#include "wpi/framework/OpModeRobot.hpp"
+#include "wpi/framework/RobotBase.hpp"
 
 Robot::Robot() {
   // Add opmodes to the robot here.

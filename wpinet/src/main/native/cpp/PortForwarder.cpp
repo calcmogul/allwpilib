@@ -4,12 +4,17 @@
 
 #include "wpi/net/PortForwarder.hpp"
 
+#include <cstddef>
 #include <format>
 #include <memory>
 #include <string>
+#include <string_view>
 
 #include "wpi/net/EventLoopRunner.hpp"
+#include "wpi/net/uv/Buffer.hpp"
+#include "wpi/net/uv/Error.hpp"
 #include "wpi/net/uv/GetAddrInfo.hpp"
+#include "wpi/net/uv/Stream.hpp"
 #include "wpi/net/uv/Tcp.hpp"
 #include "wpi/net/uv/Timer.hpp"
 #include "wpi/util/DenseMap.hpp"

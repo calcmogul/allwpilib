@@ -4,11 +4,15 @@
 
 #pragma once
 
-#include <atomic>
+#include <chrono>
 #include <climits>
+#include <condition_variable>
+#include <cstddef>
 #include <functional>
 #include <memory>
+#include <mutex>
 #include <queue>
+#include <tuple>
 #include <utility>
 #include <vector>
 
@@ -16,7 +20,6 @@
 #include "wpi/util/UidVector.hpp"
 #include "wpi/util/condition_variable.hpp"
 #include "wpi/util/mutex.hpp"
-#include "wpi/util/raw_ostream.hpp"
 
 namespace wpi::util {
 

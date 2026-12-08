@@ -5,12 +5,16 @@
 #pragma once
 
 #include <memory>
+#include <string_view>
 
 #include "wpi/hardware/bus/CANPort.hpp"
 #include "wpi/hardware/pneumatic/CompressorConfigType.hpp"
 #include "wpi/hardware/pneumatic/PneumaticsBase.hpp"
 #include "wpi/hardware/pneumatic/PneumaticsModuleType.hpp"
 #include "wpi/telemetry/TelemetryLoggable.hpp"
+#include "wpi/units/current.hpp"
+#include "wpi/units/pressure.hpp"
+#include "wpi/units/voltage.hpp"
 
 namespace wpi {
 

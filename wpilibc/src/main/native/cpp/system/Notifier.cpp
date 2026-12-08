@@ -4,12 +4,20 @@
 
 #include "wpi/system/Notifier.hpp"
 
+#include <cstdint>
+#include <exception>
+#include <functional>
+#include <mutex>
 #include <utility>
 
 #include "wpi/hal/DriverStation.hpp"
+#include "wpi/hal/Notifier.h"
 #include "wpi/hal/Notifier.hpp"
 #include "wpi/hal/Threads.h"
+#include "wpi/hal/Types.h"
 #include "wpi/system/Errors.hpp"
+#include "wpi/units/frequency.hpp"
+#include "wpi/units/time.hpp"
 #include "wpi/util/Synchronization.h"
 
 using namespace wpi;

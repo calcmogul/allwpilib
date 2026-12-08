@@ -6,7 +6,9 @@
 
 #include <format>
 
+#include "wpi/commands2/Command.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"
+#include "wpi/units/time.hpp"
 
 using namespace wpi::cmd;
 

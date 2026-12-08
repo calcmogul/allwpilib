@@ -2,16 +2,21 @@
 // Open Source Software; you can modify and/or share it under the terms of
 // the WPILib BSD license file in the root directory of this project.
 
-#include <atomic>
+#include <cstddef>
+#include <cstdint>
 #include <memory>
+#include <mutex>
+
+#include <mrclib/MrcLibTypes.h>
+#include <mrclib/MrcString.h>
 
 #include "mrclib/Alert.h"
-#include "mrclib/MrcString.hpp"
 #include "wpi/util/Alert.h"
+#include "wpi/util/Handle.h"
 #include "wpi/util/MemAlloc.hpp"
 #include "wpi/util/UidVector.hpp"
 #include "wpi/util/mutex.hpp"
-#include "wpi/util/string.hpp"
+#include "wpi/util/string.h"
 
 static_assert(WPI_ALERT_HIGH == MRC_ALERT_HIGH);
 static_assert(WPI_ALERT_MEDIUM == MRC_ALERT_MEDIUM);

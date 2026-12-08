@@ -9,10 +9,16 @@
 #include <memory>
 #include <utility>
 
+#include <imgui.h>
+
+#include "wpi/glass/Model.hpp"
+#include "wpi/glass/Provider.hpp"
 #include "wpi/glass/Storage.hpp"
-#include "wpi/gui/wpigui.hpp"
+#include "wpi/nt/NetworkTableInstance.hpp"
+#include "wpi/nt/ntcore_c.h"
 #include "wpi/nt/ntcore_cpp.hpp"
 #include "wpi/util/SmallString.hpp"
+#include "wpi/util/SmallVector.hpp"
 #include "wpi/util/StringExtras.hpp"
 
 using namespace wpi::glass;

@@ -10,8 +10,10 @@
 #include <memory>
 #include <optional>
 #include <string>
+#include <string_view>
 #include <utility>
 
+#include "wpi/net/MulticastResolverClient.hpp"
 #include "wpi/net/uv/Loop.hpp"
 #include "wpi/util/Logger.hpp"
 #include "wpi/util/StringExtras.hpp"

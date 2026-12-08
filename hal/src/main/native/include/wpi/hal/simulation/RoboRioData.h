@@ -4,6 +4,8 @@
 
 #pragma once
 
+#include <stdint.h>
+
 #include <cstddef>
 
 #include "wpi/hal/Types.h"

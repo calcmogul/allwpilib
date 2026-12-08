@@ -7,15 +7,17 @@
 #include <array>
 #include <bitset>
 #include <cmath>
+#include <cstddef>
 #include <format>
 #include <string>
+#include <string_view>
 #include <vector>
 
 #include <Eigen/Eigenvalues>
 
+#include "wpi/sysid/analysis/AnalysisType.hpp"
 #include "wpi/sysid/analysis/OLS.hpp"
-#include "wpi/units/math.hpp"
-#include "wpi/units/time.hpp"
+#include "wpi/sysid/analysis/Storage.hpp"
 #include "wpi/util/StringExtras.hpp"
 
 namespace sysid {

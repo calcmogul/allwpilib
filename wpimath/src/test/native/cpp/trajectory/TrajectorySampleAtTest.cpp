@@ -3,7 +3,6 @@
 // the WPILib BSD license file in the root directory of this project.
 
 #include <cmath>
-#include <utility>
 #include <vector>
 
 #include <catch2/catch_test_macros.hpp>
@@ -17,6 +16,7 @@
 #include "wpi/math/trajectory/HolonomicTrajectory.hpp"
 #include "wpi/units/acceleration.hpp"
 #include "wpi/units/angle.hpp"
+#include "wpi/units/angular_acceleration.hpp"
 #include "wpi/units/curvature.hpp"
 #include "wpi/units/length.hpp"
 #include "wpi/units/time.hpp"

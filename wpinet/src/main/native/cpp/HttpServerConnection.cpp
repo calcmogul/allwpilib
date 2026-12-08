@@ -4,11 +4,19 @@
 
 #include "wpi/net/HttpServerConnection.hpp"
 
+#include <cstddef>
+#include <cstdint>
 #include <format>
 #include <memory>
+#include <span>
+#include <string_view>
 #include <utility>
 
 #include "wpi/net/raw_uv_ostream.hpp"
+#include "wpi/net/uv/Buffer.hpp"
+#include "wpi/net/uv/Error.hpp"
+#include "wpi/net/uv/Stream.hpp"
+#include "wpi/net/uv/Timer.hpp"
 #include "wpi/util/SmallVector.hpp"
 #include "wpi/util/SpanExtras.hpp"
 #include "wpi/util/StringExtras.hpp"

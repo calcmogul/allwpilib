@@ -4,11 +4,16 @@
 
 #include "wpi/net/uv/Process.hpp"
 
+#include <cstddef>
+#include <cstdint>
 #include <memory>
+#include <span>
+#include <string_view>
 
 #include "wpi/net/uv/Loop.hpp"
 #include "wpi/net/uv/Pipe.hpp"
 #include "wpi/util/SmallString.hpp"
+#include "wpi/util/SmallVector.hpp"
 
 namespace wpi::net::uv {
 

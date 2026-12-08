@@ -4,9 +4,6 @@
 
 #pragma once
 
-#include "wpi/hal/Types.h"
-#include "wpi/hal/simulation/NotifyListener.h"
-
 #ifdef __cplusplus
 extern "C" {
 #endif

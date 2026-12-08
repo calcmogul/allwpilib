@@ -4,6 +4,8 @@
 
 #pragma once
 
+#include <optional>
+
 #include "wpi/math/geometry/Twist2d.hpp"
 #include "wpi/math/protobuf/geometry2d.npb.h"
 #include "wpi/util/SymbolExports.hpp"

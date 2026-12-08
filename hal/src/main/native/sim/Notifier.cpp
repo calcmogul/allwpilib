@@ -6,12 +6,15 @@
 
 #include <sys/types.h>
 
+#include <algorithm>
 #include <atomic>
 #include <chrono>
+#include <cstdint>
 #include <cstring>
 #include <functional>
 #include <limits>
 #include <memory>
+#include <mutex>
 #include <string>
 #include <utility>
 #include <vector>
@@ -21,6 +24,7 @@
 #include "wpi/hal/Errors.h"
 #include "wpi/hal/HAL.h"
 #include "wpi/hal/Types.h"
+#include "wpi/hal/handles/HandlesInternal.hpp"
 #include "wpi/hal/handles/UnlimitedHandleResource.hpp"
 #include "wpi/hal/simulation/NotifierData.h"
 #include "wpi/util/SafeThread.hpp"
@@ -28,6 +32,7 @@
 #include "wpi/util/StringExtras.hpp"
 #include "wpi/util/Synchronization.hpp"
 #include "wpi/util/priority_queue.hpp"
+#include "wpi/util/string.h"
 #include "wpi/util/string.hpp"
 
 namespace {

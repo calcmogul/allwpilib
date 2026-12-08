@@ -7,9 +7,12 @@
 #include <stdint.h>
 
 #include <memory>
+#include <span>
+#include <string_view>
 
 #include "wpi/driverstation/MatchType.hpp"
 #include "wpi/driverstation/POVDirection.hpp"
+#include "wpi/hal/DriverStationTypes.h"
 #include "wpi/hal/DriverStationTypes.hpp"
 #include "wpi/hal/simulation/DriverStationData.h"
 #include "wpi/simulation/CallbackStore.hpp"

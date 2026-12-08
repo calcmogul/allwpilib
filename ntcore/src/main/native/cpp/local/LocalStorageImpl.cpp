@@ -4,8 +4,12 @@
 
 #include "LocalStorageImpl.hpp"
 
+#include <cstddef>
+#include <cstdint>
 #include <format>
 #include <memory>
+#include <optional>
+#include <span>
 #include <string>
 #include <string_view>
 #include <utility>
@@ -13,9 +17,19 @@
 
 #include "IListenerStorage.hpp"
 #include "Log.hpp"
+#include "Types_internal.hpp"
+#include "Value_internal.hpp"
+#include "local/LocalDataLogger.hpp"
+#include "local/LocalEntry.hpp"
+#include "local/LocalMultiSubscriber.hpp"
+#include "local/LocalTopic.hpp"
 #include "net/MessageHandler.hpp"
 #include "wpi/datalog/DataLog.hpp"
+#include "wpi/nt/NetworkTableValue.hpp"
+#include "wpi/nt/ntcore_c.h"
+#include "wpi/nt/ntcore_cpp.hpp"
 #include "wpi/util/SmallString.hpp"
+#include "wpi/util/SmallVector.hpp"
 
 using namespace wpi::nt;
 using namespace wpi::nt::local;

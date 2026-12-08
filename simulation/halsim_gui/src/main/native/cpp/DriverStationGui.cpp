@@ -7,12 +7,17 @@
 #include <algorithm>
 #include <array>
 #include <atomic>
+#include <bit>
+#include <cfloat>
 #include <cmath>
 #include <cstdint>
 #include <cstring>
 #include <format>
+#include <limits>
 #include <map>
 #include <memory>
+#include <mutex>
+#include <span>
 #include <string>
 #include <string_view>
 #include <vector>
@@ -20,9 +25,9 @@
 #define SDL_MAIN_HANDLED
 #include <SDL3/SDL.h>
 #include <imgui.h>
-#include <imgui_internal.h>
 
 #include "wpi/glass/Context.hpp"
+#include "wpi/glass/DataSource.hpp"
 #include "wpi/glass/Storage.hpp"
 #include "wpi/glass/other/AnsiDisplay.hpp"
 #include "wpi/glass/other/DS.hpp"
@@ -30,13 +35,18 @@
 #include "wpi/glass/support/NameSetting.hpp"
 #include "wpi/gui/wpigui.hpp"
 #include "wpi/hal/DashboardOpMode.hpp"
+#include "wpi/hal/DriverStationTypes.h"
 #include "wpi/hal/DriverStationTypes.hpp"
+#include "wpi/hal/HAL.h"
+#include "wpi/hal/Value.h"
 #include "wpi/hal/simulation/DriverStationData.h"
+#include "wpi/hal/simulation/MockHooks.h"
 #include "wpi/hal/simulation/MockHooks.hpp"
-#include "wpi/halsim/gui/HALDataSource.hpp"
-#include "wpi/halsim/gui/HALSimGui.hpp"
 #include "wpi/util/SmallVector.hpp"
 #include "wpi/util/StringExtras.hpp"
+#include "wpi/util/StringMap.hpp"
+#include "wpi/util/mutex.hpp"
+#include "wpi/util/string.h"
 #include "wpi/util/string.hpp"
 
 using namespace halsimgui;

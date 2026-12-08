@@ -4,13 +4,23 @@
 
 #include "ConfigurableSourceImpl.hpp"
 
+#include <functional>
 #include <memory>
+#include <mutex>
+#include <span>
 #include <string>
+#include <string_view>
 #include <vector>
 
 #include "Handle.hpp"
 #include "Instance.hpp"
 #include "Notifier.hpp"
+#include "PropertyImpl.hpp"
+#include "Telemetry.hpp"
+#include "wpi/cs/VideoMode.hpp"
+#include "wpi/cs/cscore_c.h"
+#include "wpi/util/Logger.hpp"
+#include "wpi/util/string.h"
 #include "wpi/util/string.hpp"
 #include "wpi/util/timestamp.hpp"
 

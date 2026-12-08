@@ -6,12 +6,16 @@
 
 #include <algorithm>
 #include <format>
+#include <optional>
 #include <stdexcept>
 #include <string>
+#include <string_view>
 #include <system_error>
 #include <utility>
 #include <vector>
 
+#include "wpi/fields/FieldImage.hpp"
+#include "wpi/fields/FieldTag.hpp"
 #include "wpi/units/angle.hpp"
 #include "wpi/units/length.hpp"
 #include "wpi/util/MemoryBuffer.hpp"

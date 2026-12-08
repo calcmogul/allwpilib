@@ -5,6 +5,7 @@
 #include "wpi/hal/UsageReporting.hpp"
 
 #include <format>
+#include <string_view>
 
 void HAL_ReportUsage(std::string_view resource, int instanceNumber,
                      std::string_view data) {

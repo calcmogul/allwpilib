@@ -6,8 +6,6 @@
 
 #include "wpi/hardware/discrete/DigitalInput.hpp"
 #include "wpi/hardware/discrete/DigitalOutput.hpp"
-#include "wpi/system/Errors.hpp"
-#include "wpi/system/Timer.hpp"
 
 using namespace wpi::xrp;
 

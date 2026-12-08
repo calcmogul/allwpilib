@@ -10,11 +10,14 @@
 #include <vector>
 
 #include <ImNodeFlow.h>
+#include <imgui.h>
 
 #include "wpi/filterdesigner/graph/Graph.hpp"
 #include "wpi/filterdesigner/graph/NodeRegistry.hpp"
 #include "wpi/filterdesigner/model/Signal.hpp"
-#include "wpi/gui/portable-file-dialogs.h"
+#include "wpi/filterdesigner/nodes/WpiLogSourceNodeLogic.hpp"
+#include "wpi/gui/portable-file-dialogs.h"  // IWYU pragma: keep
+#include "wpi/util/json.hpp"
 
 #ifndef RUNNING_FILTERDESIGNER_TESTS
 #include <algorithm>
@@ -25,7 +28,6 @@
 #include <span>
 #include <string_view>
 
-#include <imgui.h>
 #include <implot.h>
 
 #include "wpi/filterdesigner/nodes/NameTreePicker.hpp"

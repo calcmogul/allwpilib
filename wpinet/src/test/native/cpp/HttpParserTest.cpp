@@ -4,7 +4,10 @@
 
 #include "wpi/net/HttpParser.hpp"
 
+#include <string_view>
+
 #include <catch2/catch_test_macros.hpp>
+#include <llhttp.h>
 
 namespace wpi::net {
 

@@ -5,13 +5,16 @@
 #include "wpi/drive/MecanumDrive.hpp"
 
 #include <algorithm>
+#include <functional>
 #include <string>
 #include <utility>
 
 #include "wpi/hardware/motor/MotorController.hpp"
+#include "wpi/math/geometry/Rotation2d.hpp"
 #include "wpi/math/geometry/Translation2d.hpp"
 #include "wpi/math/util/MathUtil.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"
+#include "wpi/units/angle.hpp"
 #include "wpi/util/UsageReporting.hpp"
 
 using namespace wpi;

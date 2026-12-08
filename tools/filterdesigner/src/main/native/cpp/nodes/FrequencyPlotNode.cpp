@@ -12,18 +12,20 @@
 #include <utility>
 
 #include <ImNodeFlow.h>
+#include <imgui.h>
 
 #include "wpi/filterdesigner/graph/Graph.hpp"
 #include "wpi/filterdesigner/graph/JsonInt.hpp"
 #include "wpi/filterdesigner/graph/NodeRegistry.hpp"
 #include "wpi/filterdesigner/model/Signal.hpp"
+#include "wpi/filterdesigner/nodes/FrequencyPlotNodeLogic.hpp"
 #include "wpi/filterdesigner/nodes/PlotPalette.hpp"
+#include "wpi/util/json.hpp"
 
 #ifndef RUNNING_FILTERDESIGNER_TESTS
 #include <cstdio>
 #include <limits>
 
-#include <imgui.h>
 #include <implot.h>
 
 #include "wpi/filterdesigner/graph/Topology.hpp"

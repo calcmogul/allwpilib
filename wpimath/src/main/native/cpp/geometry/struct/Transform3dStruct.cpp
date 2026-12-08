@@ -4,6 +4,15 @@
 
 #include "wpi/math/geometry/struct/Transform3dStruct.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
+
+#include "wpi/math/geometry/Rotation3d.hpp"
+#include "wpi/math/geometry/Transform3d.hpp"
+#include "wpi/math/geometry/Translation3d.hpp"
+#include "wpi/util/struct/Struct.hpp"
+
 namespace {
 constexpr size_t TRANSLATION_OFF = 0;
 constexpr size_t ROTATION_OFF =

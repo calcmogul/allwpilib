@@ -4,11 +4,13 @@
 
 #include "wpi/drivers/motor/PWMSparkMax.hpp"
 #include "wpi/driverstation/Joystick.hpp"
+#include "wpi/framework/RobotBase.hpp"
 #include "wpi/framework/TimedRobot.hpp"
 #include "wpi/hardware/rotation/AnalogPotentiometer.hpp"
 #include "wpi/hardware/rotation/Encoder.hpp"
 #include "wpi/smartdashboard/Mechanism2d.hpp"
 #include "wpi/smartdashboard/MechanismLigament2d.hpp"
+#include "wpi/smartdashboard/MechanismRoot2d.hpp"
 #include "wpi/telemetry/Telemetry.hpp"
 #include "wpi/units/angle.hpp"
 #include "wpi/util/Color.hpp"

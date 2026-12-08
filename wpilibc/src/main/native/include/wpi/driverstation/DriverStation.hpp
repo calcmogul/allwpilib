@@ -5,6 +5,7 @@
 #pragma once
 
 #include "wpi/driverstation/internal/DriverStationBackend.hpp"
+#include "wpi/util/Synchronization.h"
 
 namespace wpi::log {
 class DataLog;

@@ -4,10 +4,13 @@
 
 #include "wpi/hal/SimDevice.hpp"
 
+#include <cstdint>
 #include <format>
 
 #include "HALInitializer.hpp"
 #include "mockdata/SimDeviceDataInternal.hpp"
+#include "wpi/hal/Types.h"
+#include "wpi/hal/Value.h"
 
 using namespace wpi::hal;
 

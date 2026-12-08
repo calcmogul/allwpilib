@@ -10,7 +10,6 @@
 
 #include "wpi/math/controller/PIDController.hpp"
 #include "wpi/math/trajectory/TrapezoidProfile.hpp"
-#include "wpi/math/util/MathShared.hpp"
 #include "wpi/math/util/MathUtil.hpp"
 #include "wpi/telemetry/TelemetryLoggable.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"

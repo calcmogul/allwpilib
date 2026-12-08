@@ -4,10 +4,13 @@
 
 #include "wpi/hardware/discrete/PWM.hpp"
 
+#include <cstdint>
+
 #include "wpi/hal/PWM.h"
+#include "wpi/hal/Types.h"
 #include "wpi/system/Errors.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"
-#include "wpi/util/SensorUtil.hpp"
+#include "wpi/units/time.hpp"
 #include "wpi/util/StackTrace.hpp"
 #include "wpi/util/UsageReporting.hpp"
 

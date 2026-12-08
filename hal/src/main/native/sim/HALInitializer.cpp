@@ -4,6 +4,8 @@
 
 #include "HALInitializer.hpp"
 
+#include <atomic>
+
 #include "wpi/hal/HAL.h"
 
 namespace wpi::hal::init {

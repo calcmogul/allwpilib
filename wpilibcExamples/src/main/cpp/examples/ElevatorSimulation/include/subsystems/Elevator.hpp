@@ -8,17 +8,19 @@
 #include "wpi/drivers/motor/PWMSparkMax.hpp"
 #include "wpi/hardware/rotation/Encoder.hpp"
 #include "wpi/math/controller/ElevatorFeedforward.hpp"
-#include "wpi/math/controller/PIDController.hpp"
 #include "wpi/math/controller/ProfiledPIDController.hpp"
-#include "wpi/simulation/BatterySim.hpp"
+#include "wpi/math/system/DCMotor.hpp"
+#include "wpi/math/trajectory/TrapezoidProfile.hpp"
 #include "wpi/simulation/ElevatorSim.hpp"
 #include "wpi/simulation/EncoderSim.hpp"
 #include "wpi/simulation/PWMMotorControllerSim.hpp"
-#include "wpi/simulation/RoboRioSim.hpp"
 #include "wpi/smartdashboard/Mechanism2d.hpp"
 #include "wpi/smartdashboard/MechanismLigament2d.hpp"
 #include "wpi/smartdashboard/MechanismRoot2d.hpp"
+#include "wpi/units/acceleration.hpp"
+#include "wpi/units/angle.hpp"
 #include "wpi/units/length.hpp"
+#include "wpi/units/velocity.hpp"
 
 class Elevator {
  public:

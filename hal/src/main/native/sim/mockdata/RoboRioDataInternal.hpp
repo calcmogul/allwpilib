@@ -7,10 +7,15 @@
 #include <stdint.h>
 
 #include <string>
+#include <string_view>
 
+#include "wpi/hal/Types.h"
+#include "wpi/hal/Value.h"
 #include "wpi/hal/simulation/RoboRioData.h"
+#include "wpi/hal/simulation/SimCallbackRegistry.hpp"
 #include "wpi/hal/simulation/SimDataValue.hpp"
 #include "wpi/util/spinlock.hpp"
+#include "wpi/util/string.h"
 
 namespace wpi::hal {
 class RoboRioData {

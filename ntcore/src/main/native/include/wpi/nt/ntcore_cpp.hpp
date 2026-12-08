@@ -18,7 +18,7 @@
 
 #include "wpi/nt/NetworkTableValue.hpp"
 #include "wpi/nt/ntcore_c.h"
-#include "wpi/nt/ntcore_cpp_types.hpp"
+#include "wpi/nt/ntcore_cpp_types.hpp"  // IWYU pragma: export
 
 namespace wpi::util {
 class json;

@@ -3,7 +3,7 @@
 // the WPILib BSD license file in the root directory of this project.
 
 #include "wpi/hal/simulation/CanData.h"
-#include "wpi/hal/simulation/SimDataValue.hpp"
+#include "wpi/hal/simulation/SimCallbackRegistry.hpp"
 
 extern "C" {
 

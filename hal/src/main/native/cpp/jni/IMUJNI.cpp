@@ -4,12 +4,14 @@
 
 #include <jni.h>
 
+#include <cstdint>
 #include <format>
 #include <string_view>
 
 #include "HALUtil.hpp"
 #include "org_wpilib_hardware_hal_IMUJNI.h"
 #include "wpi/hal/IMU.h"
+#include "wpi/hal/IMUTypes.h"
 
 using namespace wpi::hal;
 

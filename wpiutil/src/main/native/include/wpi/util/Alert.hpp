@@ -4,12 +4,11 @@
 
 #pragma once
 
-#include <stdint.h>
-
 #include <string>
 #include <string_view>
 
 #include "wpi/util/Alert.h"
+#include "wpi/util/Handle.h"
 #include "wpi/util/Handle.hpp"
 
 namespace wpi::util {

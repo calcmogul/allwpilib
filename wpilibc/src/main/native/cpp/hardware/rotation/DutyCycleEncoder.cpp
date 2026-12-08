@@ -4,12 +4,15 @@
 
 #include "wpi/hardware/rotation/DutyCycleEncoder.hpp"
 
+#include <algorithm>
 #include <memory>
 #include <utility>
 
 #include "wpi/hardware/rotation/DutyCycle.hpp"
 #include "wpi/math/util/MathUtil.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"
+#include "wpi/units/frequency.hpp"
+#include "wpi/units/time.hpp"
 #include "wpi/util/NullDeleter.hpp"
 
 using namespace wpi;

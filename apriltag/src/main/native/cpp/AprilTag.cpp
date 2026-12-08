@@ -4,7 +4,11 @@
 
 #include <cstring>
 
+#include "image_types.h"
+#include "image_u8.h"
 #include "wpi/apriltag/AprilTagImageGenerator.hpp"
+#include "wpi/util/PixelFormat.h"
+#include "wpi/util/RawFrame.hpp"
 
 #ifdef _WIN32
 #pragma warning(disable : 4200)

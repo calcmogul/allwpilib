@@ -4,6 +4,8 @@
 
 #include "wpi/hal/SystemServer.h"
 
+#include "wpi/nt/ntcore_c.h"
+
 extern "C" {
 
 NT_Inst HAL_GetSystemServerHandle(void) {

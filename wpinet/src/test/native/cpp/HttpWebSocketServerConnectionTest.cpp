@@ -5,10 +5,14 @@
 #include "wpi/net/HttpWebSocketServerConnection.hpp"
 
 #include <memory>
+#include <span>
+#include <string_view>
 
 #include <catch2/catch_test_macros.hpp>
 
 #include "WebSocketTest.hpp"
+#include "wpi/net/uv/Error.hpp"
+#include "wpi/net/uv/Stream.hpp"
 #include "wpi/net/uv/Timer.hpp"
 
 namespace wpi::net {

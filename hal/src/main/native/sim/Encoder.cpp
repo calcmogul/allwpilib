@@ -4,12 +4,15 @@
 
 #include "wpi/hal/Encoder.h"
 
+#include <cstdint>
+
 #include "CounterInternal.hpp"
 #include "HALInitializer.hpp"
 #include "PortsInternal.hpp"
 #include "mockdata/EncoderDataInternal.hpp"
 #include "wpi/hal/ErrorHandling.hpp"
 #include "wpi/hal/Errors.h"
+#include "wpi/hal/Types.h"
 #include "wpi/hal/handles/HandlesInternal.hpp"
 #include "wpi/hal/handles/LimitedHandleResource.hpp"
 

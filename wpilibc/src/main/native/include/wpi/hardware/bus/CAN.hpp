@@ -4,9 +4,9 @@
 
 #pragma once
 
-#include <stdint.h>
-
 #include "wpi/hal/CANAPI.h"
+#include "wpi/hal/CANAPITypes.h"
+#include "wpi/hal/Types.h"
 #include "wpi/hardware/bus/CANPort.hpp"
 #include "wpi/util/Handle.hpp"
 

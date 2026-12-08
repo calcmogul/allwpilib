@@ -4,6 +4,8 @@
 
 #pragma once
 
+#include <optional>
+
 #include "wpi/math/protobuf/system.npb.h"
 #include "wpi/math/system/DCMotor.hpp"
 #include "wpi/util/SymbolExports.hpp"

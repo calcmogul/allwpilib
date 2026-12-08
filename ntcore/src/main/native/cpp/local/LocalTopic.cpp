@@ -5,8 +5,13 @@
 #include "LocalTopic.hpp"
 
 #include <algorithm>
+#include <cstdint>
 
 #include "local/LocalDataLogger.hpp"
+#include "local/LocalDataLoggerEntry.hpp"
+#include "wpi/nt/NetworkTableValue.hpp"
+#include "wpi/nt/ntcore_c.h"
+#include "wpi/util/json.hpp"
 
 using namespace wpi::nt::local;
 

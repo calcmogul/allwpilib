@@ -4,8 +4,11 @@
 
 #pragma once
 
+#include <cstdint>
 #include <memory>
+#include <span>
 #include <string>
+#include <string_view>
 
 #include "wpi/nt/NetworkTableInstance.hpp"
 #include "wpi/telemetry/TelemetryBackend.hpp"

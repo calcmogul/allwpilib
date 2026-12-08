@@ -5,8 +5,16 @@
 #include "wpi/commands2/button/CommandGenericHID.hpp"
 
 #include <array>
+#include <cstdlib>
 #include <memory>
 #include <mutex>
+
+#include "wpi/commands2/button/Trigger.hpp"
+#include "wpi/driverstation/DriverStation.hpp"
+#include "wpi/driverstation/GenericHID.hpp"
+#include "wpi/driverstation/POVDirection.hpp"
+#include "wpi/driverstation/internal/DriverStationBackend.hpp"
+#include "wpi/event/EventLoop.hpp"
 
 using namespace wpi::cmd;
 

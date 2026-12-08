@@ -9,6 +9,7 @@
 
 #include "wpi/hal/simulation/EncoderData.h"
 #include "wpi/hardware/rotation/Encoder.hpp"
+#include "wpi/simulation/CallbackStore.hpp"
 
 using namespace wpi;
 using namespace wpi::sim;

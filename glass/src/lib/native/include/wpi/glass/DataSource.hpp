@@ -7,7 +7,9 @@
 #include <stdint.h>
 
 #include <concepts>
+#include <cstdarg>
 #include <cstdio>
+#include <mutex>
 #include <string>
 #include <string_view>
 #include <utility>

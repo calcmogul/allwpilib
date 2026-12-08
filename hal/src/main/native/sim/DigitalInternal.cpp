@@ -4,8 +4,11 @@
 
 #include "DigitalInternal.hpp"
 
+#include <cstdint>
+
 #include "PortsInternal.hpp"
 #include "wpi/hal/Errors.h"
+#include "wpi/hal/Types.h"
 #include "wpi/hal/handles/DigitalHandleResource.hpp"
 #include "wpi/hal/handles/HandlesInternal.hpp"
 

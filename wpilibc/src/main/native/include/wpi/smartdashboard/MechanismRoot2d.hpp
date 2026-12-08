@@ -7,6 +7,7 @@
 #include <string_view>
 
 #include "wpi/smartdashboard/MechanismObject2d.hpp"
+#include "wpi/telemetry/TelemetryLoggable.hpp"
 
 namespace wpi {
 

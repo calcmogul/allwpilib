@@ -4,12 +4,17 @@
 
 #include <jni.h>
 
+#include <cstddef>
 #include <string>
 #include <vector>
 
 #include "HALUtil.hpp"
 #include "org_wpilib_hardware_hal_SimDeviceJNI.h"
+#include "wpi/hal/SimDevice.h"
 #include "wpi/hal/SimDevice.hpp"
+#include "wpi/hal/Types.h"
+#include "wpi/hal/Value.h"
+#include "wpi/util/SmallVector.hpp"
 #include "wpi/util/jni_util.hpp"
 
 using namespace wpi::util::java;

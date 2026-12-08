@@ -4,8 +4,13 @@
 
 #include "Drivetrain.hpp"
 
+#include "wpi/math/geometry/Pose2d.hpp"
+#include "wpi/math/kinematics/DifferentialDriveWheelVelocities.hpp"
 #include "wpi/system/RobotController.hpp"
 #include "wpi/telemetry/Telemetry.hpp"
+#include "wpi/units/angular_velocity.hpp"
+#include "wpi/units/time.hpp"
+#include "wpi/units/velocity.hpp"
 
 void Drivetrain::SetVelocities(
     const wpi::math::DifferentialDriveWheelVelocities& velocities) {

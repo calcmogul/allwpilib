@@ -4,8 +4,11 @@
 
 #include "wpi/commands2/ProxyCommand.hpp"
 
+#include <catch2/catch_test_macros.hpp>
+
 #include "CommandTestBase.hpp"
 #include "wpi/commands2/CommandPtr.hpp"
+#include "wpi/commands2/CommandScheduler.hpp"
 #include "wpi/commands2/Commands.hpp"
 #include "wpi/commands2/InstantCommand.hpp"
 #include "wpi/commands2/WaitUntilCommand.hpp"

@@ -4,6 +4,8 @@
 
 #pragma once
 
+#include <string_view>
+
 #include "wpi/hal/SimDevice.hpp"
 #include "wpi/hardware/discrete/AnalogInput.hpp"
 #include "wpi/telemetry/TelemetryLoggable.hpp"

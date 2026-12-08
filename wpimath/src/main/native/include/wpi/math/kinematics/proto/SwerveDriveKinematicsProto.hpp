@@ -4,8 +4,10 @@
 
 #pragma once
 
-#include <stdexcept>
+#include <cstddef>
+#include <optional>
 
+#include "wpi/math/geometry/Translation2d.hpp"
 #include "wpi/math/kinematics/SwerveDriveKinematics.hpp"
 #include "wpi/math/protobuf/kinematics.npb.h"
 #include "wpi/util/protobuf/Protobuf.hpp"

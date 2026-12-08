@@ -5,6 +5,10 @@
 #include "Drivetrain.hpp"
 
 #include "wpi/math/kinematics/ChassisVelocities.hpp"
+#include "wpi/math/kinematics/MecanumDriveWheelPositions.hpp"
+#include "wpi/math/kinematics/MecanumDriveWheelVelocities.hpp"
+#include "wpi/units/angular_velocity.hpp"
+#include "wpi/units/time.hpp"
 
 wpi::math::MecanumDriveWheelPositions Drivetrain::GetCurrentWheelDistances()
     const {

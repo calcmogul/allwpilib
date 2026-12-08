@@ -9,6 +9,8 @@
 #include <complex>
 #include <vector>
 
+#include "wpi/filterdesigner/model/Stage.hpp"
+
 namespace wpi::filterdesigner {
 
 namespace {

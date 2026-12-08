@@ -8,6 +8,7 @@
 #include <string_view>
 
 #include "wpi/nt/NetworkTableInstance.hpp"
+#include "wpi/nt/ntcore_c.h"
 #include "wpi/nt/ntcore_cpp.hpp"
 
 namespace wpi::nt {

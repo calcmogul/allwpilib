@@ -4,11 +4,18 @@
 
 #include "wpi/util/protobuf/Protobuf.hpp"
 
+#include <cstddef>
+#include <cstdint>
 #include <format>
+#include <span>
 #include <string>
+#include <string_view>
 #include <vector>
 
+#include "pb.h"
+#include "pb_encode.h"
 #include "wpi/util/SmallVector.hpp"
+#include "wpi/util/function_ref.hpp"
 
 using namespace wpi::util;
 

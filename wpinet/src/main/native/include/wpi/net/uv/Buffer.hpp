@@ -5,7 +5,6 @@
 #pragma once
 
 #include <cstring>
-#include <initializer_list>
 #include <span>
 #include <string_view>
 #include <utility>

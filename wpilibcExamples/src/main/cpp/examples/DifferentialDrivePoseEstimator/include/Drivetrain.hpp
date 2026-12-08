@@ -4,6 +4,7 @@
 
 #pragma once
 
+#include <array>
 #include <numbers>
 
 #include "wpi/drivers/motor/PWMSparkMax.hpp"
@@ -18,6 +19,9 @@
 #include "wpi/math/geometry/Pose3d.hpp"
 #include "wpi/math/geometry/Transform3d.hpp"
 #include "wpi/math/kinematics/DifferentialDriveKinematics.hpp"
+#include "wpi/math/kinematics/DifferentialDriveWheelVelocities.hpp"
+#include "wpi/math/system/DCMotor.hpp"
+#include "wpi/math/system/LinearSystem.hpp"
 #include "wpi/math/system/Models.hpp"
 #include "wpi/nt/DoubleArrayTopic.hpp"
 #include "wpi/nt/NetworkTableInstance.hpp"
@@ -25,10 +29,12 @@
 #include "wpi/simulation/EncoderSim.hpp"
 #include "wpi/simulation/OnboardIMUSim.hpp"
 #include "wpi/smartdashboard/Field2d.hpp"
+#include "wpi/units/acceleration.hpp"
 #include "wpi/units/angle.hpp"
 #include "wpi/units/angular_velocity.hpp"
 #include "wpi/units/length.hpp"
 #include "wpi/units/velocity.hpp"
+#include "wpi/units/voltage.hpp"
 
 /**
  * Represents a differential drive style drivetrain.

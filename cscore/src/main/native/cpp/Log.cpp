@@ -6,7 +6,10 @@
 
 #include <format>
 #include <iterator>
+#include <string_view>
 #include <vector>
+
+#include "wpi/util/Logger.hpp"
 
 void wpi::cs::NamedLogV(wpi::util::Logger& logger, unsigned int level,
                         const char* file, unsigned int line,

@@ -6,16 +6,20 @@
 
 #include <stdint.h>
 
+#include <mutex>
 #include <optional>
 #include <span>
 #include <string>
 #include <string_view>
 #include <vector>
 
+#include "Value_internal.hpp"
 #include "local/LocalStorageImpl.hpp"
 #include "net/MessageHandler.hpp"
 #include "net/NetworkInterface.hpp"
+#include "wpi/nt/ntcore_c.h"
 #include "wpi/nt/ntcore_cpp.hpp"
+#include "wpi/nt/ntcore_cpp_types.hpp"
 #include "wpi/util/Logger.hpp"
 #include "wpi/util/SmallVector.hpp"
 #include "wpi/util/json.hpp"

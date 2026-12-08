@@ -4,6 +4,8 @@
 
 #include "wpi/hal/Ports.h"
 
+#include <cstdint>
+
 #include "PortsInternal.hpp"
 
 using namespace wpi::hal;

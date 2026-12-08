@@ -4,18 +4,25 @@
 
 #include "ServerStorage.hpp"
 
+#include <cstdint>
 #include <format>
 #include <memory>
 #include <string>
+#include <string_view>
 #include <utility>
 #include <vector>
 
 #include "Log.hpp"
+#include "net/NetworkOutgoingQueue.hpp"
 #include "server/MessagePackWriter.hpp"
 #include "server/ServerClient.hpp"
+#include "wpi/nt/NetworkTableValue.hpp"
+#include "wpi/nt/ntcore_c.h"
 #include "wpi/util/Base64.hpp"
 #include "wpi/util/MessagePack.hpp"
+#include "wpi/util/SmallVector.hpp"
 #include "wpi/util/json.hpp"
+#include "wpi/util/mpack.h"
 
 using namespace wpi::nt;
 using namespace wpi::nt::server;

@@ -6,12 +6,14 @@
 
 #include <format>
 #include <memory>
+#include <mutex>
+#include <span>
 #include <string>
+#include <string_view>
 #include <utility>
 #include <vector>
 
 #include "AvahiClient.hpp"
-#include "wpi/util/mutex.hpp"
 
 using namespace wpi::net;
 

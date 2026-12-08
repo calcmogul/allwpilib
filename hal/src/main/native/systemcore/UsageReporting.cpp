@@ -6,7 +6,10 @@
 
 #include <stdint.h>
 
+#include <mrclib/MrcString.h>
+
 #include "mrclib/Reporting.h"
+#include "wpi/util/string.h"
 
 namespace {
 MRC_String ToMrcString(const WPI_String* wpiString) {

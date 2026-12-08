@@ -4,13 +4,20 @@
 
 #include "wpi/sysid/analysis/AnalysisManager.hpp"
 
+#include <algorithm>
 #include <format>
 #include <limits>
 #include <utility>
 #include <vector>
 
+#include "wpi/sysid/analysis/AnalysisType.hpp"
+#include "wpi/sysid/analysis/FeedbackAnalysis.hpp"
+#include "wpi/sysid/analysis/FeedbackControllerPreset.hpp"
 #include "wpi/sysid/analysis/FeedforwardAnalysis.hpp"
 #include "wpi/sysid/analysis/FilteringUtils.hpp"
+#include "wpi/sysid/analysis/Storage.hpp"
+#include "wpi/units/time.hpp"
+#include "wpi/util/Logger.hpp"
 #include "wpi/util/MathExtras.hpp"
 #include "wpi/util/StringMap.hpp"
 

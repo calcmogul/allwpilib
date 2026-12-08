@@ -8,8 +8,6 @@
 
 #include <string>
 #include <string_view>
-#include <utility>
-#include <vector>
 
 #include "wpi/nt/NetworkTableType.hpp"
 #include "wpi/nt/ntcore_c.h"

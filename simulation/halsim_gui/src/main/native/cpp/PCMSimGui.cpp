@@ -4,10 +4,11 @@
 
 #include "PCMSimGui.hpp"
 
-#include <cstdio>
+#include <cstdint>
 #include <memory>
 #include <vector>
 
+#include "wpi/glass/Model.hpp"
 #include "wpi/glass/hardware/Pneumatic.hpp"
 #include "wpi/glass/other/DeviceTree.hpp"
 #include "wpi/hal/Ports.h"
@@ -16,6 +17,7 @@
 #include "wpi/halsim/gui/HALDataSource.hpp"
 #include "wpi/halsim/gui/HALSimGui.hpp"
 #include "wpi/halsim/gui/SimDeviceGui.hpp"
+#include "wpi/util/function_ref.hpp"
 
 using namespace halsimgui;
 

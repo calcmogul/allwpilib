@@ -4,7 +4,7 @@
 
 #include "wpi/net/HttpParser.hpp"
 
-#include <string>
+#include <cstddef>
 
 #include <llhttp.h>
 

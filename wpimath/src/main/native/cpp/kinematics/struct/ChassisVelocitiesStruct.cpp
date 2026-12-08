@@ -4,6 +4,13 @@
 
 #include "wpi/math/kinematics/struct/ChassisVelocitiesStruct.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
+
+#include "wpi/math/kinematics/ChassisVelocities.hpp"
+#include "wpi/util/struct/Struct.hpp"
+
 namespace {
 constexpr size_t VX_OFF = 0;
 constexpr size_t VY_OFF = VX_OFF + 8;

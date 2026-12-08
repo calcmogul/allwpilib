@@ -4,6 +4,9 @@
 
 #include <jni.h>
 
+#include <cstdint>
+#include <cstring>
+
 #include "HALUtil.hpp"
 #include "org_wpilib_hardware_hal_REVPHJNI.h"
 #include "wpi/hal/REVPH.h"

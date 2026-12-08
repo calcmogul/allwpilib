@@ -4,6 +4,8 @@
 
 #include "wpi/fields/FieldImage.hpp"
 
+#include <string_view>
+
 #include "wpi/util/json.hpp"
 
 using namespace wpi::fields;

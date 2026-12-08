@@ -5,6 +5,7 @@
 #include "wpi/filterdesigner/model/Spectrum.hpp"
 
 #include <cmath>
+#include <cstddef>
 #include <limits>
 #include <numbers>
 #include <vector>

@@ -7,8 +7,10 @@
 #include <algorithm>
 #include <cmath>
 #include <limits>
+#include <span>
 #include <vector>
 
+#include "wpi/filterdesigner/model/Stage.hpp"
 #include "wpi/math/filter/BiquadFilter.hpp"
 
 namespace wpi::filterdesigner {

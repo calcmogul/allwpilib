@@ -5,12 +5,18 @@
 #pragma once
 
 #include <array>
+#include <cstddef>
+#include <span>
 #include <string>
 #include <string_view>
 
+#include "PubSubOptions.hpp"
 #include "net/ClientMessageQueue.hpp"
+#include "net/Message.hpp"
+#include "net/MessageHandler.hpp"
 #include "server/Functions.hpp"
 #include "server/ServerClient.hpp"
+#include "wpi/nt/NetworkTableValue.hpp"
 #include "wpi/util/DenseMap.hpp"
 
 namespace wpi::nt::server {

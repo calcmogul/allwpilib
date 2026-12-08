@@ -6,6 +6,7 @@
 
 #include <cstdio>
 #include <memory>
+#include <string_view>
 
 #include "wpi/net/EventLoopRunner.hpp"
 #include "wpi/util/Logger.hpp"

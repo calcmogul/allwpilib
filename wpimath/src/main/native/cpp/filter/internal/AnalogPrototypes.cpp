@@ -6,11 +6,13 @@
 
 #include <cmath>
 #include <complex>
+#include <cstddef>
 #include <numbers>
 #include <stdexcept>
 #include <vector>
 
 #include "JacobiElliptic.hpp"
+#include "Zpk.hpp"
 
 // Each prototype mirrors the corresponding *_ap helper in scipy.signal:
 //   buttap, cheb1ap, cheb2ap, ellipap. Those live in

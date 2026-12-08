@@ -4,6 +4,9 @@
 
 #include "wpi/util/future.hpp"
 
+#include <algorithm>
+#include <cstdint>
+#include <mutex>
 #include <utility>
 
 namespace wpi::util {

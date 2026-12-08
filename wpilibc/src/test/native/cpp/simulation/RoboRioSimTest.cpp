@@ -4,14 +4,16 @@
 
 #include "wpi/simulation/RoboRioSim.hpp"
 
+#include <cstdint>
 #include <string>
+#include <string_view>
 
 #include <catch2/catch_test_macros.hpp>
-#include <catch2/matchers/catch_matchers_floating_point.hpp>
 
 #include "callback_helpers/TestCallbackHelpers.hpp"
 #include "wpi/hal/Errors.h"
 #include "wpi/hal/Power.h"
+#include "wpi/hal/Value.h"
 #include "wpi/system/RobotController.hpp"
 
 namespace wpi::sim {

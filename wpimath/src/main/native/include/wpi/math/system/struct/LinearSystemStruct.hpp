@@ -4,6 +4,13 @@
 
 #pragma once
 
+#include <concepts>
+#include <cstddef>
+#include <cstdint>
+#include <span>
+#include <string_view>
+
+#include "wpi/math/linalg/EigenCore.hpp"
 #include "wpi/math/linalg/struct/MatrixStruct.hpp"
 #include "wpi/math/system/LinearSystem.hpp"
 #include "wpi/util/ct_string.hpp"

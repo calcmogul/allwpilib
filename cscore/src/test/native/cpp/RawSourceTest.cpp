@@ -6,6 +6,8 @@
 
 #include <catch2/catch_test_macros.hpp>
 
+#include "wpi/util/PixelFormat.hpp"
+
 namespace wpi::cs {
 
 TEST_CASE("RawSourceTest CreateEmpty", "[cscore][raw-source]") {

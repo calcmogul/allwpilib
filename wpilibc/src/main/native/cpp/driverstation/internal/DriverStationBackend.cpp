@@ -10,13 +10,19 @@
 #include <atomic>
 #include <cstdint>
 #include <memory>
+#include <mutex>
+#include <optional>
 #include <string>
 #include <string_view>
 
 #include "wpi/driverstation/GenericHID.hpp"
+#include "wpi/driverstation/POVDirection.hpp"
 #include "wpi/driverstation/RobotState.hpp"
+#include "wpi/driverstation/TouchpadFinger.hpp"
+#include "wpi/hal/DriverStation.h"
 #include "wpi/hal/DriverStation.hpp"
 #include "wpi/hal/DriverStationTypes.h"
+#include "wpi/hal/DriverStationTypes.hpp"
 #include "wpi/hal/HAL.h"
 #include "wpi/nt/BooleanTopic.hpp"
 #include "wpi/nt/IntegerTopic.hpp"
@@ -26,6 +32,7 @@
 #include "wpi/nt/StructTopic.hpp"
 #include "wpi/system/Errors.hpp"
 #include "wpi/util/EventVector.hpp"
+#include "wpi/util/Synchronization.h"
 #include "wpi/util/json.hpp"
 #include "wpi/util/mutex.hpp"
 #include "wpi/util/timestamp.hpp"

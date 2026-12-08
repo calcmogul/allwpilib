@@ -7,7 +7,9 @@
 #include "wpi/cs/MjpegServer.hpp"
 #include "wpi/cs/RawEvent.hpp"
 #include "wpi/cs/UsbCamera.hpp"
+#include "wpi/cs/cscore_c.h"
 #include "wpi/cs/cscore_cpp.hpp"
+#include "wpi/util/PixelFormat.hpp"
 #include "wpi/util/print.hpp"
 
 int main() {

@@ -4,13 +4,13 @@
 
 #pragma once
 
-#include <functional>
-
 #include "Constants.hpp"
 #include "wpi/commands2/CommandPtr.hpp"
 #include "wpi/commands2/SubsystemBase.hpp"
 #include "wpi/drivers/motor/PWMSparkMax.hpp"
+#include "wpi/hardware/bus/CANPort.hpp"
 #include "wpi/hardware/pneumatic/DoubleSolenoid.hpp"
+#include "wpi/hardware/pneumatic/PneumaticsModuleType.hpp"
 
 class Intake : public wpi::cmd::SubsystemBase {
  public:

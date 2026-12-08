@@ -4,7 +4,10 @@
 
 #pragma once
 
+#include <cstdint>
+
 #include "PortsInternal.hpp"
+#include "wpi/hal/Types.h"
 #include "wpi/hal/handles/HandlesInternal.hpp"
 #include "wpi/hal/handles/LimitedHandleResource.hpp"
 

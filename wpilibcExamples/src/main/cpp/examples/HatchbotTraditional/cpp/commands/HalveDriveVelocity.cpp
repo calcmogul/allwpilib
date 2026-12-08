@@ -4,6 +4,8 @@
 
 #include "commands/HalveDriveVelocity.hpp"
 
+#include "subsystems/DriveSubsystem.hpp"
+
 HalveDriveVelocity::HalveDriveVelocity(DriveSubsystem* subsystem)
     : drive(subsystem) {}
 

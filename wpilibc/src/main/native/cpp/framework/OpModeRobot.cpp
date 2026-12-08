@@ -4,10 +4,13 @@
 
 #include "wpi/framework/OpModeRobot.hpp"
 
+#include <cstdint>
 #include <cstdio>
 #include <format>
+#include <functional>
 #include <map>
 #include <memory>
+#include <print>
 #include <ranges>
 #include <string>
 #include <string_view>
@@ -17,13 +20,19 @@
 #include "wpi/driverstation/RobotState.hpp"
 #include "wpi/driverstation/internal/DriverStationBackend.hpp"
 #include "wpi/hal/DriverStation.h"
+#include "wpi/hal/DriverStation.hpp"
+#include "wpi/hal/DriverStationTypes.hpp"
 #include "wpi/hal/HAL.h"
+#include "wpi/hal/Notifier.h"
 #include "wpi/hal/Notifier.hpp"
+#include "wpi/hal/Types.h"
 #include "wpi/nt/NetworkTableInstance.hpp"
 #include "wpi/opmode/OpMode.hpp"
 #include "wpi/system/Errors.hpp"
 #include "wpi/system/RobotController.hpp"
 #include "wpi/tunables/TunableRegistry.hpp"
+#include "wpi/units/frequency.hpp"
+#include "wpi/units/time.hpp"
 #include "wpi/util/UsageReporting.hpp"
 #include "wpi/util/print.hpp"
 

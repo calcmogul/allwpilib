@@ -5,9 +5,9 @@
 #pragma once
 
 /* C API */
-#include "wpi/nt/ntcore_c.h"
+#include "wpi/nt/ntcore_c.h"  // IWYU pragma: export
 
 #ifdef __cplusplus
 /* C++ API */
-#include "wpi/nt/ntcore_cpp.hpp"
-#endif /* __cplusplus */
+#include "wpi/nt/ntcore_cpp.hpp"  // IWYU pragma: export
+#endif                            /* __cplusplus */

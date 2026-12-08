@@ -8,6 +8,7 @@
 
 #include "wpi/hal/simulation/AnalogInData.h"
 #include "wpi/hardware/discrete/AnalogInput.hpp"
+#include "wpi/simulation/CallbackStore.hpp"
 
 using namespace wpi;
 using namespace wpi::sim;

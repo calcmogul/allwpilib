@@ -4,11 +4,14 @@
 
 #include "wpi/hardware/bus/CAN.hpp"
 
+#include <cstdint>
 #include <format>
 
 #include "wpi/hal/CAN.h"
 #include "wpi/hal/CANAPI.h"
+#include "wpi/hal/CANAPITypes.h"
 #include "wpi/hal/Errors.h"
+#include "wpi/hardware/bus/CANPort.hpp"
 #include "wpi/system/Errors.hpp"
 #include "wpi/util/UsageReporting.hpp"
 

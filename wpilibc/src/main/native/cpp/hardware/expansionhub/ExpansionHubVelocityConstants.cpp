@@ -6,6 +6,7 @@
 
 #include <format>
 
+#include "wpi/nt/ntcore_cpp.hpp"
 #include "wpi/system/SystemServer.hpp"
 
 using namespace wpi;

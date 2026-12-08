@@ -4,7 +4,10 @@
 
 #pragma once
 
+#include <string_view>
+
 #include "wpi/hal/Encoder.h"
+#include "wpi/hal/Types.h"
 #include "wpi/hardware/discrete/CounterBase.hpp"
 #include "wpi/telemetry/TelemetryLoggable.hpp"
 #include "wpi/units/time.hpp"

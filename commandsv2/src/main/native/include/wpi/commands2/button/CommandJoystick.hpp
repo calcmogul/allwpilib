@@ -7,6 +7,8 @@
 #include "wpi/commands2/button/CommandGenericHID.hpp"
 #include "wpi/commands2/button/Trigger.hpp"
 #include "wpi/driverstation/Joystick.hpp"
+#include "wpi/event/EventLoop.hpp"
+#include "wpi/units/angle.hpp"
 
 namespace wpi::cmd {
 /**

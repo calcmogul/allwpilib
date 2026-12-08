@@ -4,6 +4,8 @@
 
 #include "commands/ReleaseHatch.hpp"
 
+#include "subsystems/HatchSubsystem.hpp"
+
 ReleaseHatch::ReleaseHatch(HatchSubsystem* subsystem) : hatch(subsystem) {
   AddRequirements(subsystem);
 }

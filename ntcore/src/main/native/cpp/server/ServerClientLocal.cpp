@@ -4,7 +4,15 @@
 
 #include "ServerClientLocal.hpp"
 
+#include <cstdint>
+#include <optional>
+
+#include "net/NetworkOutgoingQueue.hpp"
+#include "server/ServerClient4Base.hpp"
 #include "server/ServerImpl.hpp"
+#include "server/ServerStorage.hpp"
+#include "wpi/nt/NetworkTableValue.hpp"
+#include "wpi/util/json.hpp"
 
 using namespace wpi::nt::server;
 

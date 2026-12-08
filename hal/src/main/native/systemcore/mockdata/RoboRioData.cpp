@@ -4,7 +4,12 @@
 
 #include "wpi/hal/simulation/RoboRioData.h"
 
+#include <cstdint>
+
+#include "wpi/hal/Types.h"
+#include "wpi/hal/simulation/NotifyListener.h"
 #include "wpi/hal/simulation/SimDataValue.hpp"
+#include "wpi/util/string.h"
 
 extern "C" {
 void HALSIM_ResetRoboRioData(void) {}

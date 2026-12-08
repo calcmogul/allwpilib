@@ -12,12 +12,12 @@
 #include <cstdio>
 #include <cstdlib>
 #include <cstring>
+#include <functional>
 #include <limits>
 #include <string>
 #include <utility>
 
 #define SDL_MAIN_HANDLED
-#include <IconsFontAwesome6.h>
 #include <SDL3/SDL.h>
 #include <SDL3/SDL_main.h>
 #include <imgui.h>
@@ -2133,7 +2133,7 @@ void gui::EmitRendererInfo() {
       const char* rendererName = SDL_GetGPUDeviceDriver(gContext->gpuDevice);
       ImGui::Text("Renderer: 3D (%s)",
                   rendererName && *rendererName ? rendererName : "unknown");
-      const char* presentModeName = "unknown";
+      const char* presentModeName;
       switch (gRendererContext.presentMode) {
         case SDL_GPU_PRESENTMODE_VSYNC:
           presentModeName = "VSync";
@@ -2143,6 +2143,9 @@ void gui::EmitRendererInfo() {
           break;
         case SDL_GPU_PRESENTMODE_MAILBOX:
           presentModeName = "Mailbox";
+          break;
+        default:
+          presentModeName = "unknown";
           break;
       }
       ImGui::Text("Presentation mode: %s", presentModeName);

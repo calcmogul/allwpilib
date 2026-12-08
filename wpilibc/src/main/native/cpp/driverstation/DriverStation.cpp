@@ -10,6 +10,7 @@
 
 #include "wpi/driverstation/Gamepad.hpp"
 #include "wpi/driverstation/GenericHID.hpp"
+#include "wpi/driverstation/internal/DriverStationBackend.hpp"
 #include "wpi/system/Errors.hpp"
 
 using namespace wpi;

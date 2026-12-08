@@ -15,6 +15,7 @@
 #include <vector>
 
 #include "net/WireConnection.hpp"
+#include "wpi/util/function_ref.hpp"
 #include "wpi/util/raw_ostream.hpp"
 
 namespace wpi::nt::net {

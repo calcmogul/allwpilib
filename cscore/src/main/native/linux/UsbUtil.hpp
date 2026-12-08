@@ -10,8 +10,9 @@ namespace wpi::cs {
 
 std::string GetUsbNameFromId(int vendor, int product);
 
-int CheckedIoctl(int fd, unsigned long req, void* data,  // NOLINT(runtime/int)
-                 const char* name, const char* file, int line, bool quiet);
+// NOLINTNEXTLINE(google-runtime-int,runtime/int)
+int CheckedIoctl(int fd, unsigned long req, void* data, const char* name,
+                 const char* file, int line, bool quiet);
 
 #define DoIoctl(fd, req, data) \
   CheckedIoctl(fd, req, data, #req, __FILE__, __LINE__, false)

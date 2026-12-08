@@ -4,12 +4,15 @@
 
 #include "SimulatorJNI.hpp"
 
+#include <jni.h>
+
 #include "BufferCallbackStore.hpp"
 #include "CallbackStore.hpp"
 #include "ConstBufferCallbackStore.hpp"
 #include "OpModeOptionsCallbackStore.hpp"
 #include "SimDeviceDataJNI.hpp"
 #include "org_wpilib_hardware_hal_simulation_SimulatorJNI.h"
+#include "wpi/hal/DriverStationTypes.h"
 #include "wpi/hal/HAL.h"
 #include "wpi/hal/handles/HandlesInternal.hpp"
 #include "wpi/hal/simulation/MockHooks.h"

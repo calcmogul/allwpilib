@@ -9,6 +9,8 @@
 #include <array>
 #include <expected>
 #include <memory>
+#include <mutex>
+#include <string_view>
 
 #include "wpi/hal/ErrorHandling.hpp"
 #include "wpi/hal/Errors.h"

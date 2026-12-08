@@ -8,6 +8,7 @@
 #include <initializer_list>
 #include <span>
 
+#include "wpi/util/Handle.h"
 #include "wpi/util/Synchronization.h"
 
 namespace wpi::util {

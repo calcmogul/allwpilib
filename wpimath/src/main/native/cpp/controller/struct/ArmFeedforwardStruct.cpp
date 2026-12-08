@@ -4,6 +4,14 @@
 
 #include "wpi/math/controller/struct/ArmFeedforwardStruct.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
+
+#include "wpi/math/controller/ArmFeedforward.hpp"
+#include "wpi/units/base.hpp"
+#include "wpi/util/struct/Struct.hpp"
+
 namespace {
 constexpr size_t KS_OFF = 0;
 constexpr size_t KG_OFF = KS_OFF + 8;

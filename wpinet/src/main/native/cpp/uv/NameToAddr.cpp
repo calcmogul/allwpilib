@@ -4,6 +4,7 @@
 
 #include <cstring>
 #include <string>
+#include <string_view>
 
 #include "wpi/net/uv/util.hpp"
 #include "wpi/util/SmallString.hpp"

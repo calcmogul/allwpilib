@@ -5,10 +5,12 @@
 #include "subsystems/Intake.hpp"
 
 #include <catch2/catch_test_macros.hpp>
+#include <catch2/matchers/catch_matchers.hpp>
 #include <catch2/matchers/catch_matchers_floating_point.hpp>
 
 #include "Constants.hpp"
 #include "wpi/hardware/pneumatic/DoubleSolenoid.hpp"
+#include "wpi/hardware/pneumatic/PneumaticsModuleType.hpp"
 #include "wpi/simulation/DoubleSolenoidSim.hpp"
 #include "wpi/simulation/PWMMotorControllerSim.hpp"
 

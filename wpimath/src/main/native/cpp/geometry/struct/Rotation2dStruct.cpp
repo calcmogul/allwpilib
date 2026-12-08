@@ -4,6 +4,13 @@
 
 #include "wpi/math/geometry/struct/Rotation2dStruct.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
+
+#include "wpi/math/geometry/Rotation2d.hpp"
+#include "wpi/util/struct/Struct.hpp"
+
 namespace {
 constexpr size_t VALUE_OFF = 0;
 }  // namespace

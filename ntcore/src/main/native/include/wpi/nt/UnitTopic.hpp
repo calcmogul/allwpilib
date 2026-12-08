@@ -10,7 +10,9 @@
 #include <vector>
 
 #include "wpi/nt/Topic.hpp"
+#include "wpi/nt/ntcore_c.h"
 #include "wpi/nt/ntcore_cpp.hpp"
+#include "wpi/nt/ntcore_cpp_types.hpp"
 #include "wpi/util/json.hpp"
 
 namespace wpi::nt {

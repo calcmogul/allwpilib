@@ -1,9 +1,13 @@
 
 #pragma once
 
+#include <stdint.h>
+
 #include <functional>
 
 #include "wpi/hal/SimDevice.h"
+#include "wpi/hal/Types.h"
+#include "wpi/hal/Value.h"
 
 class SimValueCB {
  public:

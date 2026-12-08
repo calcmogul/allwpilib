@@ -4,7 +4,11 @@
 
 #pragma once
 
+#include <cstdint>
+#include <string_view>
+
 #include "wpi/hal/Counter.h"
+#include "wpi/hal/Types.h"
 #include "wpi/hardware/counter/EdgeConfiguration.hpp"
 #include "wpi/telemetry/TelemetryLoggable.hpp"
 #include "wpi/units/angular_velocity.hpp"

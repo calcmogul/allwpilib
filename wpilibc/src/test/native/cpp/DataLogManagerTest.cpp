@@ -5,13 +5,17 @@
 #include "wpi/system/DataLogManager.hpp"
 
 #include <chrono>
+#include <cstdint>
+#include <filesystem>
 #include <format>
 #include <fstream>
 #include <string>
 #include <string_view>
+#include <system_error>
 #include <thread>
 #include <vector>
 
+#include <catch2/catch_message.hpp>
 #include <catch2/catch_test_macros.hpp>
 
 #include "wpi/datalog/DataLogBackgroundWriter.hpp"

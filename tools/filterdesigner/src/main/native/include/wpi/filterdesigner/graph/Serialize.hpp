@@ -8,8 +8,6 @@
 #include <string_view>
 #include <vector>
 
-#include "wpi/util/json.hpp"
-
 namespace wpi::filterdesigner {
 
 class Graph;

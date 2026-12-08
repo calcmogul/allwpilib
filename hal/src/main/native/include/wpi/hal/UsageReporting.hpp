@@ -4,9 +4,11 @@
 
 #pragma once
 
+#include <cstdint>
 #include <string_view>
 
 #include "wpi/hal/UsageReporting.h"
+#include "wpi/util/string.h"
 #include "wpi/util/string.hpp"
 
 /**

@@ -6,6 +6,8 @@
 
 #include <memory>
 
+#include "wpi/halsim/ws_client/HALSimWS.hpp"
+#include "wpi/halsim/ws_core/WSHalProviders.hpp"
 #include "wpi/halsim/ws_core/WSProviderContainer.hpp"
 #include "wpi/halsim/ws_core/WSProvider_AddressableLED.hpp"
 #include "wpi/halsim/ws_core/WSProvider_Analog.hpp"
@@ -19,6 +21,7 @@
 #include "wpi/halsim/ws_core/WSProvider_SimDevice.hpp"
 #include "wpi/halsim/ws_core/WSProvider_Solenoid.hpp"
 #include "wpi/net/EventLoopRunner.hpp"
+#include "wpi/net/uv/Loop.hpp"
 
 using namespace wpilibws;
 

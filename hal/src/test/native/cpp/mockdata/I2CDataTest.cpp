@@ -4,11 +4,14 @@
 
 #include "wpi/hal/simulation/I2CData.h"
 
+#include <cstdint>
 #include <string>
 
 #include <catch2/catch_test_macros.hpp>
 
 #include "wpi/hal/I2C.h"
+#include "wpi/hal/I2CTypes.h"
+#include "wpi/hal/Value.h"
 
 namespace wpi::hal {
 

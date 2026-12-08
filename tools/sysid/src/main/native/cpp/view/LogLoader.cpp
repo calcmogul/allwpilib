@@ -16,8 +16,10 @@
 #include <imgui.h>
 #include <imgui_stdlib.h>
 
+#include "wpi/datalog/DataLogReader.hpp"
 #include "wpi/datalog/DataLogReaderThread.hpp"
 #include "wpi/gui/portable-file-dialogs.h"
+#include "wpi/util/MemoryBuffer.hpp"
 #include "wpi/util/StringExtras.hpp"
 #include "wpi/util/fs.hpp"
 

@@ -2,7 +2,6 @@
 #pragma once
 
 #include "wpi/nt/NetworkTableInstance.hpp"
-#include "wpi/nt/ntcore.h"
 
 namespace pyntcore {
 

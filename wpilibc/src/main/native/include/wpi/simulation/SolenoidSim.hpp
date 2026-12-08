@@ -7,6 +7,7 @@
 #include <memory>
 
 #include "wpi/hardware/pneumatic/PneumaticsModuleType.hpp"
+#include "wpi/simulation/CallbackStore.hpp"
 #include "wpi/simulation/PneumaticsBaseSim.hpp"
 
 namespace wpi::sim {

@@ -5,6 +5,7 @@
 #pragma once
 
 #include <memory>
+#include <string_view>
 
 #include "wpi/hal/SimDevice.hpp"
 #include "wpi/telemetry/TelemetryLoggable.hpp"

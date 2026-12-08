@@ -4,8 +4,17 @@
 
 #include "wpi/hardware/imu/OnboardIMU.hpp"
 
+#include <cstdint>
+
 #include "wpi/hal/IMU.h"
+#include "wpi/hal/IMUTypes.h"
+#include "wpi/math/geometry/Quaternion.hpp"
+#include "wpi/math/geometry/Rotation2d.hpp"
+#include "wpi/math/geometry/Rotation3d.hpp"
 #include "wpi/system/Errors.hpp"
+#include "wpi/units/acceleration.hpp"
+#include "wpi/units/angle.hpp"
+#include "wpi/units/angular_velocity.hpp"
 
 using namespace wpi;
 

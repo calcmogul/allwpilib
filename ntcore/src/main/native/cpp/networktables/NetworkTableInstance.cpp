@@ -6,7 +6,9 @@
 
 #include <format>
 #include <memory>
+#include <span>
 #include <string>
+#include <string_view>
 #include <utility>
 #include <vector>
 
@@ -19,9 +21,13 @@
 #include "wpi/nt/IntegerArrayTopic.hpp"
 #include "wpi/nt/IntegerTopic.hpp"
 #include "wpi/nt/MultiSubscriber.hpp"
+#include "wpi/nt/NetworkTable.hpp"
+#include "wpi/nt/NetworkTableEntry.hpp"
 #include "wpi/nt/RawTopic.hpp"
 #include "wpi/nt/StringArrayTopic.hpp"
 #include "wpi/nt/StringTopic.hpp"
+#include "wpi/nt/ntcore_c.h"
+#include "wpi/nt/ntcore_cpp.hpp"
 #include "wpi/util/print.hpp"
 
 using namespace wpi::nt;

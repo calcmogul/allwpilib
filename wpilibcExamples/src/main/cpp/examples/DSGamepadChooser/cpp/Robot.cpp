@@ -7,6 +7,8 @@
 #include "opmode/BalanceAuto.hpp"
 #include "opmode/DoNothingTeleop.hpp"
 #include "opmode/ScoreAuto.hpp"
+#include "wpi/framework/OpModeRobot.hpp"
+#include "wpi/framework/RobotBase.hpp"
 
 Robot::Robot() {
   AddOpMode<DoNothingTeleop>(wpi::RobotMode::TELEOPERATED, "Do Nothing Teleop");

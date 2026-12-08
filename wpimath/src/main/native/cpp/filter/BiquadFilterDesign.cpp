@@ -11,6 +11,7 @@
 #include "internal/AnalogPrototypes.hpp"
 #include "internal/BilinearTransform.hpp"
 #include "wpi/math/filter/BiquadFilter.hpp"
+#include "wpi/units/frequency.hpp"
 
 // Public design factories. Each classical-IIR factory (Butterworth,
 // Chebyshev I/II, Elliptic) drives the same three-step pipeline that

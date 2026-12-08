@@ -5,9 +5,15 @@
 #include "wpi/hardware/led/AddressableLED.hpp"
 
 #include <algorithm>
+#include <cstddef>
+#include <cstdint>
+#include <initializer_list>
+#include <span>
 
 #include "wpi/hal/AddressableLED.h"
+#include "wpi/hal/AddressableLEDTypes.h"
 #include "wpi/system/Errors.hpp"
+#include "wpi/util/Color.hpp"
 #include "wpi/util/StackTrace.hpp"
 #include "wpi/util/UsageReporting.hpp"
 

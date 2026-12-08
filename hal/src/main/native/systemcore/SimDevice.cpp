@@ -4,6 +4,11 @@
 
 #include "wpi/hal/SimDevice.hpp"
 
+#include <cstdint>
+
+#include "wpi/hal/Types.h"
+#include "wpi/hal/Value.h"
+
 extern "C" {
 
 HAL_SimDeviceHandle HAL_CreateSimDevice(const char* name) {

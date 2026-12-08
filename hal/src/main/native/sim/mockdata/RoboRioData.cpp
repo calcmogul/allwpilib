@@ -2,9 +2,18 @@
 // Open Source Software; you can modify and/or share it under the terms of
 // the WPILib BSD license file in the root directory of this project.
 
+#include "wpi/hal/simulation/RoboRioData.h"
+
+#include <cstdint>
+#include <mutex>
 #include <string>
+#include <string_view>
 
 #include "RoboRioDataInternal.hpp"
+#include "wpi/hal/Types.h"
+#include "wpi/hal/simulation/NotifyListener.h"
+#include "wpi/hal/simulation/SimDataValue.hpp"
+#include "wpi/util/string.h"
 #include "wpi/util/string.hpp"
 
 using namespace wpi::hal;

@@ -4,8 +4,14 @@
 
 #include "WebSocketSerializer.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <cstring>
+#include <mutex>
 #include <random>
+#include <span>
 
+#include "wpi/net/WebSocket.hpp"
 #include "wpi/util/mutex.hpp"
 
 using namespace wpi::net::detail;

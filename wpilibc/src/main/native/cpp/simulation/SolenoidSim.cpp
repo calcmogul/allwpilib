@@ -8,6 +8,9 @@
 #include <utility>
 
 #include "wpi/hardware/pneumatic/PneumaticsBase.hpp"
+#include "wpi/hardware/pneumatic/PneumaticsModuleType.hpp"
+#include "wpi/simulation/CallbackStore.hpp"
+#include "wpi/simulation/PneumaticsBaseSim.hpp"
 
 using namespace wpi;
 using namespace wpi::sim;

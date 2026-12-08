@@ -6,7 +6,11 @@
 
 #include <atomic>
 #include <memory>
+#include <mutex>
+#include <stdexcept>
 #include <utility>
+
+#include "wpi/util/mutex.hpp"
 
 using namespace wpi::util;
 

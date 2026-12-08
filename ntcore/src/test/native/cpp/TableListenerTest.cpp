@@ -3,17 +3,27 @@
 // the WPILib BSD license file in the root directory of this project.
 
 #include <atomic>
+#include <chrono>
+#include <format>
 #include <memory>
+#include <mutex>
 #include <string>
+#include <thread>
 #include <vector>
 
 #include "InstanceImpl.hpp"
+#include "Log.hpp"
+#include "wpi/nt/NetworkTable.hpp"
+#include "wpi/nt/ntcore_c.h"
+#include "wpi/util/Synchronization.h"
+#include "wpi/util/Synchronization.hpp"
+#include "wpi/util/mutex.hpp"
 #undef INFO
 #undef WARN
 
+#include <catch2/catch_message.hpp>
 #include <catch2/catch_test_macros.hpp>
 #include <catch2/matchers/catch_matchers.hpp>
-#include <catch2/matchers/catch_matchers_templated.hpp>
 
 #include "Handle.hpp"
 #include "wpi/nt/DoubleTopic.hpp"

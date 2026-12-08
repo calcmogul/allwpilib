@@ -13,6 +13,7 @@
 
 #include "PubSubOptions.hpp"
 #include "server/Constants.hpp"
+#include "wpi/nt/ntcore_cpp.hpp"
 
 namespace wpi::nt::server {
 

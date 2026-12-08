@@ -5,12 +5,18 @@
 #include "wpi/hal/cpp/MrcLibDs.hpp"
 
 #include <algorithm>
+#include <cstdint>
 #include <cstring>
 #include <exception>
 #include <format>
+#include <mutex>
 #include <span>
+#include <type_traits>
 #include <utility>
 #include <vector>
+
+#include <mrclib/MrcLibTypes.h>
+#include <mrclib/MrcString.h>
 
 #include "mrclib/ApiVersion.h"
 #include "mrclib/Console.h"
@@ -18,13 +24,15 @@
 #include "mrclib/DsComms.hpp"
 #include "mrclib/DsCommsControl.h"
 #include "mrclib/MrcLib.h"
-#include "mrclib/MrcString.hpp"
 #include "wpi/hal/DashboardOpMode.hpp"
+#include "wpi/hal/DriverStationTypes.h"
 #include "wpi/hal/Errors.h"
 #include "wpi/hal/cpp/MrcLibAlert.hpp"
 #include "wpi/util/EventVector.hpp"
+#include "wpi/util/Synchronization.h"
 #include "wpi/util/mutex.hpp"
 #include "wpi/util/print.hpp"
+#include "wpi/util/string.h"
 
 using namespace wpi::hal;
 

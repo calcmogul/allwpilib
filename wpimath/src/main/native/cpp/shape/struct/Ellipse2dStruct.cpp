@@ -4,6 +4,14 @@
 
 #include "wpi/math/shape/struct/Ellipse2dStruct.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
+
+#include "wpi/math/geometry/Pose2d.hpp"
+#include "wpi/math/shape/Ellipse2d.hpp"
+#include "wpi/util/struct/Struct.hpp"
+
 namespace {
 constexpr size_t CENTER_OFF = 0;
 constexpr size_t X_SEMI_AXIS_OFF =

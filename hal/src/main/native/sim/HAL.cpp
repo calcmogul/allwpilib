@@ -4,8 +4,11 @@
 
 #include "wpi/hal/HAL.h"
 
-#include <cstdio>
-#include <cstring>
+#include <stdio.h>
+
+#include <atomic>
+#include <cstdint>
+#include <mutex>
 #include <utility>
 #include <vector>
 
@@ -22,15 +25,18 @@ NtQueryTimerResolution(PULONG MinimumResolution, PULONG MaximumResolution,
 
 #include "HALInitializer.hpp"
 #include "MockHooksInternal.hpp"
-#include "mockdata/RoboRioDataInternal.hpp"
+#include "mockdata/RoboRioDataInternal.hpp"  // IWYU pragma: export
 #include "wpi/hal/CAN.h"
 #include "wpi/hal/Errors.h"
 #include "wpi/hal/Extensions.h"
+#include "wpi/hal/Types.h"
 #include "wpi/hal/simulation/DriverStationData.h"
 #include "wpi/hal/simulation/MockHooks.h"
+#include "wpi/hal/simulation/RoboRioData.h"
 #include "wpi/hal/simulation/SimCallbackRegistry.hpp"
 #include "wpi/util/mutex.hpp"
 #include "wpi/util/spinlock.hpp"
+#include "wpi/util/string.h"
 
 using namespace wpi::hal;
 

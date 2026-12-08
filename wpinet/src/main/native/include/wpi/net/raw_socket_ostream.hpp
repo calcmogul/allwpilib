@@ -4,6 +4,9 @@
 
 #pragma once
 
+#include <cstddef>
+#include <cstdint>
+
 #include "wpi/util/raw_ostream.hpp"
 
 namespace wpi::net {

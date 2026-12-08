@@ -8,6 +8,8 @@
 #include <utility>
 #include <vector>
 
+#include "wpi/commands2/Command.hpp"
+#include "wpi/system/Errors.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"
 
 using namespace wpi::cmd;

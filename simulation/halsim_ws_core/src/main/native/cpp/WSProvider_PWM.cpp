@@ -4,8 +4,13 @@
 
 #include "wpi/halsim/ws_core/WSProvider_PWM.hpp"
 
+#include <cstdint>
+
 #include "wpi/hal/Ports.h"
+#include "wpi/hal/Value.h"
 #include "wpi/hal/simulation/PWMData.h"
+#include "wpi/halsim/ws_core/WSHalProviders.hpp"
+#include "wpi/util/json.hpp"
 
 #define REGISTER(halsim, jsonid, ctype, haltype)                         \
   HALSIM_RegisterPWM##halsim##Callback(                                  \

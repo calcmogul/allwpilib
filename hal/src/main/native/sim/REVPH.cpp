@@ -4,6 +4,8 @@
 
 #include "wpi/hal/REVPH.h"
 
+#include <cstdint>
+#include <mutex>
 #include <string>
 
 #include "HALInitializer.hpp"
@@ -11,7 +13,10 @@
 #include "mockdata/REVPHDataInternal.hpp"
 #include "wpi/hal/ErrorHandling.hpp"
 #include "wpi/hal/Errors.h"
+#include "wpi/hal/Types.h"
+#include "wpi/hal/handles/HandlesInternal.hpp"
 #include "wpi/hal/handles/IndexedHandleResource.hpp"
+#include "wpi/util/mutex.hpp"
 
 using namespace wpi::hal;
 

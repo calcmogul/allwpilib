@@ -4,13 +4,24 @@
 
 #include "Drivetrain.hpp"
 
+#include <array>
 #include <numbers>
 #include <vector>
 
+#include "wpi/math/geometry/Pose2d.hpp"
+#include "wpi/math/geometry/Pose3d.hpp"
+#include "wpi/math/geometry/Transform3d.hpp"
+#include "wpi/math/geometry/Translation3d.hpp"
+#include "wpi/math/kinematics/DifferentialDriveWheelVelocities.hpp"
 #include "wpi/math/util/ComputerVisionUtil.hpp"
+#include "wpi/nt/DoubleArrayTopic.hpp"
+#include "wpi/simulation/DifferentialDrivetrainSim.hpp"
 #include "wpi/system/RobotController.hpp"
 #include "wpi/system/Timer.hpp"
 #include "wpi/telemetry/Telemetry.hpp"
+#include "wpi/units/angular_velocity.hpp"
+#include "wpi/units/time.hpp"
+#include "wpi/units/velocity.hpp"
 
 Drivetrain::Drivetrain() {
   leftLeader.AddFollower(leftFollower);

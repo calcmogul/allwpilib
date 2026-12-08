@@ -6,7 +6,8 @@
 
 #include <numbers>
 
-#include "Constants.hpp"
+#include "Constants.hpp"  // IWYU pragma: keep
+#include "wpi/units/angle.hpp"
 
 using namespace DriveConstants;
 

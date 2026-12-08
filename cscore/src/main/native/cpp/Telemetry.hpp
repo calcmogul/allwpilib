@@ -4,6 +4,8 @@
 
 #pragma once
 
+#include <cstdint>
+
 #include "wpi/cs/cscore_c.h"
 #include "wpi/util/SafeThread.hpp"
 

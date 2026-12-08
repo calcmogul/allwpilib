@@ -4,7 +4,10 @@
 
 #include "wpi/framework/TimesliceRobot.hpp"
 
+#include <functional>
+
 #include "wpi/system/Errors.hpp"
+#include "wpi/units/time.hpp"
 
 using namespace wpi;
 

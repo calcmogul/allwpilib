@@ -6,7 +6,9 @@
 
 #include "Constants.hpp"
 #include "wpi/drivers/motor/PWMSparkMax.hpp"
+#include "wpi/hardware/bus/CANPort.hpp"
 #include "wpi/hardware/pneumatic/DoubleSolenoid.hpp"
+#include "wpi/hardware/pneumatic/PneumaticsModuleType.hpp"
 
 class Intake {
  public:

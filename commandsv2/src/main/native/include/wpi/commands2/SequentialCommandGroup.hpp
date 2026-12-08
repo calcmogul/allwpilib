@@ -9,14 +9,18 @@
 #pragma warning(disable : 4521)
 #endif
 
+#include <cstddef>
 #include <limits>
 #include <memory>
 #include <type_traits>
 #include <utility>
 #include <vector>
 
+#include "wpi/commands2/Command.hpp"
 #include "wpi/commands2/CommandHelper.hpp"
+#include "wpi/telemetry/TelemetryTable.hpp"
 #include "wpi/util/DecayedDerivedFrom.hpp"
+#include "wpi/util/SmallVector.hpp"
 
 namespace wpi::cmd {
 

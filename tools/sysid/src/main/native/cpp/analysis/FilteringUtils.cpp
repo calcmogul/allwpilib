@@ -5,18 +5,25 @@
 #include "wpi/sysid/analysis/FilteringUtils.hpp"
 
 #include <algorithm>
+#include <cmath>
+#include <cstddef>
 #include <format>
 #include <functional>
 #include <limits>
 #include <numbers>
 #include <numeric>
 #include <string>
+#include <string_view>
 #include <tuple>
 #include <vector>
 
 #include "wpi/math/filter/LinearFilter.hpp"
 #include "wpi/math/filter/MedianFilter.hpp"
+#include "wpi/sysid/analysis/AnalysisManager.hpp"
+#include "wpi/sysid/analysis/Storage.hpp"
+#include "wpi/units/time.hpp"
 #include "wpi/util/MathExtras.hpp"
+#include "wpi/util/StringMap.hpp"
 
 using namespace sysid;
 

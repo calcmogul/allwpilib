@@ -7,8 +7,10 @@
 #include <stdint.h>
 
 #include <format>
+#include <string_view>
 #include <utility>
 
+#include "wpi/nt/NetworkTableInstance.hpp"
 #include "wpi/util/Endian.hpp"
 
 // FIXME: use dynamic struct decoding

@@ -13,6 +13,7 @@ changes to the API. This is an advanced sample, and should only be used by users
 that want even more control over what code runs on their robot.
 */
 
+#include <stdint.h>
 #include <stdio.h>
 
 #include "wpi/hal/DIO.h"
@@ -20,6 +21,8 @@ that want even more control over what code runs on their robot.
 #include "wpi/hal/DriverStationTypes.h"
 #include "wpi/hal/HAL.h"
 #include "wpi/hal/PWM.h"
+#include "wpi/hal/Types.h"
+#include "wpi/util/Synchronization.h"
 
 HAL_RobotMode getDSMode(void) {
   // Get Robot State

@@ -4,8 +4,11 @@
 
 #include "wpi/system/Errors.hpp"
 
+#include <cstdint>
 #include <format>
 #include <iterator>
+#include <memory>
+#include <stdexcept>
 #include <string>
 #include <utility>
 #include <vector>

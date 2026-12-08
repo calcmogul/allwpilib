@@ -4,8 +4,12 @@
 
 #include "wpi/telemetry/TelemetryTable.hpp"
 
+#include <cstdint>
 #include <format>
+#include <mutex>
+#include <span>
 #include <string>
+#include <string_view>
 #include <utility>
 
 #include "wpi/telemetry/TelemetryEntry.hpp"

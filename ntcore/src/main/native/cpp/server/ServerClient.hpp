@@ -6,6 +6,7 @@
 
 #include <stdint.h>
 
+#include <cstddef>
 #include <memory>
 #include <optional>
 #include <span>
@@ -17,6 +18,8 @@
 #include "server/Functions.hpp"
 #include "server/ServerPublisher.hpp"
 #include "server/ServerSubscriber.hpp"
+#include "wpi/nt/NetworkTableValue.hpp"
+#include "wpi/util/DenseMap.hpp"
 
 namespace wpi::util {
 class json;

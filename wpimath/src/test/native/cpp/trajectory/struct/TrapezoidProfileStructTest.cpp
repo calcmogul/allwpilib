@@ -14,6 +14,7 @@
 
 #include "wpi/math/trajectory/TrapezoidProfile.hpp"
 #include "wpi/units/length.hpp"
+#include "wpi/util/struct/Struct.hpp"
 
 using namespace wpi::math;
 

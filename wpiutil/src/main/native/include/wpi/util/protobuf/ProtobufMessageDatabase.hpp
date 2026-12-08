@@ -4,10 +4,12 @@
 
 #pragma once
 
+#include <cstdint>
 #include <span>
 #include <utility>
 
 #include <upb/mem/arena.h>
+#include <upb/message/message.h>
 #include <upb/reflection/def.h>
 
 namespace wpi::util {

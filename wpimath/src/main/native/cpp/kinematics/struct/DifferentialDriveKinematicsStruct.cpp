@@ -4,6 +4,13 @@
 
 #include "wpi/math/kinematics/struct/DifferentialDriveKinematicsStruct.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
+
+#include "wpi/math/kinematics/DifferentialDriveKinematics.hpp"
+#include "wpi/util/struct/Struct.hpp"
+
 namespace {
 constexpr size_t TRACKWIDTH_OFF = 0;
 }  // namespace

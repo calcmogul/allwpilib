@@ -4,6 +4,8 @@
 
 #include "wpi/glass/support/EnumSetting.hpp"
 
+#include <cstddef>
+#include <initializer_list>
 #include <string>
 
 #include <imgui.h>

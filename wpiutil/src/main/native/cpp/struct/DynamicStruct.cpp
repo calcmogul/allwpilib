@@ -5,8 +5,13 @@
 #include "wpi/util/struct/DynamicStruct.hpp"
 
 #include <algorithm>
+#include <cassert>
+#include <cstddef>
+#include <cstdint>
 #include <format>
+#include <span>
 #include <string>
+#include <string_view>
 #include <utility>
 
 #include "wpi/util/Endian.hpp"

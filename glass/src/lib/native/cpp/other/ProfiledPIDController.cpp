@@ -4,6 +4,8 @@
 
 #include "wpi/glass/other/ProfiledPIDController.hpp"
 
+#include <functional>
+
 #include <imgui.h>
 
 #include "wpi/glass/DataSource.hpp"

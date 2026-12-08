@@ -4,6 +4,13 @@
 
 #include "wpi/math/geometry/struct/Translation3dStruct.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
+
+#include "wpi/math/geometry/Translation3d.hpp"
+#include "wpi/util/struct/Struct.hpp"
+
 namespace {
 constexpr size_t X_OFF = 0;
 constexpr size_t Y_OFF = X_OFF + 8;

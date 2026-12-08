@@ -15,7 +15,6 @@
 #include "wpi/math/kinematics/MecanumDriveWheelPositions.hpp"
 #include "wpi/math/kinematics/MecanumDriveWheelVelocities.hpp"
 #include "wpi/math/linalg/EigenCore.hpp"
-#include "wpi/math/util/MathShared.hpp"
 #include "wpi/util/SymbolExports.hpp"
 #include "wpi/util/UsageReporting.hpp"
 

@@ -5,12 +5,16 @@
 #include "wpi/internal/PeriodicPriorityQueue.hpp"
 
 #include <atomic>
+#include <chrono>
 #include <cstdint>
+#include <functional>
 #include <utility>
 
 #include "wpi/hal/Notifier.h"
+#include "wpi/hal/Types.h"
 #include "wpi/system/Errors.hpp"
 #include "wpi/system/RobotController.hpp"
+#include "wpi/units/time.hpp"
 #include "wpi/util/Synchronization.h"
 
 using namespace wpi::internal;

@@ -4,7 +4,7 @@
 
 #pragma once
 
-#include "wpi/glass/DataSource.hpp"
+#include "wpi/glass/DataSource.hpp"  // IWYU pragma: keep
 
 #define HALSIMGUI_DATASOURCE(cbname, id, TYPE, Type, vtype)                   \
   class cbname##Source : public ::wpi::glass::Type##Source {                  \

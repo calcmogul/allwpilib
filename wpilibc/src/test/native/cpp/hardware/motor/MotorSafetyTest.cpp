@@ -8,13 +8,17 @@
 
 #include <chrono>
 #include <condition_variable>
+#include <mutex>
 #include <string>
 #include <thread>
 
 #include <catch2/catch_test_macros.hpp>
 
+#include "wpi/hal/DriverStationTypes.h"
 #include "wpi/hal/cpp/MrcLibDs.hpp"
+#include "wpi/util/Synchronization.h"
 #include "wpi/util/mutex.hpp"
+#include "wpi/util/string.h"
 
 namespace wpi::impl {
 void ResetMotorSafety();

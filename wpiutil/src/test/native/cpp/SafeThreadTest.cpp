@@ -4,7 +4,6 @@
 
 #include "wpi/util/SafeThread.hpp"
 
-#include <chrono>
 #include <future>
 #include <memory>
 #include <semaphore>

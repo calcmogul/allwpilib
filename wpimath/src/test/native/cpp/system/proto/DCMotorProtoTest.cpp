@@ -2,10 +2,17 @@
 // Open Source Software; you can modify and/or share it under the terms of
 // the WPILib BSD license file in the root directory of this project.
 
+#include <cstdint>
+
 #include <catch2/catch_test_macros.hpp>
 
 #include "wpi/math/system/DCMotor.hpp"
+#include "wpi/units/angular_velocity.hpp"
+#include "wpi/units/current.hpp"
+#include "wpi/units/torque.hpp"
+#include "wpi/units/voltage.hpp"
 #include "wpi/util/SmallVector.hpp"
+#include "wpi/util/protobuf/Protobuf.hpp"
 
 using namespace wpi::math;
 

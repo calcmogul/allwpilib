@@ -35,6 +35,7 @@
 
 #include <catch2/catch_test_macros.hpp>
 
+#include "wpi/net/uv/Error.hpp"
 #include "wpi/net/uv/Loop.hpp"
 #include "wpi/net/uv/Prepare.hpp"
 #include "wpi/util/mutex.hpp"

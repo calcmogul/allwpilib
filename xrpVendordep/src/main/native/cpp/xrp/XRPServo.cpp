@@ -4,6 +4,7 @@
 
 #include "wpi/xrp/XRPServo.hpp"
 
+#include <algorithm>
 #include <map>
 #include <numbers>
 #include <set>

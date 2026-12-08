@@ -9,6 +9,7 @@
 #include <catch2/catch_test_macros.hpp>
 
 #include "wpi/util/UsageReporting.hpp"
+#include "wpi/util/string.h"
 #include "wpi/util/string.hpp"
 
 namespace {

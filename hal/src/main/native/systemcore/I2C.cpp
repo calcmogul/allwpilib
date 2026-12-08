@@ -10,13 +10,17 @@
 #include <sys/ioctl.h>
 #include <unistd.h>
 
+#include <cerrno>
+#include <cstdint>
 #include <cstring>
 #include <format>
+#include <mutex>
 
 #include "HALInitializer.hpp"
 #include "PortsInternal.hpp"
 #include "wpi/hal/ErrorHandling.hpp"
 #include "wpi/hal/Errors.h"
+#include "wpi/hal/I2CTypes.h"
 #include "wpi/util/mutex.hpp"
 #include "wpi/util/print.hpp"
 

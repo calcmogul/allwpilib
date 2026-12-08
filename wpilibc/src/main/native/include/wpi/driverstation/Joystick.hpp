@@ -8,6 +8,7 @@
 
 #include "wpi/driverstation/GenericHID.hpp"
 #include "wpi/driverstation/HIDDevice.hpp"
+#include "wpi/driverstation/POVDirection.hpp"
 #include "wpi/units/angle.hpp"
 
 namespace wpi {

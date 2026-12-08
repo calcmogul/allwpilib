@@ -4,8 +4,12 @@
 
 #include "wpi/commands2/CommandScheduler.hpp"
 
+#include <cstdint>
 #include <cstdio>
+#include <initializer_list>
 #include <memory>
+#include <optional>
+#include <span>
 #include <string>
 #include <utility>
 #include <vector>
@@ -13,12 +17,15 @@
 #include "wpi/commands2/CommandPtr.hpp"
 #include "wpi/commands2/Subsystem.hpp"
 #include "wpi/driverstation/RobotState.hpp"
+#include "wpi/event/EventLoop.hpp"
 #include "wpi/framework/RobotBase.hpp"
 #include "wpi/framework/TimedRobot.hpp"
+#include "wpi/system/Errors.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"
 #include "wpi/tunables/TunableConfig.hpp"
 #include "wpi/tunables/TunableTable.hpp"
 #include "wpi/util/DenseMap.hpp"
+#include "wpi/util/SmallSet.hpp"
 #include "wpi/util/SmallVector.hpp"
 #include "wpi/util/UsageReporting.hpp"
 

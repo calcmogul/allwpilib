@@ -5,6 +5,7 @@
 #include "wpi/commands2/SubsystemBase.hpp"
 
 #include <string>
+#include <string_view>
 
 #include "wpi/commands2/Command.hpp"
 #include "wpi/commands2/CommandScheduler.hpp"

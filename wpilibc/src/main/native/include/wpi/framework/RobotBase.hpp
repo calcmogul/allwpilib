@@ -4,8 +4,10 @@
 
 #pragma once
 
-#include <chrono>
+#include <cstdint>
+#include <exception>
 #include <memory>
+#include <mutex>
 #include <string>
 #include <thread>
 
@@ -13,8 +15,8 @@
 #include "wpi/hal/HAL.h"
 #include "wpi/hal/Main.h"
 #include "wpi/nt/IntegerTopic.hpp"
-#include "wpi/nt/NetworkTable.hpp"
 #include "wpi/nt/StringTopic.hpp"
+#include "wpi/nt/ntcore_c.h"
 #include "wpi/system/Errors.hpp"
 #include "wpi/system/RuntimeType.hpp"
 #include "wpi/util/RuntimeCheck.h"

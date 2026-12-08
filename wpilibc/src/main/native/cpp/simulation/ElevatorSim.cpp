@@ -4,10 +4,25 @@
 
 #include "wpi/simulation/ElevatorSim.hpp"
 
+#include <algorithm>
+#include <array>
+#include <concepts>
+
+#include "wpi/math/system/DCMotor.hpp"
+#include "wpi/math/system/LinearSystem.hpp"
 #include "wpi/math/system/Models.hpp"
 #include "wpi/math/system/NumericalIntegration.hpp"
+#include "wpi/simulation/LinearSystemSim.hpp"
 #include "wpi/system/RobotController.hpp"
-#include "wpi/util/MathExtras.hpp"
+#include "wpi/units/angle.hpp"
+#include "wpi/units/angular_velocity.hpp"
+#include "wpi/units/base.hpp"
+#include "wpi/units/current.hpp"
+#include "wpi/units/length.hpp"
+#include "wpi/units/mass.hpp"
+#include "wpi/units/time.hpp"
+#include "wpi/units/velocity.hpp"
+#include "wpi/units/voltage.hpp"
 
 using namespace wpi;
 using namespace wpi::sim;

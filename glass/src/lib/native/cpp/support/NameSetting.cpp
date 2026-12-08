@@ -4,7 +4,9 @@
 
 #include "wpi/glass/support/NameSetting.hpp"
 
-#include <imgui_internal.h>
+#include <cstddef>
+
+#include <imgui.h>
 #include <imgui_stdlib.h>
 
 #include "wpi/util/StringExtras.hpp"

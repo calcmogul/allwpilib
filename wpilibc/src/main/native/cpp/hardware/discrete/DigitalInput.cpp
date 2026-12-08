@@ -4,12 +4,13 @@
 
 #include "wpi/hardware/discrete/DigitalInput.hpp"
 
+#include <cstdint>
 #include <string>
 
 #include "wpi/hal/DIO.h"
+#include "wpi/hal/Types.h"
 #include "wpi/system/Errors.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"
-#include "wpi/util/SensorUtil.hpp"
 #include "wpi/util/StackTrace.hpp"
 #include "wpi/util/UsageReporting.hpp"
 

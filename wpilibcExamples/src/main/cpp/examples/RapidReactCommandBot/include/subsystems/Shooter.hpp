@@ -4,8 +4,6 @@
 
 #pragma once
 
-#include <functional>
-
 #include "Constants.hpp"
 #include "wpi/commands2/CommandPtr.hpp"
 #include "wpi/commands2/SubsystemBase.hpp"

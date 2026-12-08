@@ -4,11 +4,15 @@
 
 #include "wpi/glass/Context.hpp"
 
+#include <cstddef>
+#include <cstdint>
 #include <filesystem>
 #include <format>
+#include <functional>
 #include <memory>
 #include <string>
 #include <string_view>
+#include <tuple>
 #include <utility>
 
 #include <imgui.h>

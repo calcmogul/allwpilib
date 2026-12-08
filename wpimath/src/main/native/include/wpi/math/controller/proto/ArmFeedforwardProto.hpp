@@ -4,7 +4,8 @@
 
 #pragma once
 
-#include "pb.h"
+#include <optional>
+
 #include "wpi/math/controller/ArmFeedforward.hpp"
 #include "wpi/math/protobuf/controller.npb.h"
 #include "wpi/util/SymbolExports.hpp"

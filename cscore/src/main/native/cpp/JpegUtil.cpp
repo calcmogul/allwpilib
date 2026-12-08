@@ -4,7 +4,9 @@
 
 #include "JpegUtil.hpp"
 
+#include <cstddef>
 #include <string>
+#include <string_view>
 
 #include "wpi/util/StringExtras.hpp"
 #include "wpi/util/raw_istream.hpp"

@@ -5,9 +5,12 @@
 #pragma once
 
 #include <chrono>
+#include <cmath>
 #include <numbers>
 
 #include <benchmark/benchmark.h>
+#include <sleipnir/autodiff/variable.hpp>
+#include <sleipnir/autodiff/variable_matrix.hpp>
 #include <sleipnir/optimization/problem.hpp>
 
 #include "wpi/math/system/NumericalIntegration.hpp"

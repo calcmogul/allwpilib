@@ -4,12 +4,16 @@
 
 #include <jni.h>
 
+#include <cstdint>
 #include <memory>
 
 #include "CallbackStore.hpp"
 #include "ConstBufferCallbackStore.hpp"
 #include "org_wpilib_hardware_hal_simulation_AddressableLEDDataJNI.h"
+#include "wpi/hal/AddressableLEDTypes.h"
 #include "wpi/hal/simulation/AddressableLEDData.h"
+#include "wpi/hal/simulation/NotifyListener.h"
+#include "wpi/util/jni_util.hpp"
 
 static_assert(sizeof(jbyte) * 3 == sizeof(HAL_AddressableLEDData));
 

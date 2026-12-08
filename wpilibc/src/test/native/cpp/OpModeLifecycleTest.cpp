@@ -3,20 +3,23 @@
 // the WPILib BSD license file in the root directory of this project.
 
 #include <atomic>
+#include <cstdint>
 #include <memory>
 #include <string_view>
 #include <thread>
 #include <vector>
 
 #include <catch2/catch_test_macros.hpp>
-#include <catch2/matchers/catch_matchers_floating_point.hpp>
 
 #include "wpi/driverstation/RobotState.hpp"
 #include "wpi/framework/OpModeRobot.hpp"
 #include "wpi/hal/DriverStationTypes.h"
+#include "wpi/internal/PeriodicPriorityQueue.hpp"
+#include "wpi/nt/ntcore_cpp.hpp"
+#include "wpi/opmode/OpMode.hpp"
 #include "wpi/simulation/DriverStationSim.hpp"
 #include "wpi/simulation/SimHooks.hpp"
-#include "wpi/util/string.hpp"
+#include "wpi/units/time.hpp"
 
 using namespace wpi::units;
 

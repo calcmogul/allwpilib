@@ -14,6 +14,7 @@
 #include <utility>
 #include <vector>
 
+#include <catch2/catch_message.hpp>
 #include <catch2/catch_test_macros.hpp>
 
 #include "../MockLogger.hpp"
@@ -21,7 +22,10 @@
 #include "net/Message.hpp"
 #include "net/WireConnection.hpp"
 #include "net/WireDecoder.hpp"
+#include "net/WireEncoder.hpp"
 #include "wpi/nt/NetworkTableValue.hpp"
+#include "wpi/util/function_ref.hpp"
+#include "wpi/util/json.hpp"
 #include "wpi/util/raw_ostream.hpp"
 
 namespace wpi::nt::net {

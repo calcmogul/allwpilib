@@ -8,7 +8,9 @@
 #include <cmath>
 #include <cstdio>
 #include <exception>
+#include <filesystem>
 #include <memory>
+#include <span>
 #include <string>
 #include <string_view>
 #include <utility>
@@ -18,6 +20,7 @@
 #include <imgui_internal.h>
 #include <imgui_stdlib.h>
 
+#include "wpi/fields/Field.hpp"
 #include "wpi/fields/field_images.hpp"
 #include "wpi/fields/fields.hpp"
 #include "wpi/glass/Context.hpp"

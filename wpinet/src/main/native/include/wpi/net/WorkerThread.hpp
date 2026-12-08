@@ -4,13 +4,17 @@
 
 #pragma once
 
+#include <cstdint>
 #include <functional>
 #include <memory>
+#include <mutex>
 #include <tuple>
 #include <utility>
 #include <vector>
 
 #include "wpi/net/uv/Async.hpp"
+#include "wpi/net/uv/Handle.hpp"
+#include "wpi/net/uv/Loop.hpp"
 #include "wpi/util/SafeThread.hpp"
 #include "wpi/util/future.hpp"
 

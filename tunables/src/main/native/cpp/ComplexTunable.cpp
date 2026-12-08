@@ -4,6 +4,8 @@
 
 #include "wpi/tunables/ComplexTunable.hpp"
 
+#include <string_view>
+
 #include "wpi/tunables/TunableRegistry.hpp"
 
 using namespace wpi;

@@ -11,12 +11,17 @@
 #include <cstdio>
 #include <format>
 #include <memory>
+#include <mutex>
 #include <string>
+#include <string_view>
 #include <vector>
 
+#include "wpi/util/Alert.h"
+#include "wpi/util/Handle.h"
 #include "wpi/util/UidVector.hpp"
 #include "wpi/util/mutex.hpp"
 #include "wpi/util/print.hpp"
+#include "wpi/util/string.h"
 #include "wpi/util/string.hpp"
 #include "wpi/util/timestamp.hpp"
 

@@ -5,8 +5,12 @@
 #include "wpi/hal/DashboardOpMode.hpp"
 
 #include <atomic>
+#include <cstdint>
 #include <format>
+#include <mutex>
+#include <span>
 #include <string>
+#include <string_view>
 #include <vector>
 
 #include "wpi/hal/DriverStationTypes.h"
@@ -14,6 +18,7 @@
 #include "wpi/nt/NetworkTableListener.hpp"
 #include "wpi/nt/StringArrayTopic.hpp"
 #include "wpi/nt/StringTopic.hpp"
+#include "wpi/nt/ntcore_c.h"
 #include "wpi/nt/ntcore_cpp.hpp"
 #include "wpi/util/StringMap.hpp"
 #include "wpi/util/mutex.hpp"

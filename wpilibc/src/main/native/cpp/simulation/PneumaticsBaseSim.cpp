@@ -6,6 +6,7 @@
 
 #include <memory>
 
+#include "wpi/hardware/pneumatic/PneumaticsBase.hpp"
 #include "wpi/hardware/pneumatic/PneumaticsModuleType.hpp"
 #include "wpi/simulation/CTREPCMSim.hpp"
 #include "wpi/simulation/REVPHSim.hpp"

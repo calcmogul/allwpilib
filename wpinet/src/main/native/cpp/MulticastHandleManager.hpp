@@ -4,12 +4,14 @@
 
 #pragma once
 
+#include <cstddef>
 #include <memory>
 
 #include "wpi/net/MulticastServiceAnnouncer.hpp"
 #include "wpi/net/MulticastServiceResolver.hpp"
 #include "wpi/util/DenseMap.hpp"
 #include "wpi/util/UidVector.hpp"
+#include "wpi/util/mutex.hpp"
 
 namespace wpi::net {
 

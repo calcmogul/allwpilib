@@ -14,6 +14,7 @@
 #include "wpi/net/WebSocket.hpp"
 #include "wpi/net/WebSocketServer.hpp"
 #include "wpi/net/uv/Stream.hpp"
+#include "wpi/net/uv/Timer.hpp"
 #include "wpi/util/SmallVector.hpp"
 
 namespace wpi::net {

@@ -2,12 +2,18 @@
 // Open Source Software; you can modify and/or share it under the terms of
 // the WPILib BSD license file in the root directory of this project.
 
+#include "wpi/datalog/DataLog.hpp"
+
 #include <algorithm>
 #include <array>
 #include <chrono>
+#include <cstddef>
+#include <cstdint>
 #include <future>
 #include <memory>
+#include <span>
 #include <string>
+#include <string_view>
 #include <thread>
 #include <utility>
 #include <vector>
@@ -19,6 +25,7 @@
 #include "wpi/util/Logger.hpp"
 #include "wpi/util/MemoryBuffer.hpp"
 #include "wpi/util/raw_ostream.hpp"
+#include "wpi/util/struct/Struct.hpp"
 
 namespace {
 class PausingDataLog : public wpi::log::DataLog {

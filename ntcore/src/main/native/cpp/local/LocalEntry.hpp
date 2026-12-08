@@ -6,7 +6,9 @@
 
 #include "Handle.hpp"
 #include "local/LocalSubscriber.hpp"
-#include "wpi/util/Synchronization.h"
+#include "local/LocalTopic.hpp"
+#include "wpi/nt/ntcore_c.h"
+#include "wpi/util/Synchronization.hpp"
 
 namespace wpi::nt::local {
 

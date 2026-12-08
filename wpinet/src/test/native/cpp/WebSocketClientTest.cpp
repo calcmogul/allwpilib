@@ -6,17 +6,27 @@
 #include "wpi/net/WebSocket.hpp"
 // clang-format on
 
+#include <cstddef>
+#include <cstdint>
 #include <functional>
 #include <memory>
 #include <string>
+#include <string_view>
 #include <vector>
 
+#include <catch2/catch_message.hpp>
+#include <catch2/catch_test_macros.hpp>
 #include <catch2/generators/catch_generators.hpp>
+#include <llhttp.h>
 
 #include "WebSocketTest.hpp"
 #include "wpi/net/HttpParser.hpp"
 #include "wpi/net/raw_uv_ostream.hpp"
+#include "wpi/net/uv/Buffer.hpp"
+#include "wpi/net/uv/Error.hpp"
+#include "wpi/net/uv/Pipe.hpp"
 #include "wpi/util/Base64.hpp"
+#include "wpi/util/SmallVector.hpp"
 #include "wpi/util/StringExtras.hpp"
 #include "wpi/util/sha1.hpp"
 

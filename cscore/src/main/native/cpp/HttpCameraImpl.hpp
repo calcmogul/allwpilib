@@ -5,6 +5,7 @@
 #pragma once
 
 #include <atomic>
+#include <cstddef>
 #include <initializer_list>
 #include <memory>
 #include <span>
@@ -13,10 +14,13 @@
 #include <thread>
 #include <vector>
 
+#include "PropertyImpl.hpp"
 #include "SourceImpl.hpp"
 #include "wpi/cs/VideoMode.hpp"
 #include "wpi/cs/cscore_c.h"
 #include "wpi/net/HttpUtil.hpp"
+#include "wpi/util/Logger.hpp"
+#include "wpi/util/SmallVector.hpp"
 #include "wpi/util/StringMap.hpp"
 #include "wpi/util/condition_variable.hpp"
 #include "wpi/util/raw_istream.hpp"

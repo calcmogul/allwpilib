@@ -5,12 +5,18 @@
 #include "wpi/smartdashboard/Field2d.hpp"
 
 #include <memory>
+#include <mutex>
 #include <string>
+#include <string_view>
 #include <utility>
 #include <vector>
 
+#include "wpi/math/geometry/Rotation2d.hpp"
+#include "wpi/smartdashboard/FieldObject2d.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"
 #include "wpi/tunables/TunableRegistry.hpp"
+#include "wpi/tunables/TunableTable.hpp"
+#include "wpi/units/length.hpp"
 
 using namespace wpi;
 

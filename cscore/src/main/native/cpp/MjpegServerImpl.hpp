@@ -13,6 +13,7 @@
 
 #include "SinkImpl.hpp"
 #include "wpi/net/NetworkAcceptor.hpp"
+#include "wpi/util/Logger.hpp"
 #include "wpi/util/SafeThread.hpp"
 
 namespace wpi::cs {

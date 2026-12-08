@@ -4,7 +4,10 @@
 
 #pragma once
 
-#include <stdexcept>
+#include <cstddef>
+#include <optional>
+#include <span>
+#include <type_traits>
 
 #include "wpi/math/linalg/EigenCore.hpp"
 #include "wpi/math/protobuf/wpimath.npb.h"

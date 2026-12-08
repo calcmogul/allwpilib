@@ -7,6 +7,7 @@
 #include "wpi/commands2/Command.hpp"
 #include "wpi/commands2/CommandHelper.hpp"
 #include "wpi/system/Timer.hpp"
+#include "wpi/telemetry/TelemetryTable.hpp"
 #include "wpi/units/time.hpp"
 
 namespace wpi::cmd {

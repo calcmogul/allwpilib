@@ -6,13 +6,19 @@
 
 #include <algorithm>
 #include <bit>
+#include <cassert>
+#include <cstddef>
+#include <cstdint>
+#include <cstring>
 #include <span>
 
 #include "wpi/net/WebSocket.hpp"
 #include "wpi/net/raw_uv_ostream.hpp"
 #include "wpi/util/Endian.hpp"
 #include "wpi/util/Logger.hpp"
+#include "wpi/util/SmallVector.hpp"
 #include "wpi/util/SpanExtras.hpp"
+#include "wpi/util/function_ref.hpp"
 #include "wpi/util/raw_ostream.hpp"
 #include "wpi/util/timestamp.hpp"
 

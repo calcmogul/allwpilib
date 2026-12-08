@@ -4,6 +4,8 @@
 
 #include "subsystems/ExampleSubsystem.hpp"
 
+#include "wpi/commands2/CommandPtr.hpp"
+
 ExampleSubsystem::ExampleSubsystem() {
   // Implementation of subsystem constructor goes here.
 }

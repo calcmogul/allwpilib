@@ -4,9 +4,13 @@
 
 #include "wpi/commands2/Commands.hpp"
 
+#include <functional>
+#include <string_view>
 #include <utility>
 #include <vector>
 
+#include "wpi/commands2/Command.hpp"
+#include "wpi/commands2/CommandPtr.hpp"
 #include "wpi/commands2/ConditionalCommand.hpp"
 #include "wpi/commands2/DeferredCommand.hpp"
 #include "wpi/commands2/FunctionalCommand.hpp"
@@ -16,10 +20,12 @@
 #include "wpi/commands2/ParallelRaceGroup.hpp"
 #include "wpi/commands2/PrintCommand.hpp"
 #include "wpi/commands2/ProxyCommand.hpp"
+#include "wpi/commands2/Requirements.hpp"
 #include "wpi/commands2/RunCommand.hpp"
 #include "wpi/commands2/SequentialCommandGroup.hpp"
 #include "wpi/commands2/WaitCommand.hpp"
 #include "wpi/commands2/WaitUntilCommand.hpp"
+#include "wpi/units/time.hpp"
 #include "wpi/util/FunctionExtras.hpp"
 
 namespace wpi::cmd {

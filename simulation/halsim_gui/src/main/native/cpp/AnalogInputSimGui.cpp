@@ -4,16 +4,22 @@
 
 #include "AnalogInputSimGui.hpp"
 
+#include <cstdint>
 #include <memory>
 #include <vector>
 
+#include <imgui.h>
+
+#include "wpi/glass/Model.hpp"
 #include "wpi/glass/View.hpp"
+#include "wpi/glass/Window.hpp"
 #include "wpi/glass/hardware/AnalogInput.hpp"
 #include "wpi/hal/Ports.h"
 #include "wpi/hal/simulation/AnalogInData.h"
 #include "wpi/hal/simulation/SimDeviceData.h"
 #include "wpi/halsim/gui/HALDataSource.hpp"
 #include "wpi/halsim/gui/HALSimGui.hpp"
+#include "wpi/util/function_ref.hpp"
 
 using namespace halsimgui;
 

@@ -4,6 +4,8 @@
 
 #include "wpi/commands2/DeferredCommand.hpp"
 
+#include <catch2/catch_test_macros.hpp>
+
 #include "CommandTestBase.hpp"
 #include "wpi/commands2/Commands.hpp"
 #include "wpi/commands2/FunctionalCommand.hpp"

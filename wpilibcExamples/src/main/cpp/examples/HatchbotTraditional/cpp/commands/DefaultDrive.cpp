@@ -4,7 +4,10 @@
 
 #include "commands/DefaultDrive.hpp"
 
+#include <functional>
 #include <utility>
+
+#include "subsystems/DriveSubsystem.hpp"
 
 DefaultDrive::DefaultDrive(DriveSubsystem* subsystem,
                            std::function<double()> forward,

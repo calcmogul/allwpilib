@@ -4,6 +4,7 @@
 
 #include "ExampleSmartMotorController.hpp"
 #include "wpi/driverstation/Joystick.hpp"
+#include "wpi/framework/RobotBase.hpp"
 #include "wpi/framework/TimedRobot.hpp"
 #include "wpi/math/controller/SimpleMotorFeedforward.hpp"
 #include "wpi/math/trajectory/ExponentialProfile.hpp"

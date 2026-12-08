@@ -4,8 +4,8 @@
 
 #include "wpi/glass/support/ExtraGuiWidgets.hpp"
 
+#include <cstdint>
 #include <cstdio>
-#include <cstdlib>
 #include <cstring>
 
 #include <imgui.h>

@@ -4,6 +4,7 @@
 
 #pragma once
 
+#include <concepts>
 #include <string_view>
 #include <utility>
 

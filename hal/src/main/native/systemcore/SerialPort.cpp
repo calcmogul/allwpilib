@@ -6,19 +6,12 @@
 
 #include <fcntl.h>
 #include <sys/ioctl.h>
-#include <termios.h>
 #include <unistd.h>
 
-#include <cerrno>
-#include <chrono>
-#include <cstdio>
-#include <cstdlib>
-#include <cstring>
-#include <stdexcept>
-#include <string>
-#include <thread>
+#include <cstdint>
 
 #include "wpi/hal/Errors.h"
+#include "wpi/hal/Types.h"
 
 namespace wpi::hal::init {
 void InitializeSerialPort() {}

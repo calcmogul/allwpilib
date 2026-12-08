@@ -5,7 +5,9 @@
 #include "wpi/glass/networktables/NTGyro.hpp"
 
 #include <format>
+#include <string_view>
 
+#include "wpi/nt/NetworkTableInstance.hpp"
 #include "wpi/util/StringExtras.hpp"
 
 using namespace wpi::glass;

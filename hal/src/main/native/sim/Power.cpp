@@ -5,9 +5,11 @@
 #include "wpi/hal/Power.h"
 
 #include <cmath>
+#include <cstdint>
 #include <mutex>
 
 #include "mockdata/RoboRioDataInternal.hpp"
+#include "wpi/hal/Types.h"
 #if __has_include("mrclib/Systemcore.h")
 #include "mrclib/Systemcore.h"
 #define WPI_HAL_SIM_HAS_MRCLIB_SYSTEMCORE_H

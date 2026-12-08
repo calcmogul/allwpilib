@@ -8,9 +8,10 @@
 
 #include "wpi/glass/Context.hpp"
 #include "wpi/glass/Storage.hpp"
+#include "wpi/glass/View.hpp"
+#include "wpi/glass/Window.hpp"
 #include "wpi/glass/networktables/NetworkTables.hpp"
 #include "wpi/gui/wpigui.hpp"
-#include "wpi/halsim/gui/HALSimGui.hpp"
 
 using namespace halsimgui;
 

@@ -4,8 +4,17 @@
 
 #include "Drivetrain.hpp"
 
+#include <functional>
+
 #include "ExampleGlobalMeasurementSensor.hpp"
+#include "wpi/drivers/motor/PWMSparkMax.hpp"
+#include "wpi/math/controller/PIDController.hpp"
+#include "wpi/math/kinematics/ChassisVelocities.hpp"
+#include "wpi/math/kinematics/MecanumDriveWheelPositions.hpp"
+#include "wpi/math/kinematics/MecanumDriveWheelVelocities.hpp"
 #include "wpi/system/Timer.hpp"
+#include "wpi/units/angular_velocity.hpp"
+#include "wpi/units/time.hpp"
 
 wpi::math::MecanumDriveWheelPositions Drivetrain::GetCurrentWheelDistances()
     const {

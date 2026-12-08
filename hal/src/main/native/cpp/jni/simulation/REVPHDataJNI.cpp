@@ -4,8 +4,13 @@
 
 #include <jni.h>
 
+#include <cstdint>
+
 #include "CallbackStore.hpp"
 #include "org_wpilib_hardware_hal_simulation_REVPHDataJNI.h"
+#include "wpi/hal/REVPH.h"
+#include "wpi/hal/Types.h"
+#include "wpi/hal/simulation/NotifyListener.h"
 #include "wpi/hal/simulation/REVPHData.h"
 
 using namespace wpi::hal;

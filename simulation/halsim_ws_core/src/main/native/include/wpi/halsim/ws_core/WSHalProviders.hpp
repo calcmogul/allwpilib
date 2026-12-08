@@ -4,13 +4,16 @@
 
 #pragma once
 
+#include <cstdint>
 #include <format>
 #include <functional>
 #include <memory>
 #include <string_view>
 #include <utility>
 
+#include "wpi/hal/Types.h"
 #include "wpi/hal/simulation/NotifyListener.h"
+#include "wpi/halsim/ws_core/HALSimBaseWebSocketConnection.hpp"
 #include "wpi/halsim/ws_core/WSBaseProvider.hpp"
 
 namespace wpi::util {

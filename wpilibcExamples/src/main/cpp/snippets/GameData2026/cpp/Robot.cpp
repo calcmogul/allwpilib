@@ -2,10 +2,13 @@
 // Open Source Software; you can modify and/or share it under the terms of
 // the WPILib BSD license file in the root directory of this project.
 
+#include "wpi/driverstation/Alliance.hpp"
 #include "wpi/driverstation/MatchState.hpp"
 #include "wpi/driverstation/RobotState.hpp"
+#include "wpi/framework/RobotBase.hpp"
 #include "wpi/framework/TimedRobot.hpp"
 #include "wpi/telemetry/Telemetry.hpp"
+#include "wpi/units/time.hpp"
 
 /**
  * Determines if the hub is active based on the current match state.

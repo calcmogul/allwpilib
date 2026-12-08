@@ -3,6 +3,7 @@
 // the WPILib BSD license file in the root directory of this project.
 
 #include "IMUDataInternal.hpp"
+#include "wpi/hal/simulation/SimDataValue.hpp"
 
 using namespace wpi::hal;
 

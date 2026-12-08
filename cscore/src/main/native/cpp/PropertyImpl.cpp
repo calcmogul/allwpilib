@@ -4,6 +4,10 @@
 
 #include "PropertyImpl.hpp"
 
+#include <string_view>
+
+#include "wpi/cs/cscore_c.h"
+
 using namespace wpi::cs;
 
 PropertyImpl::PropertyImpl(std::string_view name_) : name{name_} {}

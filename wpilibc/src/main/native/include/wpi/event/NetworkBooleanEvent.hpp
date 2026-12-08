@@ -8,6 +8,7 @@
 #include <string_view>
 
 #include "wpi/event/BooleanEvent.hpp"
+#include "wpi/event/EventLoop.hpp"
 
 namespace wpi::nt {
 class BooleanSubscriber;

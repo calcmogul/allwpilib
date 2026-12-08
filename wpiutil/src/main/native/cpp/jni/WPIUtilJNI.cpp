@@ -4,14 +4,22 @@
 
 #include <jni.h>
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
+
 #include "org_wpilib_util_AlertDataJNI.h"
 #include "org_wpilib_util_WPIUtilJNI.h"
 #include "wpi/util/Alert.h"
+#include "wpi/util/Handle.h"
 #include "wpi/util/RawFrame.hpp"
 #include "wpi/util/RuntimeCheck.h"
+#include "wpi/util/SmallVector.hpp"
 #include "wpi/util/Synchronization.hpp"
 #include "wpi/util/jni_util.hpp"
 #include "wpi/util/print.hpp"
+#include "wpi/util/string.h"
+#include "wpi/util/string.hpp"
 #include "wpi/util/timestamp.hpp"
 
 static_assert(WPI_ALERT_HIGH == org_wpilib_util_AlertDataJNI_LEVEL_HIGH);

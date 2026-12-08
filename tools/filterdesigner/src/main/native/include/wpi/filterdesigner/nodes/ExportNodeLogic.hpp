@@ -7,7 +7,6 @@
 #include <string>
 
 #include "wpi/filterdesigner/codegen/CodeGen.hpp"
-#include "wpi/filterdesigner/codegen/Export.hpp"
 
 namespace wpi::filterdesigner {
 

@@ -4,10 +4,12 @@
 
 #pragma once
 
+#include <cstddef>
 #include <memory>
 #include <string_view>
 #include <vector>
 
+#include "wpi/glass/View.hpp"
 #include "wpi/glass/Window.hpp"
 #include "wpi/util/FunctionExtras.hpp"
 

@@ -5,6 +5,7 @@
 #include "wpi/hardware/motor/MotorController.hpp"
 
 #include "wpi/system/RobotController.hpp"
+#include "wpi/units/voltage.hpp"
 
 using namespace wpi;
 

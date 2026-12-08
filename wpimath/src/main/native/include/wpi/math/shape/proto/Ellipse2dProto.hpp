@@ -4,6 +4,8 @@
 
 #pragma once
 
+#include <optional>
+
 #include "wpi/math/protobuf/shape.npb.h"
 #include "wpi/math/shape/Ellipse2d.hpp"
 #include "wpi/util/SymbolExports.hpp"

@@ -4,7 +4,12 @@
 
 #include "wpi/commands2/NotifierCommand.hpp"
 
+#include <functional>
 #include <utility>
+
+#include "wpi/commands2/CommandHelper.hpp"
+#include "wpi/commands2/Requirements.hpp"
+#include "wpi/units/time.hpp"
 
 using namespace wpi::cmd;
 

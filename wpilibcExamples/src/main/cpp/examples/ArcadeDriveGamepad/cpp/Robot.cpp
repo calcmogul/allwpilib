@@ -5,6 +5,7 @@
 #include "wpi/drive/DifferentialDrive.hpp"
 #include "wpi/drivers/motor/PWMSparkMax.hpp"
 #include "wpi/driverstation/Gamepad.hpp"
+#include "wpi/framework/RobotBase.hpp"
 #include "wpi/framework/TimedRobot.hpp"
 
 /**

@@ -5,8 +5,12 @@
 #include <jni.h>
 
 #include <algorithm>
+#include <cstddef>
+#include <cstdint>
 #include <format>
+#include <memory>
 #include <string>
+#include <system_error>
 #include <vector>
 
 #include "org_wpilib_datalog_DataLogJNI.h"
@@ -15,6 +19,8 @@
 #include "wpi/datalog/DataLogWriter.hpp"
 #include "wpi/datalog/FileLogger.hpp"
 #include "wpi/util/jni_util.hpp"
+#include "wpi/util/raw_ostream.hpp"
+#include "wpi/util/timestamp.hpp"
 
 using namespace wpi::util::java;
 using namespace wpi::log;

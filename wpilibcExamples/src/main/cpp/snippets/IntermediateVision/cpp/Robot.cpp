@@ -2,14 +2,20 @@
 // Open Source Software; you can modify and/or share it under the terms of
 // the WPILib BSD license file in the root directory of this project.
 
-#include <cstdio>
+#include <cstdio>  // IWYU pragma: keep
 #include <thread>
 
 #include <opencv2/core/core.hpp>
+#include <opencv2/core/mat.hpp>
 #include <opencv2/core/types.hpp>
+#include <opencv2/imgproc.hpp>
 #include <opencv2/imgproc/imgproc.hpp>
 
 #include "wpi/cameraserver/CameraServer.hpp"
+#include "wpi/cs/CvSink.hpp"
+#include "wpi/cs/CvSource.hpp"
+#include "wpi/cs/UsbCamera.hpp"
+#include "wpi/framework/RobotBase.hpp"
 #include "wpi/framework/TimedRobot.hpp"
 
 /**

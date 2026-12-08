@@ -4,11 +4,11 @@
 
 #include "wpi/commands2/ScheduleCommand.hpp"
 
-#include <regex>
+#include <catch2/catch_test_macros.hpp>
 
 #include "CommandTestBase.hpp"
+#include "wpi/commands2/CommandScheduler.hpp"
 #include "wpi/commands2/InstantCommand.hpp"
-#include "wpi/commands2/SequentialCommandGroup.hpp"
 
 using namespace wpi::cmd;
 class ScheduleCommandTest : public CommandTestBase {};

@@ -19,16 +19,29 @@
 
 #include <algorithm>
 #include <array>
+#include <cerrno>
 #include <chrono>
+#include <cstddef>
+#include <cstdint>
+#include <cstring>
+#include <filesystem>
 #include <format>
+#include <functional>
+#include <ios>
+#include <mutex>
 #include <random>
+#include <span>
 #include <string>
+#include <string_view>
+#include <system_error>
 #include <utility>
 #include <vector>
 
+#include "wpi/datalog/DataLog.hpp"
 #include "wpi/util/Errno.hpp"
 #include "wpi/util/Logger.hpp"
 #include "wpi/util/fs.hpp"
+#include "wpi/util/string.h"
 #include "wpi/util/string.hpp"
 
 using namespace wpi::log;

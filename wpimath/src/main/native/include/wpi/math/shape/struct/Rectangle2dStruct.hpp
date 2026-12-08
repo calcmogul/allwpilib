@@ -4,6 +4,13 @@
 
 #pragma once
 
+#include <concepts>
+#include <cstddef>
+#include <cstdint>
+#include <span>
+#include <string_view>
+
+#include "wpi/math/geometry/Pose2d.hpp"
 #include "wpi/math/shape/Rectangle2d.hpp"
 #include "wpi/util/SymbolExports.hpp"
 #include "wpi/util/struct/Struct.hpp"

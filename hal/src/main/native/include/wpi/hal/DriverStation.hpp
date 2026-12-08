@@ -4,8 +4,13 @@
 
 #pragma once
 
+#include <cstdint>
+#include <string_view>
+
 #include "wpi/hal/DriverStation.h"
+#include "wpi/hal/DriverStationTypes.h"
 #include "wpi/hal/DriverStationTypes.hpp"
+#include "wpi/util/string.h"
 #include "wpi/util/string.hpp"
 
 namespace wpi::hal {

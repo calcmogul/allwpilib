@@ -10,6 +10,7 @@
 #include <linux/kernel.h>
 #include <linux/types.h>
 #include <linux/videodev2.h>
+#include <stdlib.h>
 #include <sys/eventfd.h>
 #include <sys/inotify.h>
 #include <sys/ioctl.h>
@@ -17,26 +18,46 @@
 #include <sys/stat.h>
 #include <sys/time.h>
 #include <sys/types.h>
+#include <time.h>
 #include <unistd.h>
 
 #include <algorithm>
+#include <cerrno>
+#include <cstddef>
+#include <cstdint>
+#include <cstdlib>
+#include <cstring>
+#include <ctime>
+#include <filesystem>
 #include <format>
 #include <memory>
+#include <mutex>
+#include <optional>
 #include <string>
+#include <string_view>
 #include <system_error>
 #include <utility>
 #include <vector>
 
+#include "Frame.hpp"
 #include "Instance.hpp"
 #include "JpegUtil.hpp"
 #include "Log.hpp"
 #include "Notifier.hpp"
+#include "PropertyImpl.hpp"
 #include "Telemetry.hpp"
+#include "UsbCameraProperty.hpp"
 #include "UsbUtil.hpp"
+#include "wpi/cs/UsbCameraInfo.hpp"
+#include "wpi/cs/cscore_c.h"
 #include "wpi/cs/cscore_cpp.hpp"
+#include "wpi/util/Logger.hpp"
+#include "wpi/util/PixelFormat.hpp"
+#include "wpi/util/RawFrame.h"
 #include "wpi/util/SmallString.hpp"
 #include "wpi/util/StringExtras.hpp"
 #include "wpi/util/fs.hpp"
+#include "wpi/util/mutex.hpp"
 #include "wpi/util/raw_istream.hpp"
 #include "wpi/util/timestamp.hpp"
 

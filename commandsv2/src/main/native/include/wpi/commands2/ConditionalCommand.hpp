@@ -7,10 +7,12 @@
 #include <concepts>
 #include <functional>
 #include <memory>
+#include <type_traits>
 #include <utility>
 
 #include "wpi/commands2/Command.hpp"
 #include "wpi/commands2/CommandHelper.hpp"
+#include "wpi/telemetry/TelemetryTable.hpp"
 
 namespace wpi::cmd {
 /**

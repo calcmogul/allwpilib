@@ -7,12 +7,12 @@
 #include <format>
 #include <memory>
 #include <string>
+#include <string_view>
 #include <utility>
 
 #include "wpi/tunables/ComplexTunable.hpp"
 #include "wpi/tunables/TunableRegistry.hpp"
 #include "wpi/tunables/detail/PathUtil.hpp"
-#include "wpi/tunables/detail/TunableMember.hpp"
 
 using namespace wpi;
 using namespace wpi::tunables;

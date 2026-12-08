@@ -17,9 +17,9 @@ UsbCameraProperty::UsbCameraProperty(std::string_view name_,
   this->tagVideoProc = tag;
   this->isControlProperty = false;
   this->isAutoProp = autoProp;
-  long paramVal, paramFlag;  // NOLINT(runtime/int)
+  long paramVal, paramFlag;  // NOLINT(google-runtime-int,runtime/int)
   HRESULT hr;
-  long minVal, maxVal, stepVal;  // NOLINT(runtime/int)
+  long minVal, maxVal, stepVal;  // NOLINT(google-runtime-int,runtime/int)
   hr = pProcAmp->GetRange(tag, &minVal, &maxVal, &stepVal, &paramVal,
                           &paramFlag);  // Unable to get the property, trying to
                                         // return default value
@@ -45,7 +45,7 @@ bool UsbCameraProperty::DeviceGet(std::unique_lock<wpi::util::mutex>& lock,
   }
 
   lock.unlock();
-  long newValue = 0, paramFlag = 0;  // NOLINT(runtime/int)
+  long newValue = 0, paramFlag = 0;  // NOLINT(google-runtime-int,runtime/int)
   if (SUCCEEDED(pProcAmp->Get(tagVideoProc, &newValue, &paramFlag))) {
     lock.lock();
     value = newValue;
@@ -83,9 +83,9 @@ UsbCameraProperty::UsbCameraProperty(std::string_view name_,
   this->tagCameraControl = tag;
   this->isControlProperty = true;
   this->isAutoProp = autoProp;
-  long paramVal, paramFlag;  // NOLINT(runtime/int)
+  long paramVal, paramFlag;  // NOLINT(google-runtime-int,runtime/int)
   HRESULT hr;
-  long minVal, maxVal, stepVal;  // NOLINT(runtime/int)
+  long minVal, maxVal, stepVal;  // NOLINT(google-runtime-int,runtime/int)
   hr = pProcAmp->GetRange(tag, &minVal, &maxVal, &stepVal, &paramVal,
                           &paramFlag);  // Unable to get the property, trying to
                                         // return default value
@@ -111,7 +111,7 @@ bool UsbCameraProperty::DeviceGet(std::unique_lock<wpi::util::mutex>& lock,
   }
 
   lock.unlock();
-  long newValue = 0, paramFlag = 0;  // NOLINT(runtime/int)
+  long newValue = 0, paramFlag = 0;  // NOLINT(google-runtime-int,runtime/int)
   if (SUCCEEDED(pProcAmp->Get(tagCameraControl, &newValue, &paramFlag))) {
     lock.lock();
     value = newValue;

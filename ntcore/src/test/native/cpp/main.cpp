@@ -8,8 +8,7 @@
 
 #include <catch2/catch_session.hpp>
 
-#include "wpi/nt/ntcore.h"
-#include "wpi/util/timestamp.h"
+#include "wpi/nt/ntcore_cpp.hpp"
 
 int main(int argc, char** argv) {
   wpi::nt::AddLogger(wpi::nt::GetDefaultInstance(), 0, UINT_MAX,

@@ -7,6 +7,7 @@
 #include <sleipnir/autodiff/variable.hpp>
 #include <sleipnir/optimization/problem.hpp>
 
+#include "wpi/math/geometry/Pose2d.hpp"
 #include "wpi/math/geometry/Translation2d.hpp"
 #include "wpi/units/length.hpp"
 #include "wpi/util/json.hpp"

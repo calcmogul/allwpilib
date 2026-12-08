@@ -12,11 +12,11 @@
 
 #include "wpi/glass/Context.hpp"
 #include "wpi/glass/MainMenuBar.hpp"
-#include "wpi/glass/Model.hpp"
 #include "wpi/glass/Storage.hpp"
 #include "wpi/glass/networktables/NetworkTables.hpp"
 #include "wpi/glass/networktables/NetworkTablesSettings.hpp"
 #include "wpi/glass/other/Log.hpp"
+#include "wpi/nt/ntcore_c.h"
 #ifdef RUNNING_IMGUI_TESTS
 #include "wpi/gui/test/GuiTestEngineRunner.hpp"
 #endif

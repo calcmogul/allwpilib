@@ -9,7 +9,6 @@
 #include "wpi/math/kinematics/MecanumDriveKinematics.hpp"
 #include "wpi/math/kinematics/MecanumDriveWheelPositions.hpp"
 #include "wpi/math/kinematics/Odometry3d.hpp"
-#include "wpi/math/util/MathShared.hpp"
 #include "wpi/util/UsageReporting.hpp"
 
 using namespace wpi::math;

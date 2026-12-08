@@ -17,6 +17,7 @@
 #include "wpi/nt/MultiSubscriber.hpp"
 #include "wpi/nt/NetworkTableInstance.hpp"
 #include "wpi/nt/NetworkTableListener.hpp"
+#include "wpi/nt/ntcore_c.h"
 #include "wpi/util/json.hpp"
 
 namespace wpi::nt {

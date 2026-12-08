@@ -10,6 +10,7 @@
 #include "wpi/glass/View.hpp"
 #include "wpi/math/geometry/Rotation2d.hpp"
 #include "wpi/math/geometry/Translation2d.hpp"
+#include "wpi/units/length.hpp"
 #include "wpi/util/function_ref.hpp"
 
 namespace wpi::glass {

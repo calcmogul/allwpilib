@@ -4,7 +4,15 @@
 
 #pragma once
 
+#include <cstddef>
+#include <cstdint>
+#include <ratio>
+#include <span>
+#include <string_view>
+
 #include "wpi/math/controller/SimpleMotorFeedforward.hpp"
+#include "wpi/units/angle.hpp"
+#include "wpi/units/base.hpp"
 #include "wpi/units/length.hpp"
 #include "wpi/util/struct/Struct.hpp"
 

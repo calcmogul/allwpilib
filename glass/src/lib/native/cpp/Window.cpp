@@ -4,8 +4,10 @@
 
 #include "wpi/glass/Window.hpp"
 
+#include <cfloat>
 #include <format>
 #include <string>
+#include <string_view>
 
 #include <imgui.h>
 #include <imgui_internal.h>

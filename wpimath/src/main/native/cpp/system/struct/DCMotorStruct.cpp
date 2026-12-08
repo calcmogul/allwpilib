@@ -4,6 +4,13 @@
 
 #include "wpi/math/system/struct/DCMotorStruct.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
+
+#include "wpi/math/system/DCMotor.hpp"
+#include "wpi/util/struct/Struct.hpp"
+
 namespace {
 constexpr size_t NOMINAL_VOLTAGE_OFF = 0;
 constexpr size_t STALL_TORQUE_OFF = NOMINAL_VOLTAGE_OFF + 8;

@@ -4,12 +4,12 @@
 
 #pragma once
 
-#include <cstdio>
+#include <cstdint>
+#include <cstdio>  // IWYU pragma: keep
 #include <memory>
 #include <span>
 #include <vector>
 
-#include <catch2/catch_message.hpp>
 #include <catch2/catch_test_macros.hpp>
 
 #include "wpi/net/uv/Loop.hpp"

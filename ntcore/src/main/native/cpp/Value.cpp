@@ -10,13 +10,15 @@
 #include <numeric>
 #include <span>
 #include <string>
+#include <string_view>
 #include <utility>
 #include <vector>
 
 #include "Value_internal.hpp"
 #include "wpi/nt/NetworkTableValue.hpp"
+#include "wpi/nt/ntcore_c.h"
 #include "wpi/util/MemAlloc.hpp"
-#include "wpi/util/timestamp.h"
+#include "wpi/util/string.h"
 
 using namespace wpi::nt;
 

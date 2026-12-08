@@ -4,6 +4,8 @@
 
 #pragma once
 
+#include <cstddef>
+
 #include "wpi/util/raw_istream.hpp"
 
 namespace wpi::net {

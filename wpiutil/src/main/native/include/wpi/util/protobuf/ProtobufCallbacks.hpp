@@ -5,13 +5,17 @@
 #pragma once
 
 #include <concepts>
+#include <cstdint>
 #include <ranges>
 #include <span>
+#include <string_view>
 #include <type_traits>
 #include <utility>
 #include <vector>
 
 #include "pb.h"
+#include "pb_decode.h"
+#include "pb_encode.h"
 #include "wpi/util/SmallVector.hpp"
 #include "wpi/util/array.hpp"
 #include "wpi/util/protobuf/Protobuf.hpp"

@@ -6,7 +6,6 @@
 
 #include <stdint.h>
 
-#include "wpi/hal/CAN.h"
 #include "wpi/hal/CANAPITypes.h"
 #include "wpi/hal/Types.h"
 

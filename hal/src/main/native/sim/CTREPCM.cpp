@@ -4,13 +4,18 @@
 
 #include "wpi/hal/CTREPCM.h"
 
+#include <cstdint>
+#include <mutex>
 #include <string>
 
 #include "HALInitializer.hpp"
 #include "PortsInternal.hpp"
 #include "mockdata/CTREPCMDataInternal.hpp"
 #include "wpi/hal/Errors.h"
+#include "wpi/hal/Types.h"
+#include "wpi/hal/handles/HandlesInternal.hpp"
 #include "wpi/hal/handles/IndexedHandleResource.hpp"
+#include "wpi/util/mutex.hpp"
 
 using namespace wpi::hal;
 

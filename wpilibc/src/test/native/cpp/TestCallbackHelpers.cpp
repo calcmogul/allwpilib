@@ -5,6 +5,10 @@
 #include "callback_helpers/TestCallbackHelpers.hpp"
 
 #include <format>
+#include <stdexcept>
+#include <string_view>
+
+#include "wpi/hal/Value.h"
 
 namespace wpi::sim {
 

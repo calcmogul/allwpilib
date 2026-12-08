@@ -7,8 +7,12 @@
 #include <cstring>
 #include <functional>
 #include <memory>
+#include <span>
+#include <string_view>
 #include <utility>
 
+#include "wpi/net/uv/Buffer.hpp"
+#include "wpi/net/uv/Error.hpp"
 #include "wpi/net/uv/util.hpp"
 #include "wpi/util/SmallString.hpp"
 #include "wpi/util/SmallVector.hpp"

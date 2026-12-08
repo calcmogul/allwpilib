@@ -7,7 +7,10 @@
 #include <chrono>
 #include <vector>
 
+#include <sleipnir/autodiff/variable.hpp>
 #include <sleipnir/optimization/problem.hpp>
+#include <sleipnir/optimization/solver/iteration_info.hpp>
+#include <sleipnir/optimization/solver/options.hpp>
 
 #include "../SleipnirJNIUtil.hpp"
 #include "org_wpilib_math_optimization_ProblemJNI.h"

@@ -4,6 +4,16 @@
 
 #include "wpi/math/trajectory/struct/DifferentialSampleStruct.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
+
+#include "wpi/math/geometry/Pose2d.hpp"
+#include "wpi/math/kinematics/ChassisAccelerations.hpp"
+#include "wpi/math/kinematics/ChassisVelocities.hpp"
+#include "wpi/math/trajectory/DifferentialSample.hpp"
+#include "wpi/util/struct/Struct.hpp"
+
 namespace {
 constexpr size_t TIMESTAMP_OFF = 0;
 constexpr size_t POSE_OFF = TIMESTAMP_OFF + 8;

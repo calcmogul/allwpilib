@@ -4,16 +4,28 @@
 
 #include "Frame.hpp"
 
+#include <cstdint>
 #include <cstdlib>
 #include <memory>
+#include <mutex>
+#include <string_view>
 
+#include <opencv2/core.hpp>
+#include <opencv2/core/base.hpp>
 #include <opencv2/core/core.hpp>
+#include <opencv2/core/hal/interface.h>
+#include <opencv2/core/mat.hpp>
+#include <opencv2/imgcodecs.hpp>
 #include <opencv2/imgcodecs/imgcodecs.hpp>
+#include <opencv2/imgproc.hpp>
 #include <opencv2/imgproc/imgproc.hpp>
 
+#include "Image.hpp"
 #include "Instance.hpp"
 #include "SourceImpl.hpp"
+#include "wpi/util/Logger.hpp"
 #include "wpi/util/PixelFormat.hpp"
+#include "wpi/util/RawFrame.h"
 
 using namespace wpi::cs;
 

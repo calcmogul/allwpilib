@@ -5,7 +5,8 @@
 #pragma once
 
 #include <algorithm>
-#include <utility>
+#include <cstddef>
+#include <span>
 #include <vector>
 
 #include "net/ClientMessageQueue.hpp"
@@ -20,6 +21,8 @@ class MockClientMessageQueue : public net::ClientMessageQueue {
     if (size > msgs.size()) {
       size = msgs.size();
     }
+    // This std::move() overload is from <algorithm>, not <utility>
+    // NOLINTNEXTLINE(build/include_what_you_use)
     std::move(msgs.begin(), msgs.begin() + size, out.begin());
     msgs.erase(msgs.begin(), msgs.begin() + size);
     return out.subspan(0, size);

@@ -10,7 +10,10 @@
 #include <execinfo.h>
 #endif
 
+#include <cstdlib>
 #include <string>
+#include <string_view>
+#include <tuple>
 
 #include "wpi/util/Demangle.hpp"
 #include "wpi/util/SmallString.hpp"

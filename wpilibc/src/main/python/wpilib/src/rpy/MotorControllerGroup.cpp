@@ -5,6 +5,7 @@
 #include "MotorControllerGroup.h"
 
 #include "wpi/telemetry/TelemetryTable.hpp"
+#include "wpi/units/voltage.hpp"
 
 using namespace wpi;
 

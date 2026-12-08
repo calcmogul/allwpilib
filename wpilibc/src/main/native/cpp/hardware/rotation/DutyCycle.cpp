@@ -4,12 +4,14 @@
 
 #include "wpi/hardware/rotation/DutyCycle.hpp"
 
+#include <cstdint>
 #include <string>
 
 #include "wpi/hal/DutyCycle.h"
 #include "wpi/system/Errors.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"
-#include "wpi/util/SensorUtil.hpp"
+#include "wpi/units/frequency.hpp"
+#include "wpi/units/time.hpp"
 #include "wpi/util/StackTrace.hpp"
 #include "wpi/util/UsageReporting.hpp"
 

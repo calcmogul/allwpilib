@@ -4,6 +4,8 @@
 
 #include <memory>
 
+#include <catch2/catch_test_macros.hpp>
+
 #include "CommandTestBase.hpp"
 #include "wpi/telemetry/MockTelemetryBackend.hpp"
 #include "wpi/telemetry/TelemetryRegistry.hpp"

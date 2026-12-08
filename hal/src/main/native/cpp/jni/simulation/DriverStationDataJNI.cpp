@@ -4,15 +4,23 @@
 
 #include <jni.h>
 
+#include <algorithm>
+#include <cstddef>
+#include <cstdint>
+
 #include "../HALUtil.hpp"
 #include "CallbackStore.hpp"
 #include "OpModeOptionsCallbackStore.hpp"
-#include "SimulatorJNI.hpp"
 #include "org_wpilib_hardware_hal_simulation_DriverStationDataJNI.h"
+#include "wpi/hal/DriverStationTypes.h"
+#include "wpi/hal/Types.h"
 #include "wpi/hal/simulation/DriverStationData.h"
 #include "wpi/hal/simulation/MockHooks.h"
+#include "wpi/hal/simulation/NotifyListener.h"
 #include "wpi/util/StringExtras.hpp"
 #include "wpi/util/jni_util.hpp"
+#include "wpi/util/string.h"
+#include "wpi/util/string.hpp"
 
 using namespace wpi::hal;
 using namespace wpi::util::java;

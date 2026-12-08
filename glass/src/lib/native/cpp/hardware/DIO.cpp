@@ -4,6 +4,8 @@
 
 #include "wpi/glass/hardware/DIO.hpp"
 
+#include <string_view>
+
 #include <imgui.h>
 
 #include "wpi/glass/DataSource.hpp"

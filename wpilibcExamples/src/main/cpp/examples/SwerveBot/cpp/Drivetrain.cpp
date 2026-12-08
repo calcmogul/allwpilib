@@ -4,6 +4,11 @@
 
 #include "Drivetrain.hpp"
 
+#include "wpi/math/kinematics/ChassisVelocities.hpp"
+#include "wpi/units/angular_velocity.hpp"
+#include "wpi/units/time.hpp"
+#include "wpi/units/velocity.hpp"
+
 void Drivetrain::Drive(wpi::units::meters_per_second_t xVelocity,
                        wpi::units::meters_per_second_t yVelocity,
                        wpi::units::radians_per_second_t rot, bool fieldRelative,

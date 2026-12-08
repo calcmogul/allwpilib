@@ -6,7 +6,9 @@
 
 #include <format>
 #include <memory>
+#include <mutex>
 #include <string_view>
+#include <thread>
 #include <utility>
 
 #include "wpi/util/mutex.hpp"

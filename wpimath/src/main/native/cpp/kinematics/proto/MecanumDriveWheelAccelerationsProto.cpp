@@ -4,6 +4,9 @@
 
 #include "wpi/math/kinematics/proto/MecanumDriveWheelAccelerationsProto.hpp"
 
+#include <optional>
+
+#include "wpi/math/kinematics/MecanumDriveWheelAccelerations.hpp"
 #include "wpi/math/protobuf/kinematics.npb.h"
 
 std::optional<wpi::math::MecanumDriveWheelAccelerations> wpi::util::Protobuf<

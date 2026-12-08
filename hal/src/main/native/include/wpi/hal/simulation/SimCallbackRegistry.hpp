@@ -4,7 +4,9 @@
 
 #pragma once
 
+#include <cstdint>
 #include <memory>
+#include <mutex>
 #include <utility>
 
 #include "wpi/hal/simulation/NotifyListener.hpp"

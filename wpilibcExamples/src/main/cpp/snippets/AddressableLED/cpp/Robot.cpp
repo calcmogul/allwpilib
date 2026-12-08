@@ -4,6 +4,8 @@
 
 #include "Robot.hpp"
 
+#include "wpi/framework/RobotBase.hpp"
+
 Robot::Robot() {
   // Default to a length of 60, start empty output
   led.SetLength(LENGTH);

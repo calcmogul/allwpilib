@@ -4,6 +4,10 @@
 
 #include "wpi/math/geometry/proto/Rotation3dProto.hpp"
 
+#include <optional>
+
+#include "wpi/math/geometry/Quaternion.hpp"
+#include "wpi/math/geometry/Rotation3d.hpp"
 #include "wpi/math/protobuf/geometry3d.npb.h"
 #include "wpi/util/protobuf/ProtobufCallbacks.hpp"
 

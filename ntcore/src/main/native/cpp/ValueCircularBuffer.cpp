@@ -7,6 +7,8 @@
 #include <utility>
 #include <vector>
 
+#include "wpi/nt/NetworkTableValue.hpp"
+
 using namespace wpi::nt;
 
 std::vector<Value> ValueCircularBuffer::ReadValue(unsigned int types) {

@@ -2,10 +2,17 @@
 // Open Source Software; you can modify and/or share it under the terms of
 // the WPILib BSD license file in the root directory of this project.
 
+#include <cstdint>
 #include <cstring>
+#include <mutex>
 
 #include "../PortsInternal.hpp"
 #include "AddressableLEDDataInternal.hpp"
+#include "wpi/hal/AddressableLEDTypes.h"
+#include "wpi/hal/Types.h"
+#include "wpi/hal/simulation/NotifyListener.h"
+#include "wpi/hal/simulation/SimCallbackRegistry.hpp"
+#include "wpi/hal/simulation/SimDataValue.hpp"
 
 using namespace wpi::hal;
 

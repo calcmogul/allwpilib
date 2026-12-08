@@ -4,12 +4,23 @@
 
 #include "wpi/hardware/led/LEDPattern.hpp"
 
+#include <array>
+#include <cstddef>
+#include <cstdint>
 #include <format>
+#include <span>
+#include <utility>
 
+#include <catch2/catch_message.hpp>
 #include <catch2/catch_test_macros.hpp>
-#include <catch2/matchers/catch_matchers_floating_point.hpp>
 
+#include "wpi/hardware/led/AddressableLED.hpp"
 #include "wpi/math/util/MathUtil.hpp"
+#include "wpi/units/length.hpp"
+#include "wpi/units/time.hpp"
+#include "wpi/units/velocity.hpp"
+#include "wpi/util/Color.hpp"
+#include "wpi/util/Color8Bit.hpp"
 #include "wpi/util/MathExtras.hpp"
 #include "wpi/util/timestamp.h"
 

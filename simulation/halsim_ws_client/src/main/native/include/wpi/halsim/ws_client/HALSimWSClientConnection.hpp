@@ -5,6 +5,7 @@
 #pragma once
 
 #include <memory>
+#include <mutex>
 #include <utility>
 
 #include "wpi/halsim/ws_client/HALSimWS.hpp"

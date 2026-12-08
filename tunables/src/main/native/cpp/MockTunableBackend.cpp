@@ -4,17 +4,23 @@
 
 #include "wpi/tunables/MockTunableBackend.hpp"
 
+#include <cstdint>
 #include <format>
 #include <mutex>
+#include <optional>
+#include <span>
 #include <stdexcept>
 #include <string>
+#include <string_view>
 #include <utility>
 #include <vector>
 
 #include "wpi/tunables/TunableConfig.hpp"
 #include "wpi/tunables/TunableRegistry.hpp"
 #include "wpi/tunables/detail/PathUtil.hpp"
+#include "wpi/tunables/detail/TunableDetail.hpp"
 #include "wpi/tunables/detail/TunableTypeTraits.hpp"
+#include "wpi/tunables/detail/TunableTypeValue.hpp"
 #include "wpi/util/type_name.hpp"
 
 using namespace wpi;

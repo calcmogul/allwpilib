@@ -5,6 +5,7 @@
 #pragma once
 
 #include <memory>
+#include <string_view>
 
 #include "wpi/hardware/discrete/AnalogInput.hpp"
 #include "wpi/telemetry/TelemetryLoggable.hpp"

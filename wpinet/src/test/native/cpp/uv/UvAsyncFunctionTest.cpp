@@ -7,14 +7,17 @@
 // clang-format on
 
 #include <atomic>
+#include <chrono>
 #include <memory>
 #include <thread>
 #include <utility>
 
 #include <catch2/catch_test_macros.hpp>
 
+#include "wpi/net/uv/Error.hpp"
 #include "wpi/net/uv/Loop.hpp"
 #include "wpi/net/uv/Prepare.hpp"
+#include "wpi/util/future.hpp"
 
 namespace wpi::net::uv {
 

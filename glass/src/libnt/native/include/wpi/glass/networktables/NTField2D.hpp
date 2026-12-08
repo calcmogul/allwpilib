@@ -14,7 +14,7 @@
 #include "wpi/nt/MultiSubscriber.hpp"
 #include "wpi/nt/NetworkTableInstance.hpp"
 #include "wpi/nt/NetworkTableListener.hpp"
-#include "wpi/nt/ntcore_cpp.hpp"
+#include "wpi/util/function_ref.hpp"
 
 namespace wpi::glass {
 

@@ -4,10 +4,14 @@
 
 #include "ClientImpl.hpp"
 
+#include <cassert>
+#include <cstdint>
+#include <functional>
 #include <limits>
 #include <memory>
 #include <numeric>
 #include <optional>
+#include <span>
 #include <string>
 #include <utility>
 #include <variant>
@@ -16,6 +20,8 @@
 #include "Message.hpp"
 #include "WireConnection.hpp"
 #include "WireEncoder.hpp"
+#include "net/NetworkOutgoingQueue.hpp"
+#include "net/WireDecoder.hpp"
 #include "wpi/nt/NetworkTableValue.hpp"
 #include "wpi/util/Logger.hpp"
 #include "wpi/util/MathExtras.hpp"

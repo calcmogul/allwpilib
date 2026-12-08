@@ -24,6 +24,7 @@
  */
 
 // clang-format off
+#include "wpi/net/uv/Error.hpp"
 #include "wpi/net/uv/Loop.hpp"
 // clang-format on
 

@@ -4,9 +4,13 @@
 
 #include "subsystems/Arm.hpp"
 
+#include "Constants.hpp"
 #include "wpi/preferences/Preferences.hpp"
+#include "wpi/simulation/BatterySim.hpp"
+#include "wpi/simulation/RoboRioSim.hpp"
 #include "wpi/system/RobotController.hpp"
 #include "wpi/telemetry/Telemetry.hpp"
+#include "wpi/units/time.hpp"
 
 Arm::Arm() {
   encoder.SetDistancePerPulse(ARM_ENCODER_DIST_PER_PULSE);

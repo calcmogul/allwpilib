@@ -4,7 +4,6 @@
 
 #pragma once
 
-#include <functional>
 #include <vector>
 
 #include "wpi/util/FunctionExtras.hpp"

@@ -4,7 +4,11 @@
 
 #include "wpi/hal/CAN.h"
 
+#include <cstdint>
+
 #include "mockdata/CanDataInternal.hpp"
+#include "wpi/hal/CANAPITypes.h"
+#include "wpi/hal/Types.h"
 
 using namespace wpi::hal;
 

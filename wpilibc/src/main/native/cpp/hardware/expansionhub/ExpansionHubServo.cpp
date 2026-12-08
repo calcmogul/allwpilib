@@ -4,10 +4,13 @@
 
 #include "wpi/hardware/expansionhub/ExpansionHubServo.hpp"
 
+#include <algorithm>
 #include <format>
 
+#include "wpi/nt/ntcore_cpp.hpp"
 #include "wpi/system/Errors.hpp"
 #include "wpi/system/SystemServer.hpp"
+#include "wpi/units/angle.hpp"
 
 using namespace wpi;
 

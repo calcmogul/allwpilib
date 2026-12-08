@@ -4,12 +4,14 @@
 
 #include "wpi/commands2/Subsystem.hpp"
 
+#include <functional>
 #include <string>
 #include <utility>
 
 #include "wpi/commands2/CommandPtr.hpp"
 #include "wpi/commands2/Commands.hpp"
 #include "wpi/util/Demangle.hpp"
+#include "wpi/util/FunctionExtras.hpp"
 
 using namespace wpi::cmd;
 Subsystem::~Subsystem() {

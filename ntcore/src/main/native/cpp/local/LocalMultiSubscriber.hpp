@@ -14,7 +14,7 @@
 #include "VectorSet.hpp"
 #include "wpi/nt/ntcore_c.h"
 #include "wpi/util/StringExtras.hpp"
-#include "wpi/util/Synchronization.h"
+#include "wpi/util/Synchronization.hpp"
 
 namespace wpi::nt::local {
 

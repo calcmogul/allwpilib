@@ -5,10 +5,14 @@
 #include "wpi/hal/Power.h"
 
 #include <cmath>
+#include <cstdint>
+
+#include <mrclib/MrcLibTypes.h>
 
 #include "HALInitializer.hpp"
 #include "mrclib/Systemcore.h"
 #include "wpi/hal/Errors.h"
+#include "wpi/hal/Types.h"
 
 using namespace wpi::hal;
 

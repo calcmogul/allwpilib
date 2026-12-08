@@ -4,7 +4,13 @@
 
 #include "wpi/math/controller/proto/DifferentialDriveFeedforwardProto.hpp"
 
+#include <optional>
+
+#include "wpi/math/controller/DifferentialDriveFeedforward.hpp"
 #include "wpi/math/protobuf/controller.npb.h"
+#include "wpi/units/acceleration.hpp"
+#include "wpi/units/velocity.hpp"
+#include "wpi/units/voltage.hpp"
 
 std::optional<wpi::math::DifferentialDriveFeedforward> wpi::util::Protobuf<
     wpi::math::DifferentialDriveFeedforward>::Unpack(InputStream& stream) {

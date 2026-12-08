@@ -6,7 +6,10 @@
 
 #include "../PortsInternal.hpp"
 #include "wpi/hal/REVPH.h"
+#include "wpi/hal/Types.h"
+#include "wpi/hal/Value.h"
 #include "wpi/hal/simulation/SimDataValue.hpp"
+#include "wpi/util/Compiler.hpp"
 
 namespace wpi::hal {
 class REVPHData {

@@ -8,6 +8,7 @@
 #include <array>
 #include <bit>
 #include <cmath>
+#include <cstddef>
 #include <cstdint>
 #include <limits>
 #include <stdexcept>
@@ -19,6 +20,7 @@
 #include <catch2/catch_test_macros.hpp>
 
 #include "wpi/hal/simulation/I2CData.h"
+#include "wpi/hardware/bus/I2C.hpp"
 
 namespace {
 

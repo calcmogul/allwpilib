@@ -4,6 +4,8 @@
 
 #include <jni.h>
 
+#include <cstdint>
+
 #include "HALUtil.hpp"
 #include "org_wpilib_hardware_hal_PowerJNI.h"
 #include "wpi/hal/Power.h"

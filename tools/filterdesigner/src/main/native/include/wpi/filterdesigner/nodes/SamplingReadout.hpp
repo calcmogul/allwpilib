@@ -6,8 +6,6 @@
 
 #include <string>
 
-#include <imgui.h>
-
 #include "wpi/filterdesigner/model/Signal.hpp"
 #include "wpi/filterdesigner/nodes/StatusText.hpp"
 

@@ -4,8 +4,6 @@
 
 #pragma once
 
-#include <array>
-
 #include "wpi/framework/TimedRobot.hpp"
 #include "wpi/hardware/discrete/DigitalOutput.hpp"
 

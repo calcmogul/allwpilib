@@ -4,12 +4,13 @@
 
 #pragma once
 
-#include <functional>
 #include <memory>
+#include <string_view>
 #include <vector>
 
 #include "wpi/hardware/motor/MotorController.hpp"
 #include "wpi/telemetry/TelemetryLoggable.hpp"
+#include "wpi/units/voltage.hpp"
 
 namespace wpi {
 

@@ -4,6 +4,7 @@
 
 #pragma once
 
+#include <cstdint>
 #include <memory>
 
 #include "wpi/hardware/pneumatic/PneumaticsBase.hpp"

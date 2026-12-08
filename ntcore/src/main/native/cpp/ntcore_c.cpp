@@ -19,6 +19,7 @@
 #include "wpi/util/MemAlloc.hpp"
 #include "wpi/util/SmallVector.hpp"
 #include "wpi/util/json.hpp"
+#include "wpi/util/string.h"
 #include "wpi/util/string.hpp"
 
 using namespace wpi::nt;

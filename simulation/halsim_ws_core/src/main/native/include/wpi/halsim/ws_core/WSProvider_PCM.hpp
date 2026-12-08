@@ -4,6 +4,8 @@
 
 #pragma once
 
+#include <cstdint>
+
 #include "wpi/halsim/ws_core/WSHalProviders.hpp"
 
 namespace wpilibws {

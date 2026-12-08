@@ -4,6 +4,16 @@
 
 #include "wpi/util/protobuf/ProtobufMessageDatabase.hpp"
 
+#include <cstdint>
+#include <span>
+
+#include <upb/base/status.h>
+#include <upb/mem/arena.h>
+#include <upb/message/message.h>
+#include <upb/mini_table/message.h>
+#include <upb/reflection/stage0/google/protobuf/descriptor.upb.h>
+#include <upb/wire/decode.h>
+
 #include "upb/reflection/def.h"
 
 using namespace wpi::util;

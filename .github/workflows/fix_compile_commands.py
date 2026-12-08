@@ -36,6 +36,10 @@ def main():
                     out_args += ["-isystem", next_arg]
                 else:
                     out_args += [arg, next_arg]
+            # Let Clang use its own builtin headers (e.g., stddef.h) since GCC's
+            # include directory is filtered out above
+            elif arg == "-nostdinc":
+                pass
             # Replace GCC warning argument with one Clang recognizes
             elif arg == "-Wno-maybe-uninitialized":
                 out_args.append("-Wno-uninitialized")

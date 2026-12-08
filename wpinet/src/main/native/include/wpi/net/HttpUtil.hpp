@@ -4,9 +4,9 @@
 
 #pragma once
 
+#include <cstddef>
 #include <initializer_list>
 #include <memory>
-#include <optional>
 #include <span>
 #include <string>
 #include <string_view>
@@ -21,8 +21,8 @@
 #include "wpi/util/SmallString.hpp"
 #include "wpi/util/SmallVector.hpp"
 #include "wpi/util/StringExtras.hpp"
-#include "wpi/util/StringMap.hpp"
 #include "wpi/util/raw_istream.hpp"
+#include "wpi/util/raw_ostream.hpp"
 
 namespace wpi::net {
 

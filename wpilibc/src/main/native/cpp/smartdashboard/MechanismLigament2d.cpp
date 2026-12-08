@@ -5,10 +5,14 @@
 #include "wpi/smartdashboard/MechanismLigament2d.hpp"
 
 #include <cstdio>
+#include <mutex>
+#include <string_view>
 
+#include "wpi/smartdashboard/MechanismObject2d.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"
+#include "wpi/units/angle.hpp"
+#include "wpi/util/Color8Bit.hpp"
 #include "wpi/util/StringExtras.hpp"
-#include "wpi/util/json.hpp"
 
 using namespace wpi;
 

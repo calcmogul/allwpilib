@@ -9,8 +9,6 @@
 #include <string>
 #include <utility>
 
-#include "wpi/nt/ntcore_cpp.hpp"
-
 namespace wpi::nt {
 
 class INetworkClient {

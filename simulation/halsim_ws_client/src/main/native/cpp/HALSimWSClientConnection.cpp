@@ -4,12 +4,18 @@
 
 #include "wpi/halsim/ws_client/HALSimWSClientConnection.hpp"
 
+#include <cstdint>
 #include <cstdio>
 #include <format>
-#include <string>
+#include <mutex>
+#include <stdexcept>
 
 #include "wpi/halsim/ws_client/HALSimWS.hpp"
+#include "wpi/net/WebSocket.hpp"
 #include "wpi/net/raw_uv_ostream.hpp"
+#include "wpi/net/uv/Buffer.hpp"
+#include "wpi/net/uv/Error.hpp"
+#include "wpi/util/SmallVector.hpp"
 #include "wpi/util/print.hpp"
 
 namespace uv = wpi::net::uv;

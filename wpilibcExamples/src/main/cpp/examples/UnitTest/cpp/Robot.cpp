@@ -4,6 +4,9 @@
 
 #include "Robot.hpp"
 
+#include "Constants.hpp"
+#include "wpi/framework/RobotBase.hpp"  // IWYU pragma: keep
+
 /**
  * This function is called periodically during teleoperated mode.
  */

@@ -3,9 +3,12 @@
 // the WPILib BSD license file in the root directory of this project.
 
 #include <array>
+#include <chrono>
+#include <cstdlib>
 #include <string>
 #include <string_view>
 #include <thread>
+#include <utility>
 #include <vector>
 
 #include <catch2/catch_test_macros.hpp>

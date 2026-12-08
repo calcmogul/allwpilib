@@ -4,6 +4,7 @@
 
 #pragma once
 
+#include "wpi/hal/DriverStationTypes.h"
 #include "wpi/hal/DriverStationTypes.hpp"
 #include "wpi/hal/simulation/MockHooks.h"
 

@@ -4,6 +4,7 @@
 
 #pragma once
 
+#include <cstddef>
 #include <functional>
 #include <memory>
 #include <span>
@@ -12,6 +13,8 @@
 
 #include <uv.h>
 
+#include "wpi/net/uv/Buffer.hpp"
+#include "wpi/net/uv/Error.hpp"
 #include "wpi/net/uv/Handle.hpp"
 #include "wpi/net/uv/Request.hpp"
 #include "wpi/util/Signal.h"

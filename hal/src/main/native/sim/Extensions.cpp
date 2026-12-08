@@ -5,12 +5,15 @@
 #include "wpi/hal/Extensions.h"
 
 #include <cstdio>
+#include <cstdlib>
 #include <format>
+#include <mutex>
 #include <string>
 #include <string_view>
 #include <utility>
 #include <vector>
 
+#include "wpi/hal/Types.h"
 #include "wpi/util/StringExtras.hpp"
 #include "wpi/util/fs.hpp"
 #include "wpi/util/print.hpp"

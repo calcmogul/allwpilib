@@ -7,7 +7,10 @@
 #include <cmath>
 
 #include "wpi/driverstation/DriverStation.hpp"
+#include "wpi/driverstation/POVDirection.hpp"
 #include "wpi/event/BooleanEvent.hpp"
+#include "wpi/event/EventLoop.hpp"
+#include "wpi/units/angle.hpp"
 #include "wpi/util/UsageReporting.hpp"
 
 using namespace wpi;

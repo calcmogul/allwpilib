@@ -4,7 +4,10 @@
 
 #include "subsystems/Shooter.hpp"
 
+#include "Constants.hpp"
 #include "wpi/commands2/Commands.hpp"
+#include "wpi/units/angular_velocity.hpp"
+#include "wpi/units/voltage.hpp"
 
 Shooter::Shooter() {
   shooterFeedback.SetTolerance(ShooterConstants::SHOOTER_TOLERANCE.value());

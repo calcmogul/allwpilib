@@ -4,10 +4,12 @@
 
 #include "wpi/hardware/pneumatic/Solenoid.hpp"
 
-#include <utility>
-
+#include "wpi/hardware/bus/CANPort.hpp"
+#include "wpi/hardware/pneumatic/PneumaticsBase.hpp"
+#include "wpi/hardware/pneumatic/PneumaticsModuleType.hpp"
 #include "wpi/system/Errors.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"
+#include "wpi/units/time.hpp"
 
 using namespace wpi;
 

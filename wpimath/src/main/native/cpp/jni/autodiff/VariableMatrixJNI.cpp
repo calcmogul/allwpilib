@@ -4,10 +4,12 @@
 
 #include <jni.h>
 
+#include <cstddef>
 #include <vector>
 
 #include <sleipnir/autodiff/variable.hpp>
 #include <sleipnir/autodiff/variable_matrix.hpp>
+#include <sleipnir/util/empty.hpp>
 
 #include "org_wpilib_math_autodiff_VariableMatrixJNI.h"
 #include "wpi/util/jni_util.hpp"

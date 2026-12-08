@@ -4,13 +4,18 @@
 
 #include "wpi/system/RobotController.hpp"
 
+#include <cstdint>
 #include <functional>
 #include <string>
 
 #include "wpi/hal/CAN.h"
 #include "wpi/hal/HAL.h"
 #include "wpi/hal/Power.h"
+#include "wpi/hardware/bus/CANPort.hpp"
 #include "wpi/system/Errors.hpp"
+#include "wpi/units/temperature.hpp"
+#include "wpi/units/voltage.hpp"
+#include "wpi/util/string.h"
 #include "wpi/util/string.hpp"
 
 using namespace wpi;

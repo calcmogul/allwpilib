@@ -4,10 +4,12 @@
 
 #include "wpi/commands2/button/RobotModeTriggers.hpp"
 
+#include <catch2/catch_test_macros.hpp>
+
 #include "../CommandTestBase.hpp"
 #include "wpi/commands2/button/Trigger.hpp"
 #include "wpi/driverstation/RobotState.hpp"
-#include "wpi/hal/DriverStationTypes.h"
+#include "wpi/hal/DriverStationTypes.hpp"
 #include "wpi/simulation/DriverStationSim.hpp"
 
 using namespace wpi::cmd;

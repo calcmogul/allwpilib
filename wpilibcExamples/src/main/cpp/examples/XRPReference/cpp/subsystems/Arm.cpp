@@ -4,6 +4,8 @@
 
 #include "subsystems/Arm.hpp"
 
+#include "wpi/units/angle.hpp"
+
 void Arm::Periodic() {
   // This method will be called once per scheduler run.
 }

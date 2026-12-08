@@ -4,6 +4,8 @@
 
 #include "wpi/system/ScopedTracer.hpp"
 
+#include <string_view>
+
 #include "wpi/util/raw_ostream.hpp"
 
 using namespace wpi;

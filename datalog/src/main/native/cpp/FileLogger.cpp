@@ -12,13 +12,16 @@
 #endif
 
 #include <chrono>
-#include <format>
+#include <cstddef>
+#include <cstdio>
+#include <functional>
 #include <string>
 #include <string_view>
 #include <thread>
-#include <tuple>
 #include <utility>
 
+#include "wpi/datalog/DataLog.hpp"
+#include "wpi/util/SmallVector.hpp"
 #include "wpi/util/StringExtras.hpp"
 
 namespace wpi::log {

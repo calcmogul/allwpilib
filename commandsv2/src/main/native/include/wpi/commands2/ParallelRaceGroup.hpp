@@ -14,6 +14,7 @@
 #include <utility>
 #include <vector>
 
+#include "wpi/commands2/Command.hpp"
 #include "wpi/commands2/CommandHelper.hpp"
 #include "wpi/util/DecayedDerivedFrom.hpp"
 

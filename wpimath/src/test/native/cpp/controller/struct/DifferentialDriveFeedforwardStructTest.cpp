@@ -6,6 +6,9 @@
 
 #include "../../StructTestBase.hpp"
 #include "wpi/math/controller/DifferentialDriveFeedforward.hpp"
+#include "wpi/units/acceleration.hpp"
+#include "wpi/units/velocity.hpp"
+#include "wpi/units/voltage.hpp"
 
 using namespace wpi::math;
 

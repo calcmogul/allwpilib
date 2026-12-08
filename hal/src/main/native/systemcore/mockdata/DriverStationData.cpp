@@ -4,8 +4,14 @@
 
 #include "wpi/hal/simulation/DriverStationData.h"
 
+#include <cstddef>
+#include <cstdint>
+
 #include "wpi/hal/DriverStationTypes.h"
+#include "wpi/hal/Types.h"
+#include "wpi/hal/simulation/NotifyListener.h"
 #include "wpi/hal/simulation/SimDataValue.hpp"
+#include "wpi/util/string.h"
 
 extern "C" {
 void HALSIM_ResetDriverStationData(void) {}

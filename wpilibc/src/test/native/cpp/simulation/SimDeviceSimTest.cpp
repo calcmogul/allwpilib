@@ -7,9 +7,9 @@
 #include <string_view>
 
 #include <catch2/catch_test_macros.hpp>
-#include <catch2/matchers/catch_matchers_floating_point.hpp>
 
-#include "wpi/hal/SimDevice.h"
+#include "wpi/hal/SimDevice.hpp"
+#include "wpi/hal/Types.h"
 
 using namespace wpi::sim;
 

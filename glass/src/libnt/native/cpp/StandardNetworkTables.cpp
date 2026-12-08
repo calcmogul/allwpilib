@@ -4,6 +4,13 @@
 
 #include <memory>
 
+#include <imgui.h>
+
+#include "wpi/glass/Model.hpp"
+#include "wpi/glass/View.hpp"
+#include "wpi/glass/hardware/DIO.hpp"
+#include "wpi/glass/hardware/Gyro.hpp"
+#include "wpi/glass/hardware/MotorController.hpp"
 #include "wpi/glass/networktables/NTAlerts.hpp"
 #include "wpi/glass/networktables/NTCommandScheduler.hpp"
 #include "wpi/glass/networktables/NTCommandSelector.hpp"
@@ -21,6 +28,18 @@
 #include "wpi/glass/networktables/NTSelectable.hpp"
 #include "wpi/glass/networktables/NTSubsystem.hpp"
 #include "wpi/glass/networktables/NetworkTablesProvider.hpp"
+#include "wpi/glass/other/Alerts.hpp"
+#include "wpi/glass/other/CommandScheduler.hpp"
+#include "wpi/glass/other/CommandSelector.hpp"
+#include "wpi/glass/other/DS.hpp"
+#include "wpi/glass/other/Drive.hpp"
+#include "wpi/glass/other/Field2D.hpp"
+#include "wpi/glass/other/Mechanism2D.hpp"
+#include "wpi/glass/other/PIDController.hpp"
+#include "wpi/glass/other/ProfiledPIDController.hpp"
+#include "wpi/glass/other/Selectable.hpp"
+#include "wpi/glass/other/Subsystem.hpp"
+#include "wpi/nt/NetworkTableInstance.hpp"
 
 using namespace wpi::glass;
 

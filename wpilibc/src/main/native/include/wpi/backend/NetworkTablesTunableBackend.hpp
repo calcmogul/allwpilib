@@ -13,7 +13,10 @@
 
 #include "wpi/nt/NetworkTableInstance.hpp"
 #include "wpi/nt/NetworkTableListener.hpp"
+#include "wpi/nt/ntcore_c.h"
+#include "wpi/nt/ntcore_cpp.hpp"
 #include "wpi/tunables/TunableBackend.hpp"
+#include "wpi/tunables/detail/TunableTypeValue.hpp"
 #include "wpi/util/DenseMap.hpp"
 #include "wpi/util/StringMap.hpp"
 #include "wpi/util/mutex.hpp"

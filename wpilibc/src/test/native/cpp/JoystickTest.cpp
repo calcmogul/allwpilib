@@ -5,10 +5,12 @@
 #include "wpi/driverstation/Joystick.hpp"
 
 #include <catch2/catch_test_macros.hpp>
+#include <catch2/matchers/catch_matchers.hpp>
 #include <catch2/matchers/catch_matchers_floating_point.hpp>
 
 #include "JoystickTestMacros.hpp"
 #include "wpi/simulation/JoystickSim.hpp"
+#include "wpi/units/angle.hpp"
 
 using namespace wpi;
 

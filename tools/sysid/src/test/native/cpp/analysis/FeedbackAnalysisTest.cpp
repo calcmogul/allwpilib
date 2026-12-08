@@ -8,6 +8,7 @@
 #include <catch2/catch_test_macros.hpp>
 
 #include "wpi/sysid/analysis/FeedbackControllerPreset.hpp"
+#include "wpi/units/time.hpp"
 
 TEST_CASE("FeedbackAnalysisTest VelocitySystem1", "[sysid]") {
   auto Kv = 3.060;

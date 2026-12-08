@@ -9,6 +9,8 @@
 #include "subsystems/Drivetrain.hpp"
 #include "wpi/commands2/CommandHelper.hpp"
 #include "wpi/commands2/SequentialCommandGroup.hpp"
+#include "wpi/units/angle.hpp"
+#include "wpi/units/length.hpp"
 
 class AutonomousDistance
     : public wpi::cmd::CommandHelper<wpi::cmd::SequentialCommandGroup,

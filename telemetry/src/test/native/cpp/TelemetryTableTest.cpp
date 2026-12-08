@@ -8,6 +8,7 @@
 
 #include <array>
 #include <atomic>
+#include <cstddef>
 #include <format>
 #include <future>
 #include <memory>
@@ -27,6 +28,7 @@
 #include "wpi/telemetry/MultiTelemetryBackend.hpp"
 #include "wpi/telemetry/Telemetry.hpp"
 #include "wpi/telemetry/TelemetryEntry.hpp"
+#include "wpi/telemetry/TelemetryLoggable.hpp"
 #include "wpi/telemetry/TelemetryRegistry.hpp"
 #include "wpi/util/StringMap.hpp"
 #include "wpi/util/struct/Struct.hpp"

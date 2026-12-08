@@ -7,13 +7,16 @@
 #include <stdint.h>
 
 #include <atomic>
+#include <mutex>
 #include <span>
 #include <utility>
 #include <vector>
 
 #include "wpi/nt/NetworkTableInstance.hpp"
 #include "wpi/nt/Topic.hpp"
+#include "wpi/nt/ntcore_c.h"
 #include "wpi/nt/ntcore_cpp.hpp"
+#include "wpi/nt/ntcore_cpp_types.hpp"
 #include "wpi/util/SmallVector.hpp"
 #include "wpi/util/mutex.hpp"
 #include "wpi/util/protobuf/Protobuf.hpp"

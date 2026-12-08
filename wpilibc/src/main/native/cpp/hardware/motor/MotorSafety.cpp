@@ -4,14 +4,20 @@
 
 #include "wpi/hardware/motor/MotorSafety.hpp"
 
+#include <atomic>
+#include <exception>
+#include <mutex>
 #include <utility>
 
 #include "wpi/driverstation/RobotState.hpp"
 #include "wpi/hal/DriverStation.h"
 #include "wpi/hal/DriverStationTypes.h"
 #include "wpi/system/Errors.hpp"
+#include "wpi/system/Timer.hpp"
 #include "wpi/util/SafeThread.hpp"
 #include "wpi/util/SmallPtrSet.hpp"
+#include "wpi/util/Synchronization.hpp"
+#include "wpi/util/mutex.hpp"
 
 using namespace wpi;
 

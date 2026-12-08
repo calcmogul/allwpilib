@@ -8,6 +8,7 @@
 #include <cstdio>
 
 #include "wpi/driverstation/DriverStationDisplay.hpp"
+#include "wpi/units/time.hpp"
 
 using namespace wpi::units::literals;
 

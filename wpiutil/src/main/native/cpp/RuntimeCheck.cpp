@@ -4,6 +4,10 @@
 
 #include "wpi/util/RuntimeCheck.h"
 
+#include <cstdint>
+
+#include "wpi/util/string.h"
+
 #ifdef _WIN32
 #include <memory>
 #pragma comment(lib, "version.lib")  // for VerQueryValueW

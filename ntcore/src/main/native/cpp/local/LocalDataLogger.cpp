@@ -4,7 +4,9 @@
 
 #include "LocalDataLogger.hpp"
 
+#include <cstdint>
 #include <format>
+#include <string_view>
 
 #include "wpi/datalog/DataLog.hpp"
 #include "wpi/util/StringExtras.hpp"

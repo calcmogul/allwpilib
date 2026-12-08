@@ -4,12 +4,18 @@
 
 #include "wpi/hal/CANAPI.h"
 
+#include <cstdint>
+#include <cstring>
 #include <memory>
+#include <mutex>
 
 #include "HALInitializer.hpp"
 #include "PortsInternal.hpp"
 #include "wpi/hal/CAN.h"
+#include "wpi/hal/CANAPITypes.h"
 #include "wpi/hal/Errors.h"
+#include "wpi/hal/Types.h"
+#include "wpi/hal/handles/HandlesInternal.hpp"
 #include "wpi/hal/handles/UnlimitedHandleResource.hpp"
 #include "wpi/util/DenseMap.hpp"
 #include "wpi/util/mutex.hpp"

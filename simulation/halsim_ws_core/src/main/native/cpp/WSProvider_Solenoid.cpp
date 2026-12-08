@@ -4,13 +4,17 @@
 
 #include "wpi/halsim/ws_core/WSProvider_Solenoid.hpp"
 
+#include <cstdint>
 #include <format>
 #include <memory>
 #include <string>
 #include <utility>
 
 #include "wpi/hal/Ports.h"
+#include "wpi/hal/Value.h"
 #include "wpi/hal/simulation/CTREPCMData.h"
+#include "wpi/halsim/ws_core/WSHalProviders.hpp"
+#include "wpi/util/json.hpp"
 
 #define REGISTER_SOLENOID(halsim, jsonid, ctype, haltype)                  \
   HALSIM_RegisterCTREPCMSolenoid##halsim##Callback(                        \

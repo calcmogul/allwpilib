@@ -5,10 +5,14 @@
 #include "wpi/datalog/DataLogWriter.hpp"
 
 #include <memory>
+#include <string_view>
+#include <system_error>
 #include <utility>
 #include <vector>
 
+#include "wpi/datalog/DataLog.hpp"
 #include "wpi/util/raw_ostream.hpp"
+#include "wpi/util/string.h"
 #include "wpi/util/string.hpp"
 
 using namespace wpi::log;

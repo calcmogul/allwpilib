@@ -7,6 +7,8 @@
 #include <catch2/catch_approx.hpp>
 #include <catch2/catch_test_macros.hpp>
 
+#include "wpi/units/angle.hpp"
+
 TEST_CASE("TrackwidthAnalysisTest Calculate", "[sysid]") {
   double result = sysid::CalculateTrackwidth(-0.5386, 0.5386, 90_deg);
   CHECK(result == Catch::Approx(0.6858).margin(1E-4));

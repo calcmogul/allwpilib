@@ -5,6 +5,7 @@
 #pragma once
 
 #include <memory>
+#include <mutex>
 #include <string_view>
 #include <utility>
 
@@ -12,6 +13,7 @@
 #include "wpi/halsim/ws_server/HALSimWeb.hpp"
 #include "wpi/net/HttpWebSocketServerConnection.hpp"
 #include "wpi/net/uv/Buffer.hpp"
+#include "wpi/net/uv/Stream.hpp"
 
 namespace wpi::util {
 class json;

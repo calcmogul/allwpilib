@@ -13,9 +13,10 @@
 #include "VectorSet.hpp"
 #include "local/LocalDataLogger.hpp"
 #include "local/LocalDataLoggerEntry.hpp"
+#include "wpi/nt/ntcore_c.h"
 #include "wpi/nt/ntcore_cpp.hpp"
 #include "wpi/util/SmallVector.hpp"
-#include "wpi/util/Synchronization.h"
+#include "wpi/util/Synchronization.hpp"
 #include "wpi/util/json.hpp"
 
 namespace wpi::nt::local {

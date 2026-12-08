@@ -12,7 +12,11 @@
 #include "wpi/math/system/LinearSystem.hpp"
 #include "wpi/math/trajectory/DrivetrainSplineTrajectoryGenerator.hpp"
 #include "wpi/math/trajectory/TrajectoryConfig.hpp"
+#include "wpi/units/acceleration.hpp"
+#include "wpi/units/angle.hpp"
+#include "wpi/units/length.hpp"
 #include "wpi/units/time.hpp"
+#include "wpi/units/velocity.hpp"
 
 TEST_CASE("KalmanFilterTest SwerveStationary", "[wpimath]") {
   constexpr wpi::units::second_t dt = 20_ms;

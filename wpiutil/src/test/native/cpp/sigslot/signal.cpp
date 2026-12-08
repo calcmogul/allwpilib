@@ -38,11 +38,7 @@ SOFTWARE.
 #include <string>
 #include <utility>
 
-#include <catch2/catch_template_test_macros.hpp>
 #include <catch2/catch_test_macros.hpp>
-#include <catch2/matchers/catch_matchers_floating_point.hpp>
-#include <catch2/matchers/catch_matchers_range_equals.hpp>
-#include <catch2/matchers/catch_matchers_vector.hpp>
 
 using namespace wpi::util::sig;
 
@@ -263,11 +259,12 @@ TEST_CASE("SignalTest Mutation", "[wpiutil][sigslot]") {
 }
 
 TEST_CASE("SignalTest CompatibleArgs", "[wpiutil][sigslot]") {
-  long ll = 0;  // NOLINT(runtime/int)
+  long ll = 0;  // NOLINT(google-runtime-int,runtime/int)
   std::string ss;
-  short ii = 0;  // NOLINT(runtime/int)
+  short ii = 0;  // NOLINT(google-runtime-int,runtime/int)
 
-  auto f = [&](long l, const std::string& s, short i) {  // NOLINT(runtime/int)
+  // NOLINTNEXTLINE(google-runtime-int,runtime/int)
+  auto f = [&](long l, const std::string& s, short i) {
     ll = l;
     ss = s;
     ii = i;

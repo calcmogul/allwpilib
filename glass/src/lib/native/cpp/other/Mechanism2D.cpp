@@ -5,7 +5,6 @@
 #include "wpi/glass/other/Mechanism2D.hpp"
 
 #include <algorithm>
-#include <cmath>
 #include <cstdio>
 #include <memory>
 #include <string>
@@ -14,8 +13,6 @@
 #include <vector>
 
 #include <imgui.h>
-#include <imgui_internal.h>
-#include <imgui_stdlib.h>
 
 #include "wpi/glass/Context.hpp"
 #include "wpi/glass/Storage.hpp"

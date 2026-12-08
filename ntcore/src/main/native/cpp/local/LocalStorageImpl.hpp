@@ -5,10 +5,14 @@
 #pragma once
 
 #include <concepts>
+#include <cstdint>
 #include <memory>
+#include <optional>
+#include <span>
 #include <string_view>
 
 #include "HandleMap.hpp"
+#include "VectorSet.hpp"
 #include "local/LocalDataLogger.hpp"
 #include "local/LocalEntry.hpp"
 #include "local/LocalListener.hpp"
@@ -16,12 +20,13 @@
 #include "local/LocalPublisher.hpp"
 #include "local/LocalSubscriber.hpp"
 #include "local/LocalTopic.hpp"
+#include "local/PubSubConfig.hpp"
+#include "wpi/nt/NetworkTableValue.hpp"
 #include "wpi/nt/ntcore_c.h"
 #include "wpi/nt/ntcore_cpp.hpp"
 #include "wpi/util/DenseMap.hpp"
 #include "wpi/util/StringExtras.hpp"
 #include "wpi/util/StringMap.hpp"
-#include "wpi/util/Synchronization.h"
 #include "wpi/util/json.hpp"
 
 namespace wpi::util {

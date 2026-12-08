@@ -4,11 +4,15 @@
 
 #include "wpi/hardware/motor/PWMMotorController.hpp"
 
+#include <algorithm>
+#include <cmath>
 #include <format>
 #include <string>
 
 #include "wpi/system/RobotController.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"
+#include "wpi/units/time.hpp"
+#include "wpi/units/voltage.hpp"
 
 using namespace wpi;
 

@@ -5,10 +5,12 @@
 #include <jni.h>
 
 #include <cassert>
+#include <cstdint>
 
 #include "HALUtil.hpp"
 #include "org_wpilib_hardware_hal_CounterJNI.h"
 #include "wpi/hal/Counter.h"
+#include "wpi/hal/Types.h"
 #include "wpi/util/jni_util.hpp"
 
 using namespace wpi::hal;

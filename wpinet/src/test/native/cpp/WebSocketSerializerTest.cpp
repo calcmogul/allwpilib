@@ -6,6 +6,8 @@
 
 #include <algorithm>
 #include <array>
+#include <cstddef>
+#include <cstdint>
 #include <functional>
 #include <memory>
 #include <span>
@@ -15,7 +17,10 @@
 #include <catch2/catch_test_macros.hpp>
 
 #include "WebSocketTest.hpp"
+#include "wpi/net/WebSocket.hpp"
 #include "wpi/net/uv/Buffer.hpp"
+#include "wpi/net/uv/Error.hpp"
+#include "wpi/util/Logger.hpp"
 
 namespace wpi::net::uv {
 inline bool operator==(const Buffer& lhs, const Buffer& rhs) {

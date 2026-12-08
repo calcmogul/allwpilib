@@ -4,8 +4,10 @@
 
 #include "wpi/util/struct/SchemaParser.hpp"
 
+#include <cstdint>
 #include <format>
 #include <string>
+#include <string_view>
 #include <utility>
 
 #include "wpi/util/StringExtras.hpp"

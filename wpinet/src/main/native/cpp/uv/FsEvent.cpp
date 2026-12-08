@@ -7,6 +7,7 @@
 #include <cstdlib>
 #include <memory>
 #include <string>
+#include <string_view>
 
 #include "wpi/net/uv/Loop.hpp"
 #include "wpi/util/SmallString.hpp"

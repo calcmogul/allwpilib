@@ -8,12 +8,20 @@
 #include <pty.h>
 #endif
 
+#include <signal.h>
+
 #include <bit>
+#include <csignal>
+#include <cstdint>
 #include <cstdio>
+#include <cstdlib>
 #include <memory>
+#include <span>
 #include <string>
+#include <string_view>
 
 #include "wpi/net/raw_uv_ostream.hpp"
+#include "wpi/net/uv/Buffer.hpp"
 #include "wpi/net/uv/Loop.hpp"
 #include "wpi/net/uv/Pipe.hpp"
 #include "wpi/net/uv/Process.hpp"
@@ -267,6 +275,8 @@ int main(int argc, char* argv[]) {
     std::fputs("could not start subprocess\n", stderr);
     return EXIT_FAILURE;
   }
+  // The event loop is single-threaded, so nothing races with exit()
+  // NOLINTNEXTLINE(concurrency-mt-unsafe)
   proc->exited.connect([](int64_t status, int) { std::exit(status); });
 
   // start reading

@@ -7,8 +7,12 @@
 #include <stdint.h>
 
 #include <algorithm>
+#include <cassert>
 #include <concepts>
+#include <cstddef>
 #include <initializer_list>
+#include <memory>
+#include <mutex>
 #include <optional>
 #include <ranges>
 #include <span>
@@ -17,7 +21,6 @@
 #include <tuple>
 #include <utility>
 #include <vector>
-#include <version>
 
 #include "wpi/util/DenseMap.hpp"
 #include "wpi/util/SmallVector.hpp"

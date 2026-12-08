@@ -4,20 +4,24 @@
 
 #include "wpi/filterdesigner/graph/CreationPopup.hpp"
 
+#include <imgui.h>
+
+#ifndef RUNNING_FILTERDESIGNER_TESTS
 #include <algorithm>
 #include <string>
 #include <typeindex>
+#include <typeinfo>
 #include <unordered_set>
 #include <vector>
 
-#ifndef RUNNING_FILTERDESIGNER_TESTS
-
 #include <ImNodeFlow.h>
-#include <imgui.h>
 
 #include "wpi/filterdesigner/graph/FilterDesignerNode.hpp"
 #include "wpi/filterdesigner/graph/Graph.hpp"
 #include "wpi/filterdesigner/graph/NodeRegistry.hpp"
+#endif
+
+#ifndef RUNNING_FILTERDESIGNER_TESTS
 
 namespace wpi::filterdesigner {
 

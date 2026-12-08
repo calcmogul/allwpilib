@@ -7,6 +7,7 @@
 #include <optional>
 
 #include "wpi/math/protobuf/system.npb.h"
+#include "wpi/math/system/DCMotor.hpp"
 
 std::optional<wpi::math::DCMotor>
 wpi::util::Protobuf<wpi::math::DCMotor>::Unpack(InputStream& stream) {

@@ -9,13 +9,17 @@
 #include <memory>
 #include <string>
 #include <string_view>
+#include <tuple>
 #include <vector>
 
 #include <imgui.h>
 
 #include "wpi/glass/other/Mechanism2D.hpp"
+#include "wpi/nt/NetworkTableInstance.hpp"
 #include "wpi/nt/ntcore_cpp.hpp"
+#include "wpi/units/length.hpp"
 #include "wpi/util/StringExtras.hpp"
+#include "wpi/util/function_ref.hpp"
 
 using namespace wpi::glass;
 

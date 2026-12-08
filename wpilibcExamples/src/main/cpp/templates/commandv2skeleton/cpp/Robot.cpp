@@ -6,6 +6,7 @@
 
 #include "wpi/commands2/CommandScheduler.hpp"
 #include "wpi/commands2/Commands.hpp"
+#include "wpi/framework/RobotBase.hpp"
 
 Robot::Robot() {}
 

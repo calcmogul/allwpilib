@@ -7,14 +7,16 @@
 #include <concepts>
 #include <functional>
 #include <memory>
-#include <string>
-#include <type_traits>
+#include <string_view>
 #include <utility>
 #include <vector>
 
+#include "wpi/commands2/Command.hpp"
 #include "wpi/commands2/CommandPtr.hpp"
 #include "wpi/commands2/Requirements.hpp"
 #include "wpi/commands2/SelectCommand.hpp"
+#include "wpi/units/time.hpp"
+#include "wpi/util/FunctionExtras.hpp"
 
 namespace wpi::cmd {
 class Subsystem;

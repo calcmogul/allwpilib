@@ -5,6 +5,7 @@
 #include "Robot.hpp"
 
 #include "Constants.hpp"
+#include "wpi/framework/RobotBase.hpp"
 
 void Robot::RobotPeriodic() {
   // Update the telemetry, including mechanism visualization, regardless of

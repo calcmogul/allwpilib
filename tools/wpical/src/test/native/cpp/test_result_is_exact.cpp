@@ -6,16 +6,19 @@
 #include <chrono>
 #include <cmath>
 #include <cstdio>
+#include <exception>
 #include <fstream>
 #include <map>
 #include <sstream>
 #include <string>
 #include <vector>
 
+#include <basic-geometry.h>
 #include <catch2/catch_approx.hpp>
 #include <catch2/catch_message.hpp>
 #include <catch2/catch_test_macros.hpp>
 #include <mrcal_wrapper.h>
+#include <opencv2/core/types.hpp>
 
 #include "path_lookup.hpp"
 #include "wpi/util/print.hpp"

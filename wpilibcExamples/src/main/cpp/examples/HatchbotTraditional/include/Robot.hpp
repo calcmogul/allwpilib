@@ -6,7 +6,6 @@
 
 #include "Constants.hpp"
 #include "commands/ComplexAuto.hpp"
-#include "commands/DefaultDrive.hpp"
 #include "commands/DriveDistance.hpp"
 #include "subsystems/DriveSubsystem.hpp"
 #include "subsystems/HatchSubsystem.hpp"

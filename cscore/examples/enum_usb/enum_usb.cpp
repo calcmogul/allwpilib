@@ -5,6 +5,9 @@
 #include <cstdio>
 
 #include "wpi/cs/UsbCamera.hpp"
+#include "wpi/cs/cscore_c.h"
+#include "wpi/cs/cscore_cpp.hpp"
+#include "wpi/util/PixelFormat.hpp"
 #include "wpi/util/print.hpp"
 
 int main() {

@@ -6,6 +6,8 @@
 
 #include <jni.h>
 
+#include <cstdint>
+
 #include "SimulatorJNI.hpp"
 #include "wpi/hal/simulation/NotifyListener.h"
 #include "wpi/util/jni_util.hpp"

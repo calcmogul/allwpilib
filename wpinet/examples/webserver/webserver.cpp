@@ -4,11 +4,15 @@
 
 #include <cstdio>
 #include <memory>
+#include <string_view>
+
+#include <llhttp.h>
 
 #include "wpi/net/EventLoopRunner.hpp"
 #include "wpi/net/HttpServerConnection.hpp"
 #include "wpi/net/HttpUtil.hpp"
 #include "wpi/net/uv/Loop.hpp"
+#include "wpi/net/uv/Stream.hpp"
 #include "wpi/net/uv/Tcp.hpp"
 #include "wpi/util/print.hpp"
 

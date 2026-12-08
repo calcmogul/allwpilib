@@ -4,11 +4,10 @@
 
 #include "wpi/util/StringExtras.hpp"
 
-#include <catch2/catch_template_test_macros.hpp>
+#include <optional>
+#include <string_view>
+
 #include <catch2/catch_test_macros.hpp>
-#include <catch2/matchers/catch_matchers_floating_point.hpp>
-#include <catch2/matchers/catch_matchers_range_equals.hpp>
-#include <catch2/matchers/catch_matchers_vector.hpp>
 
 TEST_CASE("StringExtrasTest RemovePrefix", "[wpiutil]") {
   std::string_view original = "wpilib";

@@ -5,12 +5,19 @@
 #include "wpi/net/HttpUtil.hpp"
 
 #include <cctype>
+#include <cstddef>
+#include <cstring>
 #include <format>
+#include <span>
 #include <string>
+#include <string_view>
+#include <tuple>
 #include <utility>
 
 #include "wpi/util/Base64.hpp"
+#include "wpi/util/SmallString.hpp"
 #include "wpi/util/StringExtras.hpp"
+#include "wpi/util/raw_istream.hpp"
 #include "wpi/util/raw_ostream.hpp"
 
 namespace wpi::net {

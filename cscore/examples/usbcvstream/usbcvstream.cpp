@@ -2,12 +2,17 @@
 // Open Source Software; you can modify and/or share it under the terms of
 // the WPILib BSD license file in the root directory of this project.
 
+#include <cstdint>
+
+#include <opencv2/core.hpp>
 #include <opencv2/core/core.hpp>
+#include <opencv2/core/mat.hpp>
 
 #include "wpi/cs/CvSink.hpp"
 #include "wpi/cs/CvSource.hpp"
 #include "wpi/cs/MjpegServer.hpp"
 #include "wpi/cs/UsbCamera.hpp"
+#include "wpi/util/PixelFormat.hpp"
 #include "wpi/util/print.hpp"
 
 int main() {

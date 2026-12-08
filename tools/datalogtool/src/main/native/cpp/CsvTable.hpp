@@ -13,7 +13,6 @@
 #include <vector>
 
 #include "wpi/util/fmt/raw_ostream.hpp"
-#include "wpi/util/print.hpp"
 #include "wpi/util/raw_ostream.hpp"
 
 /** Buffers consecutive CSV values into rows with a bounded timestamp span. */

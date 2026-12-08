@@ -4,6 +4,14 @@
 
 #include "wpi/math/kinematics/struct/SwerveModulePositionStruct.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
+
+#include "wpi/math/geometry/Rotation2d.hpp"
+#include "wpi/math/kinematics/SwerveModulePosition.hpp"
+#include "wpi/util/struct/Struct.hpp"
+
 namespace {
 constexpr size_t DISTANCE_OFF = 0;
 constexpr size_t ANGLE_OFF = DISTANCE_OFF + 8;

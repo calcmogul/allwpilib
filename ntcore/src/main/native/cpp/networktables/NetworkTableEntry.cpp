@@ -6,6 +6,7 @@
 
 #include "wpi/nt/NetworkTableInstance.hpp"
 #include "wpi/nt/Topic.hpp"
+#include "wpi/nt/ntcore_cpp.hpp"
 
 using namespace wpi::nt;
 

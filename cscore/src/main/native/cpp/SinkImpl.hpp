@@ -5,10 +5,14 @@
 #pragma once
 
 #include <memory>
+#include <mutex>
 #include <string>
 #include <string_view>
 
+#include "PropertyContainer.hpp"
+#include "PropertyImpl.hpp"
 #include "SourceImpl.hpp"
+#include "wpi/cs/cscore_c.h"
 #include "wpi/util/Logger.hpp"
 
 namespace wpi::util {

@@ -6,7 +6,9 @@
 
 #include <stdint.h>
 
+#include <cstddef>
 #include <format>
+#include <functional>
 #include <optional>
 #include <span>
 #include <stdexcept>
@@ -17,6 +19,8 @@
 
 #include "wpi/tunables/Tunable.hpp"
 #include "wpi/tunables/TunableBackend.hpp"
+#include "wpi/tunables/detail/TunableTypeTraits.hpp"
+#include "wpi/tunables/detail/TunableTypeValue.hpp"
 #include "wpi/util/DenseMap.hpp"
 #include "wpi/util/StringMap.hpp"
 #include "wpi/util/mutex.hpp"

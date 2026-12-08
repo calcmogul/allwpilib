@@ -6,6 +6,7 @@
 
 #include <algorithm>
 #include <cinttypes>
+#include <cstdint>
 #include <cstring>
 #include <format>
 #include <functional>
@@ -19,13 +20,14 @@
 
 #include <imgui.h>
 #include <imgui_stdlib.h>
+#include <upb/base/descriptor_constants.h>
+#include <upb/base/string_view.h>
+#include <upb/message/array.h>
 #include <upb/message/message.h>
-#include <upb/mini_table/message.h>
 #include <upb/reflection/def.h>
 #include <upb/reflection/message.h>
-#include <upb/reflection/stage0/google/protobuf/descriptor.upb.h>
-#include <upb/wire/decode.h>
 
+#include "wpi/glass/Context.hpp"
 #include "wpi/glass/ContextInternal.hpp"
 #include "wpi/glass/DataSource.hpp"
 #include "wpi/glass/Storage.hpp"
@@ -37,8 +39,10 @@
 #include "wpi/nt/ntcore_cpp_types.hpp"
 #include "wpi/util/MessagePack.hpp"
 #include "wpi/util/SmallString.hpp"
+#include "wpi/util/SmallVector.hpp"
 #include "wpi/util/SpanExtras.hpp"
 #include "wpi/util/StringExtras.hpp"
+#include "wpi/util/StringMap.hpp"
 #include "wpi/util/mpack.h"
 #include "wpi/util/print.hpp"
 #include "wpi/util/raw_ostream.hpp"
@@ -2327,8 +2331,8 @@ void wpi::glass::DisplayNetworkTablesInfo(NetworkTablesModel* model) {
       ImGui::Text("%s", i.remote_ip.c_str());
       ImGui::TableNextColumn();
       ImGui::Text("%llu",
-                  static_cast<unsigned long long>(  // NOLINT(runtime/int)
-                      i.last_update));
+                  // NOLINTNEXTLINE(google-runtime-int,runtime/int)
+                  static_cast<unsigned long long>(i.last_update));
       ImGui::TableNextColumn();
       ImGui::Text("%d.%d", i.protocol_version >> 8, i.protocol_version & 0xff);
     }

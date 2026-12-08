@@ -2,17 +2,28 @@
 // Open Source Software; you can modify and/or share it under the terms of
 // the WPILib BSD license file in the root directory of this project.
 
+#include <jni.h>
+
+#include <cstddef>
+#include <cstdint>
 #include <format>
 #include <memory>
 #include <span>
 #include <string>
+#include <string_view>
 #include <vector>
 
 #define WPI_RAWFRAME_JNI
 #include "org_wpilib_vision_camera_CameraServerJNI.h"
+#include "wpi/cs/RawEvent.hpp"
+#include "wpi/cs/UsbCameraInfo.hpp"
+#include "wpi/cs/VideoMode.hpp"
+#include "wpi/cs/cscore_c.h"
 #include "wpi/cs/cscore_cpp.hpp"
 #include "wpi/cs/cscore_raw.hpp"
 #include "wpi/cs/cscore_runloop.hpp"
+#include "wpi/util/PixelFormat.hpp"
+#include "wpi/util/RawFrame.h"
 #include "wpi/util/RawFrame.hpp"
 #include "wpi/util/jni_util.hpp"
 

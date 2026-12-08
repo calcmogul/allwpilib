@@ -4,10 +4,13 @@
 
 #pragma once
 
+#include <cstdint>
 #include <string>
+#include <string_view>
 
 #include "wpi/driverstation/GenericHID.hpp"
 #include "wpi/driverstation/HIDDevice.hpp"
+#include "wpi/driverstation/TouchpadFinger.hpp"
 #include "wpi/telemetry/TelemetryLoggable.hpp"
 
 namespace wpi {

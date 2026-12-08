@@ -5,7 +5,9 @@
 #include "wpi/commands2/PrintCommand.hpp"
 
 #include <string>
+#include <string_view>
 
+#include "wpi/commands2/CommandHelper.hpp"
 #include "wpi/util/print.hpp"
 
 using namespace wpi::cmd;

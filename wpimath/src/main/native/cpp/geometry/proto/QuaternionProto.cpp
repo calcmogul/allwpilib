@@ -4,6 +4,9 @@
 
 #include "wpi/math/geometry/proto/QuaternionProto.hpp"
 
+#include <optional>
+
+#include "wpi/math/geometry/Quaternion.hpp"
 #include "wpi/math/protobuf/geometry3d.npb.h"
 
 std::optional<wpi::math::Quaternion>

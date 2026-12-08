@@ -4,6 +4,12 @@
 
 #include "commands/ComplexAuto.hpp"
 
+#include "Constants.hpp"
+#include "commands/DriveDistance.hpp"
+#include "commands/ReleaseHatch.hpp"
+#include "subsystems/DriveSubsystem.hpp"
+#include "subsystems/HatchSubsystem.hpp"
+
 using namespace AutoConstants;
 
 ComplexAuto::ComplexAuto(DriveSubsystem* drive, HatchSubsystem* hatch) {

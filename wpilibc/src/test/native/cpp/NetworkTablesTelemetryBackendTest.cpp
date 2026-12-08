@@ -4,6 +4,8 @@
 
 #include "wpi/backend/NetworkTablesTelemetryBackend.hpp"
 
+#include <cstddef>
+#include <cstdint>
 #include <format>
 #include <iterator>
 #include <memory>
@@ -18,6 +20,7 @@
 
 #include "wpi/math/geometry/Translation2d.hpp"
 #include "wpi/math/geometry/proto/Translation2dProto.hpp"
+#include "wpi/math/protobuf/geometry2d.npb.h"
 #include "wpi/nt/DoubleTopic.hpp"
 #include "wpi/nt/GenericEntry.hpp"
 #include "wpi/nt/NetworkTableInstance.hpp"
@@ -25,8 +28,8 @@
 #include "wpi/nt/StructArrayTopic.hpp"
 #include "wpi/nt/StructTopic.hpp"
 #include "wpi/telemetry/Telemetry.hpp"
-#include "wpi/telemetry/TelemetryEntry.hpp"
 #include "wpi/telemetry/TelemetryRegistry.hpp"
+#include "wpi/units/length.hpp"
 #include "wpi/util/SmallVector.hpp"
 #include "wpi/util/json.hpp"
 #include "wpi/util/protobuf/Protobuf.hpp"

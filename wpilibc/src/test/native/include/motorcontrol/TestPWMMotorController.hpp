@@ -5,6 +5,7 @@
 #pragma once
 
 #include "wpi/hardware/motor/PWMMotorController.hpp"
+#include "wpi/units/time.hpp"
 
 namespace wpi {
 

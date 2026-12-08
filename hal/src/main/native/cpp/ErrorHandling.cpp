@@ -4,11 +4,14 @@
 
 #include "wpi/hal/ErrorHandling.hpp"
 
+#include <cstdint>
 #include <format>
 #include <string>
+#include <string_view>
 
 #include "wpi/hal/Errors.h"
 #include "wpi/hal/HAL.h"
+#include "wpi/hal/Types.h"
 
 namespace {
 struct LastErrorStorage {

@@ -4,13 +4,9 @@
 
 #pragma once
 
-#include <memory>
-#include <utility>
-
 #include <catch2/catch_test_macros.hpp>
 
-#include "CommandTestBase.hpp"
-#include "make_vector.hpp"
+#include "wpi/commands2/Command.hpp"
 #include "wpi/commands2/Commands.hpp"
 
 namespace wpi::cmd {

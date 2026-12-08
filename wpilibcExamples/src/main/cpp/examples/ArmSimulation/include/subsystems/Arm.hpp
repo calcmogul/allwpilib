@@ -7,17 +7,16 @@
 #include "Constants.hpp"
 #include "wpi/drivers/motor/PWMSparkMax.hpp"
 #include "wpi/hardware/rotation/Encoder.hpp"
-#include "wpi/math/controller/ArmFeedforward.hpp"
 #include "wpi/math/controller/PIDController.hpp"
-#include "wpi/simulation/BatterySim.hpp"
+#include "wpi/math/system/DCMotor.hpp"
 #include "wpi/simulation/EncoderSim.hpp"
-#include "wpi/simulation/PWMSim.hpp"
-#include "wpi/simulation/RoboRioSim.hpp"
 #include "wpi/simulation/SingleJointedArmSim.hpp"
 #include "wpi/smartdashboard/Mechanism2d.hpp"
 #include "wpi/smartdashboard/MechanismLigament2d.hpp"
 #include "wpi/smartdashboard/MechanismRoot2d.hpp"
+#include "wpi/units/angle.hpp"
 #include "wpi/units/length.hpp"
+#include "wpi/util/Color.hpp"
 
 class Arm {
  public:

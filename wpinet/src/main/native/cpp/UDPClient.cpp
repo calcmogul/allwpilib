@@ -12,15 +12,20 @@
 #include <arpa/inet.h>
 #include <fcntl.h>
 #include <netinet/in.h>
+#include <sys/socket.h>
 #include <sys/time.h>
 #include <unistd.h>
 #endif
 
+#include <cstdint>
+#include <cstring>
+#include <span>
 #include <utility>
 
 #include "wpi/net/SocketError.hpp"
 #include "wpi/util/Logger.hpp"
 #include "wpi/util/SmallString.hpp"
+#include "wpi/util/SmallVector.hpp"
 
 using namespace wpi::net;
 

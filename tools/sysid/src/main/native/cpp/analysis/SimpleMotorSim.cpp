@@ -5,6 +5,8 @@
 #include "wpi/sysid/analysis/SimpleMotorSim.hpp"
 
 #include "wpi/math/system/Discretization.hpp"
+#include "wpi/units/time.hpp"
+#include "wpi/units/voltage.hpp"
 #include "wpi/util/MathExtras.hpp"
 
 using namespace sysid;

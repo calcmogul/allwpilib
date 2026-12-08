@@ -4,11 +4,12 @@
 
 #pragma once
 
+#include <atomic>
 #include <memory>
 #include <utility>
 #include <vector>
 
-#include "Log.hpp"
+#include "Handle.hpp"
 #include "NetworkListener.hpp"
 #include "Notifier.hpp"
 #include "SinkImpl.hpp"
@@ -16,6 +17,7 @@
 #include "Telemetry.hpp"
 #include "UnlimitedHandleResource.hpp"
 #include "UsbCameraListener.hpp"
+#include "wpi/cs/cscore_c.h"
 #include "wpi/net/EventLoopRunner.hpp"
 #include "wpi/util/Logger.hpp"
 

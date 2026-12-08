@@ -7,12 +7,13 @@
 #include <functional>
 #include <optional>
 #include <string>
+#include <string_view>
 
 #include "wpi/commands2/Requirements.hpp"
 #include "wpi/commands2/Subsystem.hpp"
 #include "wpi/telemetry/TelemetryLoggable.hpp"
 #include "wpi/tunables/ComplexTunable.hpp"
-#include "wpi/tunables/Tunable.hpp"
+#include "wpi/tunables/Tunable.hpp"  // IWYU pragma: keep
 #include "wpi/units/time.hpp"
 #include "wpi/util/SmallSet.hpp"
 

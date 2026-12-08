@@ -4,12 +4,19 @@
 
 #include "wpi/net/MulticastServiceResolver.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <cstdlib>
+#include <cstring>
 #include <memory>
+#include <mutex>
 #include <utility>
 #include <vector>
 
 #include "MulticastHandleManager.hpp"
+#include "wpi/net/MulticastServiceResolver.h"
 #include "wpi/util/MemAlloc.hpp"
+#include "wpi/util/Synchronization.h"
 
 extern "C" {
 

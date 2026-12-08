@@ -5,6 +5,8 @@
 #include "commands/Autos.hpp"
 
 #include "commands/ExampleCommand.hpp"
+#include "subsystems/ExampleSubsystem.hpp"
+#include "wpi/commands2/CommandPtr.hpp"
 #include "wpi/commands2/Commands.hpp"
 
 wpi::cmd::CommandPtr autos::ExampleAuto(ExampleSubsystem* subsystem) {

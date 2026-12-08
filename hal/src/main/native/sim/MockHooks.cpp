@@ -7,11 +7,15 @@
 #include <algorithm>
 #include <atomic>
 #include <chrono>
+#include <cstdint>
 #include <limits>
 #include <thread>
 
 #include "MockHooksInternal.hpp"
 #include "NotifierInternal.hpp"
+#include "wpi/hal/DriverStationTypes.h"
+#include "wpi/hal/HAL.h"
+#include "wpi/hal/Types.h"
 #include "wpi/hal/simulation/NotifierData.h"
 #include "wpi/util/print.hpp"
 #include "wpi/util/timestamp.hpp"

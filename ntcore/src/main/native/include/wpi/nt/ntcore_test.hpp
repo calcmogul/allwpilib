@@ -6,7 +6,10 @@
 
 #include <stdint.h>
 
-#include "wpi/nt/ntcore.h"
+#include <cstddef>
+
+#include "wpi/nt/ntcore_c.h"
+#include "wpi/util/string.h"
 
 // Functions in this header are to be used only for testing
 

@@ -6,6 +6,7 @@
 
 #include <atomic>
 #include <cstddef>
+#include <cstdint>
 #include <memory>
 #include <string>
 #include <string_view>
@@ -14,6 +15,7 @@
 #include "Frame.hpp"
 #include "Image.hpp"
 #include "PropertyContainer.hpp"
+#include "PropertyImpl.hpp"
 #include "wpi/cs/VideoMode.hpp"
 #include "wpi/cs/cscore_c.h"
 #include "wpi/util/Logger.hpp"

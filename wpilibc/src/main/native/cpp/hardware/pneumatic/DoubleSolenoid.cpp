@@ -5,13 +5,12 @@
 #include "wpi/hardware/pneumatic/DoubleSolenoid.hpp"
 
 #include <format>
-#include <utility>
 
-#include "wpi/hal/Ports.h"
+#include "wpi/hardware/bus/CANPort.hpp"
+#include "wpi/hardware/pneumatic/PneumaticsBase.hpp"
+#include "wpi/hardware/pneumatic/PneumaticsModuleType.hpp"
 #include "wpi/system/Errors.hpp"
 #include "wpi/telemetry/TelemetryTable.hpp"
-#include "wpi/util/NullDeleter.hpp"
-#include "wpi/util/SensorUtil.hpp"
 
 using namespace wpi;
 

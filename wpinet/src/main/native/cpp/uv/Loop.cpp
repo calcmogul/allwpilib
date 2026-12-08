@@ -4,7 +4,12 @@
 
 #include "wpi/net/uv/Loop.hpp"
 
+#include <signal.h>
+
+#include <csignal>
 #include <memory>
+
+#include "wpi/util/function_ref.hpp"
 
 using namespace wpi::net::uv;
 

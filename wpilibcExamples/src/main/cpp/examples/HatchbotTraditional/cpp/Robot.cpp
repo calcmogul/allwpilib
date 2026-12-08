@@ -10,6 +10,7 @@
 #include "commands/ReleaseHatch.hpp"
 #include "wpi/commands2/CommandScheduler.hpp"
 #include "wpi/driverstation/DriverStation.hpp"
+#include "wpi/framework/RobotBase.hpp"
 #include "wpi/system/DataLogManager.hpp"
 #include "wpi/telemetry/Telemetry.hpp"
 #include "wpi/tunables/Tunables.hpp"

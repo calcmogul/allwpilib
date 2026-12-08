@@ -5,7 +5,10 @@
 #include "wpi/halsim/ws_core/WSProvider_PCM.hpp"
 
 #include "wpi/hal/Ports.h"
+#include "wpi/hal/Value.h"
 #include "wpi/hal/simulation/CTREPCMData.h"
+#include "wpi/halsim/ws_core/WSHalProviders.hpp"
+#include "wpi/util/json.hpp"
 
 #define REGISTER_CTREPCM(halsim, jsonid, ctype, haltype)                 \
   HALSIM_RegisterCTREPCM##halsim##Callback(                              \

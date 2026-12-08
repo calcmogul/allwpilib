@@ -3,6 +3,8 @@
 // the WPILib BSD license file in the root directory of this project.
 
 #include <chrono>
+#include <cstdint>
+#include <cstdlib>
 #include <format>
 #include <utility>
 #include <vector>

@@ -6,14 +6,20 @@
 
 #include <algorithm>
 #include <cstddef>
+#include <cstdint>
 #include <cstdlib>
+#include <cstring>
 #include <utility>
 #include <vector>
 
 #include "c_util.hpp"
+#include "wpi/cs/RawEvent.hpp"
+#include "wpi/cs/VideoMode.hpp"
 #include "wpi/cs/cscore_cpp.hpp"
 #include "wpi/util/MemAlloc.hpp"
+#include "wpi/util/PixelFormat.h"
 #include "wpi/util/PixelFormat.hpp"
+#include "wpi/util/string.h"
 #include "wpi/util/string.hpp"
 
 static CS_Event ConvertToC(const wpi::cs::RawEvent& rawEvent) {

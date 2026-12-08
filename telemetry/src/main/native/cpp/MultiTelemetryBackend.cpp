@@ -5,12 +5,18 @@
 #include "wpi/telemetry/MultiTelemetryBackend.hpp"
 
 #include <atomic>
+#include <cstdint>
+#include <initializer_list>
 #include <memory>
+#include <mutex>
+#include <span>
 #include <stdexcept>
 #include <string>
+#include <string_view>
 #include <utility>
 #include <vector>
 
+#include "wpi/telemetry/TelemetryBackend.hpp"
 #include "wpi/telemetry/TelemetryEntry.hpp"
 
 using namespace wpi;

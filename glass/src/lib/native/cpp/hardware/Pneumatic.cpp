@@ -4,8 +4,6 @@
 
 #include "wpi/glass/hardware/Pneumatic.hpp"
 
-#include <cstdio>
-#include <cstring>
 #include <string>
 
 #include <imgui.h>

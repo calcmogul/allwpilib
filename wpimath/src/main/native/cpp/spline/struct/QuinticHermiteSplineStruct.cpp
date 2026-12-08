@@ -4,6 +4,13 @@
 
 #include "wpi/math/spline/struct/QuinticHermiteSplineStruct.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
+
+#include "wpi/math/spline/QuinticHermiteSpline.hpp"
+#include "wpi/util/struct/Struct.hpp"
+
 namespace {
 constexpr size_t X_INITIAL_OFF = 0;
 constexpr size_t X_FINAL_OFF = X_INITIAL_OFF + 3 * 8;

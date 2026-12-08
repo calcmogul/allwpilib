@@ -12,16 +12,16 @@
 
 #include "wpi/util/StringMap.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <sstream>
 #include <string>
 #include <string_view>
 #include <tuple>
 #include <utility>
 
-#include <catch2/catch_template_test_macros.hpp>
+#include <catch2/catch_message.hpp>
 #include <catch2/catch_test_macros.hpp>
-#include <catch2/matchers/catch_matchers_floating_point.hpp>
-#include <catch2/matchers/catch_matchers_range_equals.hpp>
-#include <catch2/matchers/catch_matchers_vector.hpp>
 
 using namespace wpi::util;
 

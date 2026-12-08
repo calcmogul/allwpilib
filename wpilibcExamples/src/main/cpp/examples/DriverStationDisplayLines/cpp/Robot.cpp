@@ -5,6 +5,8 @@
 #include "Robot.hpp"
 
 #include "opmode/DefaultTeleop.hpp"
+#include "wpi/framework/OpModeRobot.hpp"
+#include "wpi/framework/RobotBase.hpp"
 
 Robot::Robot() {
   AddOpMode<DefaultTeleop>(wpi::RobotMode::TELEOPERATED, "Default Teleop");

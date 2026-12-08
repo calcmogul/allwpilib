@@ -7,6 +7,8 @@
 #include <memory>
 #include <utility>
 
+#include "wpi/util/FunctionExtras.hpp"
+
 using namespace wpi::glass;
 
 namespace {

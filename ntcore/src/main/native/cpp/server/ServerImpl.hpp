@@ -6,6 +6,7 @@
 
 #include <stdint.h>
 
+#include <cstddef>
 #include <memory>
 #include <span>
 #include <string>
@@ -16,6 +17,7 @@
 #include "server/Functions.hpp"
 #include "server/ServerClient.hpp"
 #include "server/ServerStorage.hpp"
+#include "wpi/nt/ntcore_cpp.hpp"
 
 namespace wpi::util {
 class Logger;

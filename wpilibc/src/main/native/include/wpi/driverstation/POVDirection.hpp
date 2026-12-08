@@ -9,6 +9,7 @@
 
 #include "wpi/hal/DriverStationTypes.h"
 #include "wpi/math/geometry/Rotation2d.hpp"
+#include "wpi/units/angle.hpp"
 
 namespace wpi {
 

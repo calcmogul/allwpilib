@@ -4,7 +4,9 @@
 
 #include "wpi/halsim/ws_core/WSBaseProvider.hpp"
 
-#include <utility>
+#include <string_view>
+
+#include "wpi/util/json.hpp"
 
 namespace wpilibws {
 

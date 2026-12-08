@@ -4,6 +4,12 @@
 
 #include "wpi/commands2/button/CommandJoystick.hpp"
 
+#include "wpi/commands2/button/CommandGenericHID.hpp"
+#include "wpi/commands2/button/Trigger.hpp"
+#include "wpi/driverstation/DriverStation.hpp"
+#include "wpi/event/EventLoop.hpp"
+#include "wpi/units/angle.hpp"
+
 using namespace wpi::cmd;
 
 CommandJoystick::CommandJoystick(int port)

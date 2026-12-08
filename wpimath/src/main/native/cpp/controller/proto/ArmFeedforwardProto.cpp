@@ -6,7 +6,9 @@
 
 #include <optional>
 
+#include "wpi/math/controller/ArmFeedforward.hpp"
 #include "wpi/math/protobuf/controller.npb.h"
+#include "wpi/units/base.hpp"
 
 std::optional<wpi::math::ArmFeedforward>
 wpi::util::Protobuf<wpi::math::ArmFeedforward>::Unpack(InputStream& stream) {

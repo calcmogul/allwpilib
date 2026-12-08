@@ -5,21 +5,34 @@
 #include "wpi/tunables/Tunable.hpp"
 
 #include <array>
+#include <concepts>
+#include <cstddef>
+#include <cstdint>
 #include <memory>
 #include <optional>
+#include <span>
 #include <stdexcept>
 #include <string>
+#include <string_view>
 #include <utility>
 #include <vector>
 
 #include <catch2/catch_test_macros.hpp>
 
 #include "wpi/tunables/ComplexTunable.hpp"
+#include "wpi/tunables/CustomTunable.hpp"
 #include "wpi/tunables/MockTunableBackend.hpp"
 #include "wpi/tunables/TunableBackend.hpp"
 #include "wpi/tunables/TunableConfig.hpp"
 #include "wpi/tunables/TunableRegistry.hpp"
 #include "wpi/tunables/Tunables.hpp"
+#include "wpi/tunables/detail/TunableDetail.hpp"
+#include "wpi/tunables/detail/TunableMember.hpp"
+#include "wpi/tunables/detail/TunableTypeValue.hpp"
+#include "wpi/util/function_ref.hpp"
+#include "wpi/util/json.hpp"
+#include "wpi/util/mutex.hpp"
+#include "wpi/util/struct/Struct.hpp"
 
 using namespace wpi;
 using namespace wpi::tunables;

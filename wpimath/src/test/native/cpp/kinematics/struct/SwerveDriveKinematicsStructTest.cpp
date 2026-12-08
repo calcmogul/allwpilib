@@ -6,6 +6,7 @@
 
 #include "../../StructTestBase.hpp"
 #include "wpi/math/kinematics/SwerveDriveKinematics.hpp"
+#include "wpi/units/length.hpp"
 
 using namespace wpi::math;
 

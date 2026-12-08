@@ -4,8 +4,16 @@
 
 #include "subsystems/Elevator.hpp"
 
+#include "Constants.hpp"
+#include "wpi/math/trajectory/ExponentialProfile.hpp"
+#include "wpi/simulation/BatterySim.hpp"
+#include "wpi/simulation/RoboRioSim.hpp"
 #include "wpi/system/RobotController.hpp"
 #include "wpi/telemetry/Telemetry.hpp"
+#include "wpi/units/length.hpp"
+#include "wpi/units/time.hpp"
+#include "wpi/units/velocity.hpp"
+#include "wpi/units/voltage.hpp"
 
 Elevator::Elevator() {
   encoder.SetDistancePerPulse(Constants::ARM_ENCODER_DIST_PER_PULSE);

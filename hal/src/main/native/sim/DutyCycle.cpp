@@ -4,12 +4,14 @@
 
 #include "wpi/hal/DutyCycle.h"
 
+#include <cstdint>
 #include <string>
 
 #include "HALInitializer.hpp"
 #include "PortsInternal.hpp"
 #include "mockdata/DutyCycleDataInternal.hpp"
 #include "wpi/hal/Errors.h"
+#include "wpi/hal/Types.h"
 #include "wpi/hal/handles/HandlesInternal.hpp"
 #include "wpi/hal/handles/IndexedHandleResource.hpp"
 

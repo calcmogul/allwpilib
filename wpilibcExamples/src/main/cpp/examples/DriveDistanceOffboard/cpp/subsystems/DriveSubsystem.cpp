@@ -4,7 +4,13 @@
 
 #include "subsystems/DriveSubsystem.hpp"
 
+#include "Constants.hpp"
+#include "wpi/commands2/CommandPtr.hpp"
+#include "wpi/math/trajectory/TrapezoidProfile.hpp"
+#include "wpi/math/trajectory/TrapezoidProfileSample.hpp"
 #include "wpi/system/RobotController.hpp"
+#include "wpi/units/length.hpp"
+#include "wpi/units/velocity.hpp"
 
 using namespace DriveConstants;
 

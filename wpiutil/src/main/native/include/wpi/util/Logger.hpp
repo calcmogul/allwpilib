@@ -6,6 +6,7 @@
 
 #include <format>
 #include <functional>
+#include <string_view>
 #include <utility>
 
 namespace wpi::util {

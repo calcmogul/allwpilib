@@ -4,6 +4,10 @@
 
 #include "wpi/math/kinematics/proto/SwerveModuleVelocityProto.hpp"
 
+#include <optional>
+
+#include "wpi/math/geometry/Rotation2d.hpp"
+#include "wpi/math/kinematics/SwerveModuleVelocity.hpp"
 #include "wpi/math/protobuf/kinematics.npb.h"
 #include "wpi/util/protobuf/ProtobufCallbacks.hpp"
 

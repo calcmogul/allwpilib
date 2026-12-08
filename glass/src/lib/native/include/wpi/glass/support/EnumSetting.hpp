@@ -4,6 +4,7 @@
 
 #pragma once
 
+#include <initializer_list>
 #include <string>
 
 #include "wpi/util/SmallVector.hpp"

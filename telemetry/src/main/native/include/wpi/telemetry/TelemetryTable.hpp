@@ -6,10 +6,12 @@
 
 #include <stdint.h>
 
+#include <concepts>
 #include <exception>
 #include <format>
 #include <initializer_list>
 #include <memory>
+#include <mutex>
 #include <span>
 #include <string>
 #include <string_view>

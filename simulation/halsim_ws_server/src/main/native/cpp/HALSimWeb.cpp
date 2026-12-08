@@ -4,13 +4,19 @@
 
 #include "wpi/halsim/ws_server/HALSimWeb.hpp"
 
+#include <cstdlib>
+#include <filesystem>
 #include <memory>
+#include <stdexcept>
 #include <string>
 #include <system_error>
 
+#include "wpi/halsim/ws_core/HALSimBaseWebSocketConnection.hpp"
+#include "wpi/halsim/ws_core/WSBaseProvider.hpp"
+#include "wpi/halsim/ws_core/WSProviderContainer.hpp"
+#include "wpi/halsim/ws_core/WSProvider_SimDevice.hpp"
 #include "wpi/halsim/ws_server/HALSimHttpConnection.hpp"
-#include "wpi/net/WebSocketServer.hpp"
-#include "wpi/net/raw_uv_ostream.hpp"
+#include "wpi/net/uv/Error.hpp"
 #include "wpi/net/uv/Loop.hpp"
 #include "wpi/net/uv/Tcp.hpp"
 #include "wpi/util/SmallString.hpp"

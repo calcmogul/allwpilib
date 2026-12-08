@@ -7,6 +7,10 @@
 #include <catch2/catch_approx.hpp>
 #include <catch2/catch_test_macros.hpp>
 
+#include "wpi/math/geometry/Translation2d.hpp"
+#include "wpi/units/angle.hpp"
+#include "wpi/units/length.hpp"
+
 using wpi::glass::detail::FieldFrameData;
 using wpi::math::Translation2d;
 

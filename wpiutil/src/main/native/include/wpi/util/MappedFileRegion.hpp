@@ -6,6 +6,7 @@
 
 #include <stdint.h>
 
+#include <cstddef>
 #include <system_error>
 
 // Duplicated from fs.h to avoid a dependency

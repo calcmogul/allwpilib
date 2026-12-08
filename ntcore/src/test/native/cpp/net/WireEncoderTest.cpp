@@ -8,6 +8,7 @@
 
 #include <algorithm>
 #include <cstddef>
+#include <optional>
 #include <span>
 #include <string>
 #include <string_view>
@@ -16,10 +17,10 @@
 #include <catch2/catch_test_macros.hpp>
 
 #include "../TestPrinters.hpp"
-#include "Handle.hpp"
 #include "PubSubOptions.hpp"
 #include "net/Message.hpp"
 #include "wpi/nt/NetworkTableValue.hpp"
+#include "wpi/nt/ntcore_cpp.hpp"
 #include "wpi/util/json.hpp"
 #include "wpi/util/raw_ostream.hpp"
 

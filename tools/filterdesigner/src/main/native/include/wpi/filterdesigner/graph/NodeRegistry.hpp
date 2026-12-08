@@ -11,7 +11,7 @@
 #include <typeindex>
 #include <vector>
 
-#include <ImNodeFlow.h>
+#include <imgui.h>
 
 #include "wpi/filterdesigner/graph/FilterDesignerNode.hpp"
 

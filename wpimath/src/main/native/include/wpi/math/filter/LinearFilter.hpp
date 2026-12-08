@@ -16,7 +16,6 @@
 #include <gcem.hpp>
 
 #include "wpi/math/linalg/EigenCore.hpp"
-#include "wpi/math/util/MathShared.hpp"
 #include "wpi/units/time.hpp"
 #include "wpi/util/UsageReporting.hpp"
 #include "wpi/util/array.hpp"

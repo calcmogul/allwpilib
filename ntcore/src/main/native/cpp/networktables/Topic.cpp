@@ -4,8 +4,11 @@
 
 #include "wpi/nt/Topic.hpp"
 
+#include <string_view>
+
 #include "wpi/nt/GenericEntry.hpp"
 #include "wpi/nt/NetworkTableInstance.hpp"
+#include "wpi/nt/ntcore_cpp.hpp"
 #include "wpi/util/json.hpp"
 
 using namespace wpi::nt;

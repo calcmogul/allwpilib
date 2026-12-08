@@ -4,13 +4,22 @@
 
 #include "UsbCameraProperty.hpp"
 
+#include <cctype>
+#include <cstddef>
+#include <cstdint>
+#include <cstring>
 #include <memory>
+#include <mutex>
 #include <string>
+#include <string_view>
 #include <utility>
 
+#include "PropertyImpl.hpp"
 #include "UsbUtil.hpp"
+#include "wpi/cs/cscore_c.h"
 #include "wpi/util/SmallString.hpp"
 #include "wpi/util/StringExtras.hpp"
+#include "wpi/util/mutex.hpp"
 
 using namespace wpi::cs;
 

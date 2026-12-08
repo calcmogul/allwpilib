@@ -16,7 +16,9 @@
 #include <catch2/generators/catch_generators.hpp>
 
 #include "wpi/nt/NetworkTableInstance.hpp"
+#include "wpi/nt/ntcore_c.h"
 #include "wpi/nt/ntcore_cpp.hpp"
+#include "wpi/nt/ntcore_cpp_types.hpp"
 #include "wpi/util/MessagePack.hpp"
 #include "wpi/util/mpack.h"
 #include "wpi/util/raw_ostream.hpp"

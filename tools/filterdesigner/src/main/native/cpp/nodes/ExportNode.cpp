@@ -8,22 +8,24 @@
 #include <utility>
 
 #include <ImNodeFlow.h>
+#include <imgui.h>
 
-#include "wpi/filterdesigner/codegen/Export.hpp"
+#include "wpi/filterdesigner/codegen/CodeGen.hpp"
 #include "wpi/filterdesigner/graph/Graph.hpp"
 #include "wpi/filterdesigner/graph/JsonInt.hpp"
 #include "wpi/filterdesigner/graph/NodeRegistry.hpp"
 #include "wpi/filterdesigner/model/DesignedFilter.hpp"
 #include "wpi/filterdesigner/nodes/BiquadStageNode.hpp"
-#include "wpi/gui/portable-file-dialogs.h"
+#include "wpi/filterdesigner/nodes/ExportNodeLogic.hpp"
+#include "wpi/gui/portable-file-dialogs.h"  // IWYU pragma: keep
+#include "wpi/util/json.hpp"
 
 #ifndef RUNNING_FILTERDESIGNER_TESTS
 #include <cstdio>
 #include <filesystem>
 #include <string>
 
-#include <imgui.h>
-
+#include "wpi/filterdesigner/codegen/Export.hpp"
 #include "wpi/filterdesigner/graph/Topology.hpp"
 #include "wpi/filterdesigner/nodes/NodeScale.hpp"
 #include "wpi/filterdesigner/nodes/StatusText.hpp"

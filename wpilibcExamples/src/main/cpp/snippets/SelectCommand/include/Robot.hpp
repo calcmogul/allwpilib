@@ -4,7 +4,8 @@
 
 #pragma once
 
-#include "wpi/commands2/Command.hpp"
+#include <utility>
+
 #include "wpi/commands2/CommandPtr.hpp"
 #include "wpi/commands2/Commands.hpp"
 #include "wpi/framework/TimedRobot.hpp"

@@ -4,6 +4,15 @@
 
 #include "wpi/math/geometry/struct/Pose2dStruct.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
+
+#include "wpi/math/geometry/Pose2d.hpp"
+#include "wpi/math/geometry/Rotation2d.hpp"
+#include "wpi/math/geometry/Translation2d.hpp"
+#include "wpi/util/struct/Struct.hpp"
+
 namespace {
 constexpr size_t TRANSLATION_OFF = 0;
 constexpr size_t ROTATION_OFF =

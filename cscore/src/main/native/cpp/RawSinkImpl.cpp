@@ -5,10 +5,27 @@
 #include "RawSinkImpl.hpp"
 
 #include <algorithm>
+#include <chrono>
+#include <cstdint>
+#include <functional>
 #include <memory>
+#include <string_view>
+#include <thread>
 
+#include "Frame.hpp"
+#include "Image.hpp"
 #include "Instance.hpp"
+#include "Log.hpp"
+#include "Notifier.hpp"
+#include "SinkImpl.hpp"
+#include "Telemetry.hpp"
+#include "wpi/cs/cscore_c.h"
 #include "wpi/cs/cscore_raw.h"
+#include "wpi/util/Logger.hpp"
+#include "wpi/util/PixelFormat.h"
+#include "wpi/util/PixelFormat.hpp"
+#include "wpi/util/RawFrame.h"
+#include "wpi/util/string.h"
 #include "wpi/util/string.hpp"
 
 using namespace wpi::cs;

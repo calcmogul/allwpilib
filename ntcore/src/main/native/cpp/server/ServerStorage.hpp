@@ -5,11 +5,15 @@
 #pragma once
 
 #include <concepts>
+#include <cstddef>
+#include <functional>
+#include <memory>
 #include <string>
 #include <string_view>
 #include <utility>
 
 #include "server/ServerTopic.hpp"
+#include "wpi/nt/NetworkTableValue.hpp"
 #include "wpi/util/StringMap.hpp"
 #include "wpi/util/UidVector.hpp"
 

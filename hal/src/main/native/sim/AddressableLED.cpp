@@ -4,14 +4,17 @@
 
 #include "wpi/hal/AddressableLED.h"
 
+#include <cstdint>
 #include <format>
 
 #include "DigitalInternal.hpp"
 #include "HALInitializer.hpp"
 #include "PortsInternal.hpp"
 #include "mockdata/AddressableLEDDataInternal.hpp"
+#include "wpi/hal/AddressableLEDTypes.h"
 #include "wpi/hal/ErrorHandling.hpp"
 #include "wpi/hal/Errors.h"
+#include "wpi/hal/Types.h"
 #include "wpi/hal/handles/HandlesInternal.hpp"
 
 using namespace wpi::hal;

@@ -4,19 +4,26 @@
 
 #include <atomic>
 #include <chrono>
+#include <cstdint>
 #include <cstdio>
 #include <cstring>
 #include <format>
 #include <functional>
 #include <iterator>
+#include <mutex>
 #include <string>
 #include <vector>
 
 #include "wpi/hal/DashboardOpMode.hpp"
+#include "wpi/hal/DriverStationTypes.h"
+#include "wpi/hal/Types.h"
 #include "wpi/hal/cpp/MrcLibDs.hpp"
 #include "wpi/hal/monotonic_clock.hpp"
+#include "wpi/util/Synchronization.h"
 #include "wpi/util/Synchronization.hpp"
 #include "wpi/util/mutex.hpp"
+#include "wpi/util/string.h"
+#include "wpi/util/string.hpp"
 
 static wpi::hal::MrcLibDs* mrcLibDs;
 

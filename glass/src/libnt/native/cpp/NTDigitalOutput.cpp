@@ -5,8 +5,10 @@
 #include "wpi/glass/networktables/NTDigitalOutput.hpp"
 
 #include <format>
+#include <string_view>
 
 #include "wpi/glass/networktables/NTTunableTopic.hpp"
+#include "wpi/nt/NetworkTableInstance.hpp"
 
 using namespace wpi::glass;
 

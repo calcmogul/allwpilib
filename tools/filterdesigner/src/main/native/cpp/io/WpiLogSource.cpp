@@ -6,6 +6,7 @@
 
 #include <algorithm>
 #include <cstddef>
+#include <cstdint>
 #include <memory>
 #include <numeric>
 #include <optional>
@@ -16,6 +17,7 @@
 #include <vector>
 
 #include "wpi/datalog/DataLogReader.hpp"
+#include "wpi/filterdesigner/model/Signal.hpp"
 #include "wpi/util/MemoryBuffer.hpp"
 
 namespace wpi::filterdesigner {

@@ -3,7 +3,8 @@
 // the WPILib BSD license file in the root directory of this project.
 
 #include <chrono>
-#include <cstdio>
+#include <cstdio>  // IWYU pragma: keep
+#include <string_view>
 #include <thread>
 #include <vector>
 

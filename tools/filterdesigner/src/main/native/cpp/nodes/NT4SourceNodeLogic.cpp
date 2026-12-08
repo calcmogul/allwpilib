@@ -9,6 +9,8 @@
 #include <utility>
 #include <vector>
 
+#include "wpi/filterdesigner/model/Signal.hpp"
+
 namespace wpi::filterdesigner {
 
 NT4SourceNodeLogic::NT4SourceNodeLogic()

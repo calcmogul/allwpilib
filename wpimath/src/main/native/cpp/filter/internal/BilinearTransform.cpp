@@ -8,6 +8,7 @@
 #include <numbers>
 
 #include "Zpk.hpp"
+#include "wpi/math/filter/BiquadFilter.hpp"
 
 // Standard analog→digital conversion: pre-warp the digital cutoff so the
 // post-bilinear digital response hits the requested edge exactly, then map

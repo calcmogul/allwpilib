@@ -10,6 +10,7 @@
 #include "server/MessagePackWriter.hpp"
 #include "wpi/util/MessagePack.hpp"
 #include "wpi/util/StringExtras.hpp"
+#include "wpi/util/mpack.h"
 
 using namespace wpi::nt;
 using namespace wpi::nt::server;

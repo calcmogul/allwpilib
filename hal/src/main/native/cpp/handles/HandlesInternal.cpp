@@ -5,7 +5,10 @@
 #include "wpi/hal/handles/HandlesInternal.hpp"
 
 #include <algorithm>
+#include <cstdint>
+#include <mutex>
 
+#include "wpi/hal/Types.h"
 #include "wpi/util/SmallVector.hpp"
 #include "wpi/util/mutex.hpp"
 

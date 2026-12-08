@@ -7,8 +7,6 @@
 #include <stdint.h>
 
 #include <atomic>
-#include <functional>
-#include <memory>
 #include <optional>
 #include <string_view>
 #include <vector>
@@ -17,6 +15,7 @@
 #include "HandleMap.hpp"
 #include "IConnectionList.hpp"
 #include "wpi/datalog/DataLog.hpp"
+#include "wpi/nt/ntcore_c.h"
 #include "wpi/nt/ntcore_cpp.hpp"
 #include "wpi/util/UidVector.hpp"
 #include "wpi/util/mutex.hpp"

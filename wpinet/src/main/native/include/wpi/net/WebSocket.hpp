@@ -6,6 +6,7 @@
 
 #include <stdint.h>
 
+#include <cstddef>
 #include <functional>
 #include <initializer_list>
 #include <memory>

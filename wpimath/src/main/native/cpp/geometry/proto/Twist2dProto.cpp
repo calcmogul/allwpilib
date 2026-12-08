@@ -4,6 +4,9 @@
 
 #include "wpi/math/geometry/proto/Twist2dProto.hpp"
 
+#include <optional>
+
+#include "wpi/math/geometry/Twist2d.hpp"
 #include "wpi/math/protobuf/geometry2d.npb.h"
 
 std::optional<wpi::math::Twist2d>

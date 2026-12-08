@@ -4,8 +4,7 @@
 
 #include "TimingGui.hpp"
 
-#include <cstdio>
-#include <cstring>
+#include <cstdint>
 #include <limits>
 #include <memory>
 #include <vector>
@@ -15,6 +14,7 @@
 #include "wpi/glass/Context.hpp"
 #include "wpi/glass/Model.hpp"
 #include "wpi/glass/View.hpp"
+#include "wpi/glass/Window.hpp"
 #include "wpi/hal/HAL.h"
 #include "wpi/hal/simulation/MockHooks.h"
 #include "wpi/hal/simulation/NotifierData.h"

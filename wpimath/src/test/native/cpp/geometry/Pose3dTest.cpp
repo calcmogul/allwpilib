@@ -5,11 +5,13 @@
 #include "wpi/math/geometry/Pose3d.hpp"
 
 #include <cmath>
+#include <cstddef>
 
 #include <Eigen/Core>
 #include <catch2/catch_test_macros.hpp>
 
 #include "wpi/math/TestAssertions.hpp"
+#include "wpi/math/geometry/Pose2d.hpp"
 #include "wpi/math/geometry/Quaternion.hpp"
 #include "wpi/math/geometry/Rotation3d.hpp"
 #include "wpi/math/geometry/Translation3d.hpp"

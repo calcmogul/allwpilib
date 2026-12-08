@@ -2,17 +2,18 @@
 // Open Source Software; you can modify and/or share it under the terms of
 // the WPILib BSD license file in the root directory of this project.
 
-#include <array>
 #include <cmath>
+#include <cstddef>
 #include <vector>
 
 #include <catch2/catch_approx.hpp>
 #include <catch2/catch_test_macros.hpp>
 
 #include "wpi/sysid/analysis/AnalysisManager.hpp"
-#include "wpi/sysid/analysis/FeedforwardAnalysis.hpp"
 #include "wpi/sysid/analysis/FilteringUtils.hpp"
 #include "wpi/sysid/analysis/Storage.hpp"
+#include "wpi/units/base.hpp"
+#include "wpi/units/time.hpp"
 
 TEST_CASE("FilterTest MedianFilter", "[sysid]") {
   std::vector<sysid::PreparedData> testData{

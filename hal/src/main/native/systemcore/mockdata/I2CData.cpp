@@ -4,6 +4,11 @@
 
 #include "wpi/hal/simulation/I2CData.h"
 
+#include <cstdint>
+
+#include "wpi/hal/Types.h"
+#include "wpi/hal/simulation/NotifyListener.h"
+#include "wpi/hal/simulation/SimCallbackRegistry.hpp"
 #include "wpi/hal/simulation/SimDataValue.hpp"
 
 extern "C" {

@@ -2,14 +2,16 @@
 // Open Source Software; you can modify and/or share it under the terms of
 // the WPILib BSD license file in the root directory of this project.
 
+#include <cstddef>
 #include <vector>
 
 #include <catch2/catch_test_macros.hpp>
 
 #include "Handle.hpp"
 #include "TestPrinters.hpp"
+#include "wpi/nt/ntcore_c.h"
 #include "wpi/nt/ntcore_cpp.hpp"
-#include "wpi/util/Synchronization.h"
+#include "wpi/util/Synchronization.hpp"
 
 class LoggerTest {
  public:

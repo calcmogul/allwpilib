@@ -4,9 +4,14 @@
 
 #include <jni.h>
 
+#include <cstdint>
+#include <cstring>
+
 #include "HALUtil.hpp"
 #include "org_wpilib_hardware_hal_PowerDistributionJNI.h"
 #include "wpi/hal/PowerDistribution.h"
+#include "wpi/hal/Types.h"
+#include "wpi/util/SmallVector.hpp"
 #include "wpi/util/jni_util.hpp"
 
 using namespace wpi::hal;

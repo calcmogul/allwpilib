@@ -6,17 +6,23 @@
 
 #include <linux/videodev2.h>
 
+#include <array>
 #include <atomic>
 #include <memory>
+#include <mutex>
 #include <string>
 #include <string_view>
 #include <thread>
 #include <utility>
 #include <vector>
 
+#include "PropertyImpl.hpp"
 #include "SourceImpl.hpp"
 #include "UsbCameraBuffer.hpp"
 #include "UsbCameraProperty.hpp"
+#include "wpi/cs/VideoMode.hpp"
+#include "wpi/cs/cscore_c.h"
+#include "wpi/util/Logger.hpp"
 #include "wpi/util/PixelFormat.hpp"
 #include "wpi/util/condition_variable.hpp"
 #include "wpi/util/mutex.hpp"

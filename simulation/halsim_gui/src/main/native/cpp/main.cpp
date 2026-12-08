@@ -26,7 +26,10 @@
 #include "TimingGui.hpp"
 #include "wpi/glass/Context.hpp"
 #include "wpi/glass/ContextInternal.hpp"
+#include "wpi/glass/Model.hpp"
 #include "wpi/glass/Storage.hpp"
+#include "wpi/glass/View.hpp"
+#include "wpi/glass/Window.hpp"
 #include "wpi/glass/hardware/Pneumatic.hpp"
 #include "wpi/glass/other/Plot.hpp"
 #ifdef RUNNING_IMGUI_TESTS

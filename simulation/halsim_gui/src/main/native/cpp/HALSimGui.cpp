@@ -4,14 +4,17 @@
 
 #include "wpi/halsim/gui/HALSimGui.hpp"
 
+#include <functional>
 #include <memory>
 #include <utility>
 
-#include <imgui.h>
-
 #include "wpi/glass/Context.hpp"
+#include "wpi/glass/MainMenuBar.hpp"
 #include "wpi/glass/Storage.hpp"
+#include "wpi/glass/WindowManager.hpp"
+#include "wpi/glass/networktables/NetworkTablesProvider.hpp"
 #include "wpi/gui/wpigui.hpp"
+#include "wpi/halsim/gui/HALProvider.hpp"
 
 using namespace halsimgui;
 

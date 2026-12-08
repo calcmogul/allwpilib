@@ -4,10 +4,14 @@
 
 #include "wpi/glass/support/ExpressionParser.hpp"
 
+#include <cctype>
 #include <cmath>
+#include <cstdint>
 #include <expected>
+#include <optional>
 #include <stack>
 #include <string>
+#include <string_view>
 #include <type_traits>
 
 #include "wpi/util/StringExtras.hpp"

@@ -14,8 +14,6 @@
 #include <vector>
 
 #include <imgui.h>
-#include <imgui_internal.h>
-#include <imgui_stdlib.h>
 
 #include "wpi/glass/Context.hpp"
 #include "wpi/glass/Storage.hpp"
@@ -25,7 +23,9 @@
 #include "wpi/sysid/analysis/FeedbackControllerPreset.hpp"
 #include "wpi/sysid/analysis/FilteringUtils.hpp"
 #include "wpi/sysid/view/UILayout.hpp"
-#include "wpi/util/json.hpp"
+#include "wpi/units/base.hpp"
+#include "wpi/units/time.hpp"
+#include "wpi/util/Logger.hpp"
 
 using namespace sysid;
 

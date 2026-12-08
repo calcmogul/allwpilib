@@ -4,12 +4,16 @@
 
 #include "ServerClient.hpp"
 
+#include <span>
+#include <string_view>
 #include <utility>
 
 #include "server/MessagePackWriter.hpp"
 #include "server/ServerPublisher.hpp"
 #include "server/ServerStorage.hpp"
+#include "wpi/nt/NetworkTableValue.hpp"
 #include "wpi/util/MessagePack.hpp"
+#include "wpi/util/mpack.h"
 
 using namespace wpi::nt::server;
 using namespace mpack;

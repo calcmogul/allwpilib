@@ -4,7 +4,9 @@
 
 #include <jni.h>
 
+#include <sleipnir/autodiff/expression.hpp>
 #include <sleipnir/autodiff/variable.hpp>
+#include <sleipnir/util/pool.hpp>
 
 #include "org_wpilib_math_autodiff_VariableJNI.h"
 

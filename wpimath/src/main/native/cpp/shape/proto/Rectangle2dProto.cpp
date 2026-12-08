@@ -4,7 +4,11 @@
 
 #include "wpi/math/shape/proto/Rectangle2dProto.hpp"
 
+#include <optional>
+
+#include "wpi/math/geometry/Pose2d.hpp"
 #include "wpi/math/protobuf/shape.npb.h"
+#include "wpi/math/shape/Rectangle2d.hpp"
 #include "wpi/util/protobuf/ProtobufCallbacks.hpp"
 
 std::optional<wpi::math::Rectangle2d>

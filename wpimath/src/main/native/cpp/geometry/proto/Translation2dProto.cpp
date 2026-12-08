@@ -4,6 +4,9 @@
 
 #include "wpi/math/geometry/proto/Translation2dProto.hpp"
 
+#include <optional>
+
+#include "wpi/math/geometry/Translation2d.hpp"
 #include "wpi/math/protobuf/geometry2d.npb.h"
 
 std::optional<wpi::math::Translation2d>

@@ -5,7 +5,12 @@
 #include "wpi/commands2/button/NetworkButton.hpp"
 
 #include <memory>
+#include <string_view>
 #include <utility>
+
+#include "wpi/commands2/button/Trigger.hpp"
+#include "wpi/nt/BooleanTopic.hpp"
+#include "wpi/nt/NetworkTable.hpp"
 
 using namespace wpi::cmd;
 

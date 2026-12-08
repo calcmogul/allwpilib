@@ -10,11 +10,13 @@
 #include <format>
 #include <functional>
 #include <string>
+#include <string_view>
 #include <thread>
 #include <utility>
 #include <vector>
 
 #include "DBusRuntime.hpp"
+#include "wpi/net/BluetoothLEPacketClient.hpp"
 #include "wpi/util/StringExtras.hpp"
 
 namespace wpi::net::linuxbluetooth {

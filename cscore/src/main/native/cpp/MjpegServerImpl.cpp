@@ -4,26 +4,43 @@
 
 #include "MjpegServerImpl.hpp"
 
+#include <algorithm>
+#include <cctype>
 #include <chrono>
+#include <cstddef>
 #include <format>
+#include <iterator>
 #include <memory>
+#include <mutex>
 #include <string>
+#include <string_view>
+#include <thread>
+#include <tuple>
 #include <utility>
 
+#include "Frame.hpp"
+#include "Image.hpp"
 #include "Instance.hpp"
 #include "JpegUtil.hpp"
 #include "Log.hpp"
 #include "Notifier.hpp"
+#include "PropertyImpl.hpp"
 #include "SourceImpl.hpp"
 #include "c_util.hpp"
+#include "wpi/cs/cscore_c.h"
 #include "wpi/cs/cscore_cpp.hpp"
 #include "wpi/net/HttpUtil.hpp"
+#include "wpi/net/NetworkAcceptor.hpp"
 #include "wpi/net/TCPAcceptor.h"
 #include "wpi/net/raw_socket_istream.hpp"
 #include "wpi/net/raw_socket_ostream.hpp"
+#include "wpi/util/PixelFormat.hpp"
+#include "wpi/util/SafeThread.hpp"
 #include "wpi/util/SmallString.hpp"
 #include "wpi/util/StringExtras.hpp"
 #include "wpi/util/fmt/raw_ostream.hpp"
+#include "wpi/util/raw_ostream.hpp"
+#include "wpi/util/string.h"
 #include "wpi/util/string.hpp"
 
 using namespace wpi::cs;

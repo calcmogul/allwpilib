@@ -4,6 +4,16 @@
 
 #include "wpi/math/controller/struct/DifferentialDriveFeedforwardStruct.hpp"
 
+#include <cstddef>
+#include <cstdint>
+#include <span>
+
+#include "wpi/math/controller/DifferentialDriveFeedforward.hpp"
+#include "wpi/units/acceleration.hpp"
+#include "wpi/units/velocity.hpp"
+#include "wpi/units/voltage.hpp"
+#include "wpi/util/struct/Struct.hpp"
+
 namespace {
 constexpr size_t KV_LINEAR_OFF = 0;
 constexpr size_t KA_LINEAR_OFF = KV_LINEAR_OFF + 8;

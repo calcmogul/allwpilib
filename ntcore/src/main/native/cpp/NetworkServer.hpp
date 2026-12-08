@@ -21,6 +21,7 @@
 #include "wpi/net/uv/Idle.hpp"
 #include "wpi/net/uv/Timer.hpp"
 #include "wpi/nt/ntcore_cpp.hpp"
+#include "wpi/util/mutex.hpp"
 
 namespace wpi::util {
 class Logger;

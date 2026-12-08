@@ -15,7 +15,6 @@
 #include "wpi/filterdesigner/ui/GraphEditor.hpp"
 #include "wpi/glass/Context.hpp"
 #include "wpi/glass/MainMenuBar.hpp"
-#include "wpi/glass/Storage.hpp"
 #include "wpi/gui/wpigui.hpp"
 
 namespace gui = wpi::gui;

@@ -11,6 +11,7 @@
 #include <vector>
 
 #include "wpi/cs/VideoCamera.hpp"
+#include "wpi/cs/cscore_c.h"
 #include "wpi/cs/cscore_cpp.hpp"
 
 namespace wpi::cs {

@@ -10,6 +10,8 @@
 
 #include <uv.h>
 
+#include "wpi/net/uv/Handle.hpp"
+#include "wpi/net/uv/Request.hpp"
 #include "wpi/net/uv/Stream.hpp"
 #include "wpi/util/Signal.h"
 

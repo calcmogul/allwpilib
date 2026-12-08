@@ -5,6 +5,7 @@
 #include "opmode/DefaultTeleop.hpp"
 
 #include <iomanip>
+#include <ios>
 #include <sstream>
 #include <string>
 

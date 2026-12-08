@@ -4,11 +4,14 @@
 
 #pragma once
 
+#include <cstdint>
 #include <initializer_list>
 #include <span>
 #include <string>
 
 #include "wpi/hal/SimDevice.h"
+#include "wpi/hal/Types.h"
+#include "wpi/hal/Value.h"
 
 inline HAL_SimValueHandle HAL_CreateSimValue(HAL_SimDeviceHandle device,
                                              const char* name,
