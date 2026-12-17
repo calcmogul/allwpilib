@@ -85,6 +85,15 @@ public final class Complex {
   }
 
   /**
+   * Returns the 1-norm |Re(z)| + |Im(z)|.
+   *
+   * @return |Re(z)| + |Im(z)|.
+   */
+  public double norm1() {
+    return Math.abs(m_real) + Math.abs(m_imag);
+  }
+
+  /**
    * Returns the complex conjugate.
    *
    * @return The complex conjugate.
@@ -197,9 +206,16 @@ public final class Complex {
       return ZERO;
     }
 
+    // Avoid catastrophic cancellation by computing the larger of the real and imaginary parts
+    // directly and deriving the other from Im(z) = 2⋅Re(√z)⋅Im(√z)
     double r = abs();
-    double sign = m_imag >= 0.0 ? 1.0 : -1.0;
-    return new Complex(Math.sqrt(0.5 * (r + m_real)), sign * Math.sqrt(0.5 * (r - m_real)));
+    if (m_real >= 0.0) {
+      double t = Math.sqrt(0.5 * (r + m_real));
+      return new Complex(t, m_imag / (2.0 * t));
+    } else {
+      double t = Math.sqrt(0.5 * (r - m_real));
+      return new Complex(Math.abs(m_imag) / (2.0 * t), Math.copySign(t, m_imag));
+    }
   }
 
   /**
@@ -209,6 +225,39 @@ public final class Complex {
    */
   public Complex log() {
     return new Complex(Math.log(abs()), Math.atan2(m_imag, m_real));
+  }
+
+  /**
+   * Returns log(1 + z), which is accurate even when |z| is small.
+   *
+   * @return log(1 + z).
+   */
+  public Complex log1p() {
+    if (norm1() >= 0.5) {
+      return plus(1.0).log();
+    }
+
+    // log(1 + z) = log|1 + z| + i arg(1 + z)
+    //
+    // where
+    //
+    //   log|1 + z| = ½ log((1 + x)² + y²)
+    //              = ½ log1p(2x + x² + y²)
+    //
+    // Computing 2x + x² + y² directly avoids the rounding error in forming 1 + x.
+    return new Complex(
+        0.5 * Math.log1p(m_real * (2.0 + m_real) + m_imag * m_imag),
+        Math.atan2(m_imag, 1.0 + m_real));
+  }
+
+  /**
+   * Returns eᶻ.
+   *
+   * @return eᶻ.
+   */
+  public Complex exp() {
+    double r = Math.exp(m_real);
+    return new Complex(r * Math.cos(m_imag), r * Math.sin(m_imag));
   }
 
   /**
@@ -239,6 +288,19 @@ public final class Complex {
     var num = new Complex(1.0 + m_real, m_imag);
     var den = new Complex(1.0 - m_real, -m_imag);
     return num.div(den).log().times(0.5);
+  }
+
+  /**
+   * Returns the principal power zᵖ = exp(p log(z)).
+   *
+   * @param p The real exponent.
+   * @return zᵖ.
+   */
+  public Complex pow(double p) {
+    if (isZero()) {
+      return new Complex(Math.pow(0.0, p), 0.0);
+    }
+    return log().times(p).exp();
   }
 
   @Override

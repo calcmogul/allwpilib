@@ -54,6 +54,7 @@ class ComplexTest {
     var z = new Complex(3.0, -4.0);
     assertEquals(5.0, z.abs());
     assertEquals(25.0, z.abs2());
+    assertEquals(7.0, z.norm1());
 
     // abs() shouldn't overflow for large components
     assertEquals(5e300, new Complex(3e300, 4e300).abs(), 1e288);
@@ -96,6 +97,12 @@ class ComplexTest {
 
     // Branch cut along the negative real axis follows the sign of the imaginary part
     assertComplexEquals(0.0, 2.0, new Complex(-4.0, 0.0).sqrt());
+    assertComplexEquals(0.0, -2.0, new Complex(-4.0, -0.0).sqrt());
+
+    // Real part shouldn't suffer from catastrophic cancellation near the negative real axis
+    var root = new Complex(-4.0, 1e-20).sqrt();
+    assertEquals(2.5e-21, root.getReal(), 1e-35);
+    assertEquals(2.0, root.getImag(), kEpsilon);
 
     // Principal root has a nonnegative real part
     var w = new Complex(-1.5, -2.0);
@@ -110,6 +117,41 @@ class ComplexTest {
     assertComplexEquals(0.0, 0.0, Complex.ONE.log());
     assertComplexEquals(0.0, Math.PI, new Complex(-1.0, 0.0).log());
     assertComplexEquals(0.0, Math.PI / 2.0, new Complex(0.0, 1.0).log());
+  }
+
+  @Test
+  void testLog1p() {
+    // Agrees with log(1 + z) when |z| isn't small
+    var z = new Complex(3.0, -4.0);
+    var expected = z.plus(1.0).log();
+    assertComplexEquals(expected.getReal(), expected.getImag(), z.log1p());
+
+    // When 1 + z rounds to 1, log(1 + z) ≈ z
+    var tiny = new Complex(1e-20, -3e-20).log1p();
+    assertEquals(1e-20, tiny.getReal(), 1e-35);
+    assertEquals(-3e-20, tiny.getImag(), 1e-35);
+
+    // Branch cut along the negative real axis
+    assertComplexEquals(Math.log(0.5), Math.PI, new Complex(-1.5, 0.0).log1p());
+
+    // Accurate for small |z| where computing log(1 + z) directly loses precision. Expected value
+    // from mpmath with 40 digits of precision.
+    var small = new Complex(1e-10, 2e-10).log1p();
+    assertEquals(1.000000000150000036395530659762484103141e-10, small.getReal(), 1e-25);
+    assertEquals(1.999999999800000072857727949761937564736e-10, small.getImag(), 1e-25);
+  }
+
+  @Test
+  void testExp() {
+    assertComplexEquals(-0.09285491028402633, 0.2028916804701695, new Complex(-1.5, 2.0).exp());
+    assertComplexEquals(1.0, 0.0, Complex.ZERO.exp());
+
+    // Euler's identity
+    assertComplexEquals(-1.0, 0.0, new Complex(0.0, Math.PI).exp());
+
+    // exp() and log() are inverses
+    var w = new Complex(-1.5, 2.0);
+    assertComplexEquals(w.getReal(), w.getImag(), w.log().exp());
   }
 
   @Test
@@ -132,6 +174,27 @@ class ComplexTest {
     assertComplexEquals(-0.22008968066202295, 1.2452579660726568, new Complex(-1.5, 2.0).atanh());
     assertComplexEquals(0.5493061443340549, 0.0, new Complex(0.5, 0.0).atanh());
     assertComplexEquals(0.0, 0.0, Complex.ZERO.atanh());
+  }
+
+  @Test
+  void testPow() {
+    var z = new Complex(3.0, -4.0);
+    var w = new Complex(-1.5, 2.0);
+
+    assertComplexEquals(2.0, -1.0, z.pow(0.5));
+    assertComplexEquals(7.24784450716211, -6.717514421272205, w.pow(2.5));
+    assertComplexEquals(-0.29341412520201454, -0.07899965259416156, w.pow(-1.3));
+
+    // Integer powers agree with repeated multiplication
+    var w3 = w.times(w).times(w);
+    assertComplexEquals(w3.getReal(), w3.getImag(), w.pow(3.0));
+
+    assertComplexEquals(1.0, 0.0, w.pow(0.0));
+
+    // Zero base
+    assertComplexEquals(0.0, 0.0, Complex.ZERO.pow(0.5));
+    assertComplexEquals(1.0, 0.0, Complex.ZERO.pow(0.0));
+    assertEquals(Double.POSITIVE_INFINITY, Complex.ZERO.pow(-1.0).getReal());
   }
 
   @Test
